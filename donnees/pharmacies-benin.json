@@ -1,0 +1,3972 @@
+[
+ {
+  "n": "Pharmacie Adouni",
+  "lat": 6.5637,
+  "lon": 2.589,
+  "tel": "0164689688",
+  "commune": "Akpro-Missérété",
+  "approx": false,
+  "src": "registre",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Kpèdétin",
+  "lat": 6.546217,
+  "lon": 2.587966,
+  "tel": "0120000331",
+  "commune": "Akpro-Missérété",
+  "approx": false,
+  "src": "osm",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Sèdjro de Ouanho",
+  "lat": 6.532368,
+  "lon": 2.648177,
+  "tel": "0162252718",
+  "commune": "Avrankou",
+  "approx": false,
+  "src": "registre",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Vakon",
+  "lat": 6.531593,
+  "lon": 2.589864,
+  "tel": "0195408705",
+  "commune": "Akpro-Missérété",
+  "approx": false,
+  "src": "osm",
+  "zone": true
+ },
+ {
+  "n": "Nouvelle Pharmacie Kandévié",
+  "lat": 6.486853,
+  "lon": 2.632069,
+  "tel": "0120225088",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "registre",
+  "zone": true
+ },
+ {
+  "n": "Nouvelle Pharmacie du Grand Marché",
+  "lat": 6.4768,
+  "lon": 2.6263,
+  "tel": "0120213438",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "registre",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Adjarra Docodji",
+  "lat": 6.480039,
+  "lon": 2.628321,
+  "tel": "0164330000",
+  "commune": "Adjarra",
+  "approx": false,
+  "src": "osm",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Adjibadé (Houinmè)",
+  "lat": 6.491177,
+  "lon": 2.625438,
+  "tel": "",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "osm",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Agbokou",
+  "lat": 6.472117,
+  "lon": 2.641396,
+  "tel": "0161799463",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "registre",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Badirou de Tchinvié",
+  "lat": 6.489138,
+  "lon": 2.644196,
+  "tel": "0167458575",
+  "commune": "Porto-Novo",
+  "approx": true,
+  "src": "quartier Tchinvié",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Boladji",
+  "lat": 6.477893,
+  "lon": 2.630813,
+  "tel": "0120214988",
+  "commune": "Porto-Novo",
+  "approx": true,
+  "src": "centre de l'arrondissement",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Carrefour Gbodjè",
+  "lat": 6.512976,
+  "lon": 2.61485,
+  "tel": "0120247061",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "osm",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Catchi",
+  "lat": 6.484506,
+  "lon": 2.620588,
+  "tel": "0120222392",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "osm (Pharmacie de la place Cachi)",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Centrale Kokoyè",
+  "lat": 6.476978,
+  "lon": 2.622667,
+  "tel": "0120213074",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "registre",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Centrale d'Adjarra",
+  "lat": 6.525122,
+  "lon": 2.65933,
+  "tel": "0120274095",
+  "commune": "Adjarra",
+  "approx": false,
+  "src": "osm (ancienne liste)",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Cristal Dodji",
+  "lat": 6.500909,
+  "lon": 2.630755,
+  "tel": "0120224103",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "osm",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Djidjoho",
+  "lat": 6.489138,
+  "lon": 2.644196,
+  "tel": "",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "registre",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Djègan Kpèvi",
+  "lat": 6.50589,
+  "lon": 2.62051,
+  "tel": "0163633535",
+  "commune": "Porto-Novo",
+  "approx": true,
+  "src": "quartier Djègan Kpèvi",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Dona",
+  "lat": 6.48794,
+  "lon": 2.613858,
+  "tel": "0120223385",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "osm",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Dowa",
+  "lat": 6.506087,
+  "lon": 2.599801,
+  "tel": "0195280562",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "registre",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Dowa Gbago Tabita",
+  "lat": 6.510139,
+  "lon": 2.603579,
+  "tel": "",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "registre",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Grâce Divine d'Agata",
+  "lat": 6.507778,
+  "lon": 2.646768,
+  "tel": "0197339969",
+  "commune": "Adjarra",
+  "approx": false,
+  "src": "osm",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Hounsa Rehoboth",
+  "lat": 6.50556,
+  "lon": 2.64222,
+  "tel": "0120226729",
+  "commune": "Porto-Novo",
+  "approx": true,
+  "src": "quartier Hounsa 4eme Arrondissement",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Koutongbé",
+  "lat": 6.49315,
+  "lon": 2.637975,
+  "tel": "0120220054",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "osm (Pharmacie Kountouge)",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie La Jouvence (Tokpota)",
+  "lat": 6.498875,
+  "lon": 2.604341,
+  "tel": "0153452145",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "registre",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie La Place Kokoyè",
+  "lat": 6.476978,
+  "lon": 2.622667,
+  "tel": "",
+  "commune": "Porto-Novo",
+  "approx": true,
+  "src": "repère : Centrale Kokoyè",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Le Prestige du Pont",
+  "lat": 6.4706,
+  "lon": 2.621185,
+  "tel": "0196622227",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "osm",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Les Palmiers",
+  "lat": 6.504066,
+  "lon": 2.610648,
+  "tel": "0120223663",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "osm",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Louho",
+  "lat": 6.489038,
+  "lon": 2.587307,
+  "tel": "0144602424",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "registre",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Malanhoui",
+  "lat": 6.4898,
+  "lon": 2.665144,
+  "tel": "0122052101",
+  "commune": "Adjarra",
+  "approx": false,
+  "src": "registre",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Metogninsè d'Anavié",
+  "lat": 6.50239,
+  "lon": 2.63733,
+  "tel": "",
+  "commune": "Porto-Novo",
+  "approx": true,
+  "src": "quartier Anavié",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Miracle de Tanzoun",
+  "lat": 6.526298,
+  "lon": 2.625354,
+  "tel": "",
+  "commune": "Avrankou",
+  "approx": false,
+  "src": "registre",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Oganla",
+  "lat": 6.474977,
+  "lon": 2.618382,
+  "tel": "0120214418",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "osm",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Olatoundji",
+  "lat": 6.500412,
+  "lon": 2.62654,
+  "tel": "0120223858",
+  "commune": "Porto-Novo",
+  "approx": true,
+  "src": "centre de l'arrondissement",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Olayèmi Guévié",
+  "lat": 6.50419,
+  "lon": 2.62495,
+  "tel": "0196443107",
+  "commune": "Porto-Novo",
+  "approx": true,
+  "src": "quartier Guévié",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Owodé",
+  "lat": 6.49452,
+  "lon": 2.62691,
+  "tel": "0198665818",
+  "commune": "Porto-Novo",
+  "approx": true,
+  "src": "quartier Kandévié Owodé",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Place Bayol",
+  "lat": 6.472657,
+  "lon": 2.621312,
+  "tel": "0120214773",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "osm",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Saint Raymond du Marché Agata",
+  "lat": 6.507866,
+  "lon": 2.646579,
+  "tel": "0195568827",
+  "commune": "Porto-Novo",
+  "approx": true,
+  "src": "repère : Agata",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Sainte Anne",
+  "lat": 6.474539,
+  "lon": 2.633937,
+  "tel": "0195297979",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "registre",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Sainte Marie",
+  "lat": 6.477893,
+  "lon": 2.630813,
+  "tel": "0120223816",
+  "commune": "Porto-Novo",
+  "approx": true,
+  "src": "centre de l'arrondissement",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Suru Léré",
+  "lat": 6.486702,
+  "lon": 2.644134,
+  "tel": "0120213098",
+  "commune": "Porto-Novo",
+  "approx": true,
+  "src": "centre de l'arrondissement",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Toffa 1er",
+  "lat": 6.477893,
+  "lon": 2.630813,
+  "tel": "0120214554",
+  "commune": "Porto-Novo",
+  "approx": true,
+  "src": "centre de l'arrondissement",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Tokpota 2 - Davo",
+  "lat": 6.485488,
+  "lon": 2.596732,
+  "tel": "0120222315",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "osm",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Vêkpa",
+  "lat": 6.47177,
+  "lon": 2.63397,
+  "tel": "0120213655",
+  "commune": "Porto-Novo",
+  "approx": true,
+  "src": "quartier Vêkpa",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie de l'Unité",
+  "lat": 6.519427,
+  "lon": 2.603333,
+  "tel": "",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "osm",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie du Boulevard Djassin",
+  "lat": 6.477729,
+  "lon": 2.60574,
+  "tel": "0120212757",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "osm",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie du Cinquantenaire",
+  "lat": 6.509333,
+  "lon": 2.623721,
+  "tel": "0195844700",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "registre",
+  "zone": true
+ },
+ {
+  "n": "Grande Pharmacie de Kraké",
+  "lat": 6.378761,
+  "lon": 2.697268,
+  "tel": "",
+  "commune": "Sèmè-Podji",
+  "approx": false,
+  "src": "registre",
+  "zone": true
+ },
+ {
+  "n": "Nouvelle Pharmacie Dona Déï",
+  "lat": 6.369665,
+  "lon": 2.52119,
+  "tel": "",
+  "commune": "Sèmè-Podji",
+  "approx": false,
+  "src": "registre",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Agblangandan",
+  "lat": 6.3753,
+  "lon": 2.4866,
+  "tel": "0195575183",
+  "commune": "Sèmè-Podji",
+  "approx": false,
+  "src": "registre",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Djeffa",
+  "lat": 6.39408,
+  "lon": 2.5528,
+  "tel": "0196271879",
+  "commune": "Sèmè-Podji",
+  "approx": true,
+  "src": "quartier Djèffa Houédomè Gbago",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Ekpè",
+  "lat": 6.374962,
+  "lon": 2.546842,
+  "tel": "",
+  "commune": "Sèmè-Podji",
+  "approx": false,
+  "src": "registre",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Fontaine de Jouvence",
+  "lat": 6.36804,
+  "lon": 2.53948,
+  "tel": "0197671433",
+  "commune": "Sèmè-Podji",
+  "approx": true,
+  "src": "quartier Sèkandji",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Ifèdé Route de Kétonou",
+  "lat": 6.428933,
+  "lon": 2.60607,
+  "tel": "0157003605",
+  "commune": "Sèmè-Podji",
+  "approx": false,
+  "src": "registre",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Kayossi",
+  "lat": 6.399273,
+  "lon": 2.577148,
+  "tel": "",
+  "commune": "Sèmè-Podji",
+  "approx": true,
+  "src": "commune de Sèmè-Podji",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie L'Harmonie",
+  "lat": 6.366206,
+  "lon": 2.475202,
+  "tel": "0197225324",
+  "commune": "Sèmè-Podji",
+  "approx": false,
+  "src": "registre",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Les Chérubins",
+  "lat": 6.370687,
+  "lon": 2.507226,
+  "tel": "",
+  "commune": "Sèmè-Podji",
+  "approx": false,
+  "src": "osm",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Notre Dame de l'Atlantique",
+  "lat": 6.420848,
+  "lon": 2.628484,
+  "tel": "",
+  "commune": "Sèmè-Podji",
+  "approx": false,
+  "src": "osm (Pharmacie Djeregbé)",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Nouvel Horizon",
+  "lat": 6.379541,
+  "lon": 2.608283,
+  "tel": "0120240067",
+  "commune": "Sèmè-Podji",
+  "approx": false,
+  "src": "osm (Nouvelle Horizont)",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Saint-Pierre de Sèmè",
+  "lat": 6.377758,
+  "lon": 2.592,
+  "tel": "0194220626",
+  "commune": "Sèmè-Podji",
+  "approx": false,
+  "src": "registre",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Tohouè",
+  "lat": 6.43066,
+  "lon": 2.66307,
+  "tel": "",
+  "commune": "Sèmè-Podji",
+  "approx": true,
+  "src": "quartier Tohouè",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Val des Grâces",
+  "lat": 6.370671,
+  "lon": 2.492486,
+  "tel": "0121155483",
+  "commune": "Sèmè-Podji",
+  "approx": false,
+  "src": "registre",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Kindonou",
+  "lat": 6.392156,
+  "lon": 2.364886,
+  "tel": "0121380115",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie L’Angelus",
+  "lat": 6.4525,
+  "lon": 2.3399,
+  "tel": "0195234034",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie L’Immaculée Adogléta (Ex La Colombe)",
+  "lat": 6.384434,
+  "lon": 2.44104,
+  "tel": "0194013981",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie La Bénédiction",
+  "lat": 6.55956,
+  "lon": 2.361977,
+  "tel": "0164341761",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie La Béninoise",
+  "lat": 6.366212,
+  "lon": 2.454427,
+  "tel": "0121330646",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie La Bienheureuse (Natitingou)",
+  "lat": 10.302763,
+  "lon": 1.379716,
+  "tel": "0164862682",
+  "commune": "Natitingou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie La Concorde",
+  "lat": 6.388421,
+  "lon": 2.298492,
+  "tel": "0121350452",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie La destinée Sènadé",
+  "lat": 6.377484,
+  "lon": 2.456795,
+  "tel": "0121301163",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie La Frontière (Igolo)",
+  "lat": 6.64061,
+  "lon": 2.73107,
+  "tel": "0120263264",
+  "commune": "Ifangni",
+  "approx": false,
+  "src": "registre",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie La Gare",
+  "lat": 9.34605,
+  "lon": 2.62538,
+  "tel": "0123610941",
+  "commune": "Parakou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie La Grâce (Ouidah)",
+  "lat": 6.358928,
+  "lon": 2.087068,
+  "tel": "0195175737",
+  "commune": "Ouidah",
+  "approx": false,
+  "src": "osm",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie La Grâce (Parakou)",
+  "lat": 9.342406,
+  "lon": 2.621792,
+  "tel": "0123612472",
+  "commune": "Parakou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie La Grâce Divine Pobè",
+  "lat": 6.98619,
+  "lon": 2.66714,
+  "tel": "0120250084",
+  "commune": "Pobè",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie La guérison fin goudron Boni Yayi",
+  "lat": 9.37763,
+  "lon": 2.63356,
+  "tel": "",
+  "commune": "Parakou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie La Madone",
+  "lat": 6.357906,
+  "lon": 2.370738,
+  "tel": "0121308404",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie La Miraculeuse",
+  "lat": 6.3755,
+  "lon": 2.217841,
+  "tel": "0199201515",
+  "commune": "Ouidah",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie La Nériad",
+  "lat": 6.4077,
+  "lon": 1.8763,
+  "tel": "0161169891",
+  "commune": "Comè",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie La Prophétie",
+  "lat": 6.353048,
+  "lon": 2.437507,
+  "tel": "",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie La Prunelle de l'Eternel de Pahou",
+  "lat": 6.378388,
+  "lon": 2.20746,
+  "tel": "0194014280",
+  "commune": "Ouidah",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie La Référence",
+  "lat": 6.43641,
+  "lon": 2.333166,
+  "tel": "0167620808",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie La Rose",
+  "lat": 6.402021,
+  "lon": 2.327757,
+  "tel": "0169104444",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Lafia",
+  "lat": 7.92509,
+  "lon": 1.98406,
+  "tel": "0122048450",
+  "commune": "Savalou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Lalo Hlassame",
+  "lat": 6.902265,
+  "lon": 1.941395,
+  "tel": "0194812376",
+  "commune": "Lalo",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Layo de Covè",
+  "lat": 7.22,
+  "lon": 2.3488,
+  "tel": "0197895862",
+  "commune": "Covè",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Le Bon Samaritain",
+  "lat": 6.6416,
+  "lon": 1.7153,
+  "tel": "0195061529",
+  "commune": "Lokossa",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Le Carrefour de Grand-Popo",
+  "lat": 6.2743,
+  "lon": 1.8008,
+  "tel": "0194177910",
+  "commune": "Grand-Popo",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Le Conseil (Ex La Fraternité)",
+  "lat": 6.370635,
+  "lon": 2.42138,
+  "tel": "0121320085",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Le Figuier",
+  "lat": 6.439488,
+  "lon": 2.247216,
+  "tel": "0197150148",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Le Fleuron",
+  "lat": 6.935934,
+  "lon": 1.707407,
+  "tel": "0140357435",
+  "commune": "Aplahoué",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Le Jourdain Togoudo",
+  "lat": 6.402513,
+  "lon": 2.337167,
+  "tel": "0121352536",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Le Lotus",
+  "lat": 6.588499,
+  "lon": 2.278954,
+  "tel": "0158202020",
+  "commune": "Zè",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Le Nokoué",
+  "lat": 6.373858,
+  "lon": 2.424468,
+  "tel": "0121321636",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Le Paraclet",
+  "lat": 8.168117,
+  "lon": 2.229136,
+  "tel": "0195605656",
+  "commune": "Glazoué",
+  "approx": true,
+  "src": "centre de la commune",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Le Président",
+  "lat": 6.388391,
+  "lon": 2.315566,
+  "tel": "0121351339",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Le Remède",
+  "lat": 6.367648,
+  "lon": 2.455056,
+  "tel": "0121333448",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Le Rocher",
+  "lat": 6.372884,
+  "lon": 2.429317,
+  "tel": "0199987685",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Le Schilo (Tankpè-Parana)",
+  "lat": 6.4304,
+  "lon": 2.3302,
+  "tel": "0197659953",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Le Sycomore",
+  "lat": 6.38823,
+  "lon": 2.26697,
+  "tel": "0195846921",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Le Tamaya",
+  "lat": 6.391035,
+  "lon": 2.393486,
+  "tel": "0152226831",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Les Anges",
+  "lat": 6.58323,
+  "lon": 2.552769,
+  "tel": "0197895988",
+  "commune": "Dangbo",
+  "approx": false,
+  "src": "osm",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Les Archanges",
+  "lat": 6.37504,
+  "lon": 2.35067,
+  "tel": "",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Les Capucines",
+  "lat": 6.6312,
+  "lon": 2.2278,
+  "tel": "0164803980",
+  "commune": "Allada",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Les Graces Divines de Ouèdo",
+  "lat": 6.679119,
+  "lon": 2.192059,
+  "tel": "",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Les Maristes",
+  "lat": 6.353343,
+  "lon": 2.346077,
+  "tel": "0199356666",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Les pylônes",
+  "lat": 6.38086,
+  "lon": 2.37271,
+  "tel": "0121381514",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie L'Eternité",
+  "lat": 6.378047,
+  "lon": 2.41121,
+  "tel": "0121321737",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Luli Luli",
+  "lat": 6.37181,
+  "lon": 2.35674,
+  "tel": "0195956665",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Lycée technique d'Akassato",
+  "lat": 6.508018,
+  "lon": 2.352847,
+  "tel": "",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Magnificat",
+  "lat": 6.387662,
+  "lon": 2.227746,
+  "tel": "0164375357",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Magnolia",
+  "lat": 11.326254,
+  "lon": 2.473041,
+  "tel": "0152475858",
+  "commune": "Banikoara",
+  "approx": true,
+  "src": "centre de la commune",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Mahuena",
+  "lat": 6.3593,
+  "lon": 2.4287,
+  "tel": "0121318481",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Mahuton",
+  "lat": 6.2243,
+  "lon": 2.25144,
+  "tel": "0190596330",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Maria Gléta",
+  "lat": 6.418,
+  "lon": 2.3115,
+  "tel": "0197311917",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Marina (Ex Sikècodji)",
+  "lat": 6.370894,
+  "lon": 2.416564,
+  "tel": "",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Mathys",
+  "lat": 6.369701,
+  "lon": 2.407184,
+  "tel": "0121147430",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Mère Elisabeth Nobre",
+  "lat": 6.375116,
+  "lon": 2.087441,
+  "tel": "0168003089",
+  "commune": "Ouidah",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Midokpo",
+  "lat": 7.17543,
+  "lon": 2.06741,
+  "tel": "0122510221",
+  "commune": "Bohicon",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Midombo",
+  "lat": 6.377559,
+  "lon": 2.441654,
+  "tel": "0121339646",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Mitonwè",
+  "lat": 6.360502,
+  "lon": 2.081884,
+  "tel": "0121341344",
+  "commune": "Ouidah",
+  "approx": false,
+  "src": "osm",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Mont des Oliviers (Ex Vèdoko)",
+  "lat": 6.382313,
+  "lon": 2.391299,
+  "tel": "0121301512",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie N’dali",
+  "lat": 9.85696,
+  "lon": 2.7182,
+  "tel": "0197015254",
+  "commune": "N'Dali",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Na siara (Kandi)",
+  "lat": 11.12773,
+  "lon": 2.93028,
+  "tel": "0123630046",
+  "commune": "Kandi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Na siara de Kérou",
+  "lat": 10.825196,
+  "lon": 2.11283,
+  "tel": "",
+  "commune": "Kérou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Nima",
+  "lat": 9.349578,
+  "lon": 2.647918,
+  "tel": "0163221115",
+  "commune": "Parakou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Nontinmin",
+  "lat": 7.075908,
+  "lon": 1.966155,
+  "tel": "0166235723",
+  "commune": "Agbangnizoun",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Notre Dame d'Arigbo",
+  "lat": 7.782999,
+  "lon": 2.202311,
+  "tel": "0159414159",
+  "commune": "Dassa-Zoumè",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Nouvel Espoir (Ex Victoria)",
+  "lat": 6.556421,
+  "lon": 2.655069,
+  "tel": "0197882380",
+  "commune": "Avrankou",
+  "approx": true,
+  "src": "centre de la commune",
+  "zone": true
+ },
+ {
+  "n": "Pharmacie Nouvelle Albarika",
+  "lat": 9.3428,
+  "lon": 2.63186,
+  "tel": "0123610649",
+  "commune": "Parakou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Nouvelle Eve",
+  "lat": 6.721054,
+  "lon": 2.288318,
+  "tel": "0194221010",
+  "commune": "Zè",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Nouvelle Pharmacie Zogbédji",
+  "lat": 6.6281,
+  "lon": 1.7108,
+  "tel": "0195814495",
+  "commune": "Lokossa",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Nouvelle Pharmacie Agontikon",
+  "lat": 6.374888,
+  "lon": 2.404351,
+  "tel": "0121325278",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Nouvelle Pharmacie Akogbato",
+  "lat": 6.35805,
+  "lon": 2.35824,
+  "tel": "0121330547",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Nouvelle Pharmacie Ayélawadjè",
+  "lat": 6.3719,
+  "lon": 2.449,
+  "tel": "",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Nouvelle Pharmacie Dantokpa",
+  "lat": 6.371268,
+  "lon": 2.433529,
+  "tel": "0162131414",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Nouvelle Pharmacie de l'Habitat",
+  "lat": 6.365508,
+  "lon": 2.446302,
+  "tel": "0121331751",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Nouvelle Pharmacie Fifadji",
+  "lat": 6.386429,
+  "lon": 2.404567,
+  "tel": "0121381815",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Nouvelle Pharmacie Goho",
+  "lat": 7.183996,
+  "lon": 2.008394,
+  "tel": "0157333337",
+  "commune": "Abomey",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Nouvelle Pharmacie Grace Divine",
+  "lat": 6.93961,
+  "lon": 1.675195,
+  "tel": "0196997596",
+  "commune": "Aplahoué",
+  "approx": true,
+  "src": "centre de la commune",
+  "zone": false
+ },
+ {
+  "n": "Nouvelle Pharmacie Houéyiho",
+  "lat": 6.369657,
+  "lon": 2.393364,
+  "tel": "0160805045",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Nouvelle Pharmacie Les Cocotiers",
+  "lat": 6.35347,
+  "lon": 2.39892,
+  "tel": "0121300692",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Nouvelle Pharmacie Madina",
+  "lat": 9.70509,
+  "lon": 1.66894,
+  "tel": "0123801541",
+  "commune": "Djougou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Nouvelle Pharmacie Ménontin",
+  "lat": 6.387678,
+  "lon": 2.368696,
+  "tel": "0195907777",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Nouvelle Pharmacie Saint Michel",
+  "lat": 6.366561,
+  "lon": 2.429278,
+  "tel": "0121314594",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Nouvelle Pharmacie Sainte Victoire",
+  "lat": 6.361503,
+  "lon": 2.374262,
+  "tel": "",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Oasis",
+  "lat": 6.462496,
+  "lon": 2.348178,
+  "tel": "0196694444",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Océane",
+  "lat": 6.35688,
+  "lon": 2.36507,
+  "tel": "0195869677",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Okedama",
+  "lat": 9.318189,
+  "lon": 2.606377,
+  "tel": "0197354946",
+  "commune": "Parakou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Okpè Oluwa",
+  "lat": 6.37369,
+  "lon": 2.41317,
+  "tel": "0165496161",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Olabissi",
+  "lat": 6.89657,
+  "lon": 2.62085,
+  "tel": "0194012239",
+  "commune": "Sakété",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Oladjouan",
+  "lat": 6.38086,
+  "lon": 2.37271,
+  "tel": "0166049533",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Olouwatoyin de Kpota",
+  "lat": 6.450252,
+  "lon": 2.346752,
+  "tel": "",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Oluwa Tobi Kilibo",
+  "lat": 8.57278,
+  "lon": 2.59941,
+  "tel": "0160805067",
+  "commune": "Ouesse",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Ouaké",
+  "lat": 9.681583,
+  "lon": 1.387451,
+  "tel": "0167366784",
+  "commune": "Ouaké",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Ouèssè Centre",
+  "lat": 8.4913,
+  "lon": 2.42911,
+  "tel": "",
+  "commune": "Ouesse",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Pahou Capot",
+  "lat": 6.386875,
+  "lon": 2.229412,
+  "tel": "",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Palace Plus",
+  "lat": 6.391116,
+  "lon": 2.397747,
+  "tel": "0121380047",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Péniel de Djidja",
+  "lat": 7.346259,
+  "lon": 1.933844,
+  "tel": "0196240960",
+  "commune": "Djidja",
+  "approx": false,
+  "src": "osm",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Pôle Santé",
+  "lat": 7.21361,
+  "lon": 2.071011,
+  "tel": "0197265934",
+  "commune": "Djidja",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Port-Royal",
+  "lat": 6.362193,
+  "lon": 2.454775,
+  "tel": "0160601739",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Prielle de Tindji",
+  "lat": 7.227131,
+  "lon": 2.104691,
+  "tel": "0158467018",
+  "commune": "Zakpota",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Principale (Cotonou)",
+  "lat": 6.362254,
+  "lon": 2.436807,
+  "tel": "0121313215",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Principale de Glazoué",
+  "lat": 7.9549,
+  "lon": 2.23769,
+  "tel": "0196690869",
+  "commune": "Glazoué",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Principale de Houéto",
+  "lat": 6.4394,
+  "lon": 2.3083,
+  "tel": "0196809040",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Principale de Kétou",
+  "lat": 7.36707,
+  "lon": 2.61185,
+  "tel": "0194014289",
+  "commune": "Kétou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Principale de Sè",
+  "lat": 6.51407,
+  "lon": 1.82422,
+  "tel": "",
+  "commune": "Houéyogbé",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Principale de Tori Bossito",
+  "lat": 6.5059,
+  "lon": 2.1494,
+  "tel": "0197641134",
+  "commune": "Tori-Bossito",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Priorité Santé (Paouignan)",
+  "lat": 7.68162,
+  "lon": 2.22289,
+  "tel": "0197179772",
+  "commune": "Dassa-Zoumè",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Rehoboth - P",
+  "lat": 6.968127,
+  "lon": 1.83103,
+  "tel": "0162121812",
+  "commune": "Klouékanmey",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Reine des Grâces",
+  "lat": 6.367695,
+  "lon": 2.425251,
+  "tel": "0121332318",
+  "commune": "Cotonou",
+  "approx": true,
+  "src": "centre de la commune",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Renouveau",
+  "lat": 6.386886,
+  "lon": 2.384516,
+  "tel": "0194012381",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Royale d'Abomey",
+  "lat": 7.180669,
+  "lon": 1.974002,
+  "tel": "0150950820",
+  "commune": "Abomey",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Sacré-cœur",
+  "lat": 6.372548,
+  "lon": 2.445988,
+  "tel": "0191385353",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Safari (Bassila)",
+  "lat": 9.004264,
+  "lon": 1.668113,
+  "tel": "0197891997",
+  "commune": "Bassila",
+  "approx": false,
+  "src": "osm",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Safari Agla",
+  "lat": 6.372296,
+  "lon": 2.313776,
+  "tel": "0194150252",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Sahouè",
+  "lat": 6.57187,
+  "lon": 1.86323,
+  "tel": "0165585252",
+  "commune": "Houéyogbé",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Saint Abel de Tankpè (Pharmabel)",
+  "lat": 6.4257,
+  "lon": 2.3187,
+  "tel": "0121352968",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Saint Antoine de Padoue",
+  "lat": 6.461979,
+  "lon": 2.307708,
+  "tel": "",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Saint Benoit de Parakou",
+  "lat": 9.312126,
+  "lon": 2.650907,
+  "tel": "0165516464",
+  "commune": "Parakou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Saint Benoît de Womey",
+  "lat": 6.405,
+  "lon": 2.3074,
+  "tel": "0163184545",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Saint Camille",
+  "lat": 6.38781,
+  "lon": 2.246023,
+  "tel": "0150704200",
+  "commune": "Ouidah",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Saint Edmond d'Agbangnizoun",
+  "lat": 7.067704,
+  "lon": 1.967114,
+  "tel": "0159414151",
+  "commune": "Agbangnizoun",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Saint Etienne d'Agla",
+  "lat": 6.380406,
+  "lon": 2.363815,
+  "tel": "0195833075",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Saint Gabriel",
+  "lat": 6.377325,
+  "lon": 2.40048,
+  "tel": "0121326767",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Saint Georges",
+  "lat": 6.367502,
+  "lon": 2.460681,
+  "tel": "0161931167",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Saint Gérard de Zoundja",
+  "lat": 6.450302,
+  "lon": 2.344631,
+  "tel": "0194815582",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Saint Henri",
+  "lat": 7.18138,
+  "lon": 2.0675,
+  "tel": "0122510577",
+  "commune": "Bohicon",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Saint Jean",
+  "lat": 6.360922,
+  "lon": 2.422072,
+  "tel": "0121313049",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Saint Joseph",
+  "lat": 6.364844,
+  "lon": 2.433246,
+  "tel": "0195716858",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Saint Louis",
+  "lat": 6.35403,
+  "lon": 2.40717,
+  "tel": "0121307446",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Saint Luc de Djimè",
+  "lat": 7.18103,
+  "lon": 2.02499,
+  "tel": "0195285960",
+  "commune": "Abomey",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Saint Marcel (Azovè)",
+  "lat": 6.947226,
+  "lon": 1.703676,
+  "tel": "0122463083",
+  "commune": "Aplahoué",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Saint Marcellin",
+  "lat": 6.435154,
+  "lon": 2.313069,
+  "tel": "0198950505",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Saint Martin",
+  "lat": 6.373077,
+  "lon": 2.464213,
+  "tel": "0121331559",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Saint Mathieu de l'Aéroport",
+  "lat": 6.367695,
+  "lon": 2.425251,
+  "tel": "0121300420",
+  "commune": "Cotonou",
+  "approx": true,
+  "src": "centre de la commune",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Saint Paul",
+  "lat": 6.381126,
+  "lon": 2.338915,
+  "tel": "0196315434",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Saint Pio Tokan",
+  "lat": 6.4584,
+  "lon": 2.3215,
+  "tel": "0197476306",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Saint Raphaël du nouveau pont",
+  "lat": 6.3721,
+  "lon": 2.4425,
+  "tel": "0121331275",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Saint Steve",
+  "lat": 6.494355,
+  "lon": 2.354747,
+  "tel": "",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Saint Urbain",
+  "lat": 6.3766,
+  "lon": 2.4793,
+  "tel": "0163608481",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Sainte Adèle de l’Echangeur de Godomey",
+  "lat": 6.392241,
+  "lon": 2.348781,
+  "tel": "0121350220",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Sainte Bernadette",
+  "lat": 6.51,
+  "lon": 2.1596,
+  "tel": "0167952226",
+  "commune": "Tori-Bossito",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Sainte Carine",
+  "lat": 6.98148,
+  "lon": 1.84386,
+  "tel": "0197295856",
+  "commune": "Klouékanmè",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Sainte Croix (Comè)",
+  "lat": 6.4108,
+  "lon": 1.8865,
+  "tel": "0198982424",
+  "commune": "Comè",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Sainte Euphrasie de Vossa",
+  "lat": 6.388106,
+  "lon": 2.418841,
+  "tel": "0195121402",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Sainte Face",
+  "lat": 7.179106,
+  "lon": 2.038467,
+  "tel": "0160008152",
+  "commune": "Bohicon",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Sainte Famille",
+  "lat": 6.388585,
+  "lon": 2.374609,
+  "tel": "",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Sainte Foi",
+  "lat": 6.368803,
+  "lon": 2.401348,
+  "tel": "",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Sainte Madelaine Zogbohouè",
+  "lat": 6.392445,
+  "lon": 2.382834,
+  "tel": "0157280937",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Sainte Marie Elise",
+  "lat": 6.55712,
+  "lon": 2.30804,
+  "tel": "0197769588",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Sainte Marie Reine",
+  "lat": 6.643889,
+  "lon": 1.713847,
+  "tel": "0121337837",
+  "commune": "Lokossa",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Sainte Philomène",
+  "lat": 6.364572,
+  "lon": 2.402212,
+  "tel": "0197894536",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Sainte Rita (Ex De l'espoir)",
+  "lat": 6.381943,
+  "lon": 2.408178,
+  "tel": "",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Sainte Trinité de Pahou",
+  "lat": 6.3854,
+  "lon": 2.2088,
+  "tel": "0197188866",
+  "commune": "Ouidah",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Sainte Véronique de Djakotomey",
+  "lat": 6.90298,
+  "lon": 1.71631,
+  "tel": "0164600960",
+  "commune": "Djakotomey",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Sainteté à l'Eternel",
+  "lat": 6.393025,
+  "lon": 2.360579,
+  "tel": "0161325353",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Sainte-Valentine",
+  "lat": 7.163252,
+  "lon": 2.070896,
+  "tel": "0197603687",
+  "commune": "Bohicon",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Salem Hlazounto",
+  "lat": 6.369808,
+  "lon": 2.361078,
+  "tel": "0196588090",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Santé Vitale",
+  "lat": 9.3428,
+  "lon": 2.59361,
+  "tel": "0123611388",
+  "commune": "Parakou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Sedami",
+  "lat": 6.483867,
+  "lon": 2.327053,
+  "tel": "0156983328",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Sègbèya",
+  "lat": 6.370643,
+  "lon": 2.421401,
+  "tel": "0195967668",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Sèhouè",
+  "lat": 6.919411,
+  "lon": 2.264882,
+  "tel": "0121141553",
+  "commune": "Toffo",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Sènan Zounga",
+  "lat": 6.380567,
+  "lon": 2.298112,
+  "tel": "0140655780",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Shalom",
+  "lat": 7.19342,
+  "lon": 2.17896,
+  "tel": "0196032313",
+  "commune": "Bohicon",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Siloé Degakon",
+  "lat": 6.372301,
+  "lon": 2.478849,
+  "tel": "0199070606",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Sos Santé",
+  "lat": 6.4403,
+  "lon": 2.3482,
+  "tel": "0198988797",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Suru Léré (Ex Ancien Pont)",
+  "lat": 6.3775,
+  "lon": 2.4634,
+  "tel": "0166517746",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Taifa",
+  "lat": 9.69642,
+  "lon": 1.66288,
+  "tel": "0161183333",
+  "commune": "Djougou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Tanguiéta",
+  "lat": 10.965512,
+  "lon": 1.420338,
+  "tel": "0195431413",
+  "commune": "Tanguiéta",
+  "approx": true,
+  "src": "centre de la commune",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Tanto Le Joker",
+  "lat": 6.3714,
+  "lon": 2.4722,
+  "tel": "",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Tawfiq de Sonsoro",
+  "lat": 11.086041,
+  "lon": 2.754624,
+  "tel": "0160493225",
+  "commune": "Kandi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Tibona",
+  "lat": 9.311402,
+  "lon": 2.603203,
+  "tel": "0155070371",
+  "commune": "Parakou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Tif'eret",
+  "lat": 7.082362,
+  "lon": 2.483591,
+  "tel": "",
+  "commune": "Ouinhi",
+  "approx": true,
+  "src": "centre de la commune",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Tissanta (Décès)",
+  "lat": 10.3049,
+  "lon": 1.3797,
+  "tel": "0123821013",
+  "commune": "Natitingou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Togoudo",
+  "lat": 6.405254,
+  "lon": 2.339753,
+  "tel": "0121352162",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Toussaint L'ouverture",
+  "lat": 6.6813,
+  "lon": 2.1482,
+  "tel": "0194626295",
+  "commune": "Allada",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Tranza",
+  "lat": 9.3564,
+  "lon": 2.62654,
+  "tel": "0123611012",
+  "commune": "Parakou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Vallée Beraca",
+  "lat": 6.405309,
+  "lon": 2.307028,
+  "tel": "0165801635",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Vie et santé",
+  "lat": 6.36376,
+  "lon": 2.427145,
+  "tel": "0121311985",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Vie Nouvelle",
+  "lat": 6.38145,
+  "lon": 2.401786,
+  "tel": "0168699600",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Vie Sacrée de Agbato",
+  "lat": 6.39048,
+  "lon": 2.441266,
+  "tel": "",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Vita Plus",
+  "lat": 9.37548,
+  "lon": 2.62374,
+  "tel": "0195924233",
+  "commune": "Parakou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Vogue",
+  "lat": 6.358746,
+  "lon": 2.436321,
+  "tel": "0121317413",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Wahouédon",
+  "lat": 7.219789,
+  "lon": 2.340724,
+  "tel": "0191919165",
+  "commune": "Covè",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Wezon Aplahoué",
+  "lat": 6.94217,
+  "lon": 1.670526,
+  "tel": "0163974785",
+  "commune": "Aplahoué",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Yénawa",
+  "lat": 6.388641,
+  "lon": 2.45878,
+  "tel": "0121337170",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Zakpota",
+  "lat": 7.22763,
+  "lon": 2.214142,
+  "tel": "0157972408",
+  "commune": "Zakpota",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Zama Bani",
+  "lat": 9.712282,
+  "lon": 1.659448,
+  "tel": "",
+  "commune": "Djougou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Zinvié",
+  "lat": 6.60995,
+  "lon": 2.358605,
+  "tel": "0197678774",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Zoca",
+  "lat": 6.4653,
+  "lon": 2.3385,
+  "tel": "",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Zoé d'Atrokpocodji",
+  "lat": 6.392432,
+  "lon": 2.330219,
+  "tel": "",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Zoé Santé",
+  "lat": 6.380194,
+  "lon": 2.275421,
+  "tel": "0199898181",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Zogbo",
+  "lat": 6.390217,
+  "lon": 2.38816,
+  "tel": "0121303693",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Zogbodomey",
+  "lat": 7.07361,
+  "lon": 2.10964,
+  "tel": "0197518535",
+  "commune": "Zogbodomey",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Zongo",
+  "lat": 6.359701,
+  "lon": 2.425726,
+  "tel": "0121313646",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Zongo II",
+  "lat": 9.36531,
+  "lon": 2.62446,
+  "tel": "0123610195",
+  "commune": "Parakou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Zongo Nima",
+  "lat": 6.357563,
+  "lon": 2.421814,
+  "tel": "0199261341",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Zopah Olouwatobi",
+  "lat": 6.496694,
+  "lon": 2.334786,
+  "tel": "0196959319",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Zoundja Satellite",
+  "lat": 6.471932,
+  "lon": 2.338206,
+  "tel": "0154918150",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Zoungbonou",
+  "lat": 6.56544,
+  "lon": 1.852876,
+  "tel": "",
+  "commune": "Houéyogbé",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Jak Alédjo",
+  "lat": 6.3623,
+  "lon": 2.4553,
+  "tel": "0194587575",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Jericho",
+  "lat": 6.378787,
+  "lon": 2.425156,
+  "tel": "0121321882",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Jonquet",
+  "lat": 6.358424,
+  "lon": 2.431652,
+  "tel": "0121312080",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Kaaya",
+  "lat": 10.291531,
+  "lon": 3.382239,
+  "tel": "0165858737",
+  "commune": "Kalalé",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Achimi",
+  "lat": 6.72723,
+  "lon": 2.65922,
+  "tel": "0194019870",
+  "commune": "Sakété",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Adanhounsa",
+  "lat": 6.663614,
+  "lon": 2.149583,
+  "tel": "0121371045",
+  "commune": "Allada",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Ade du Marché de Savè",
+  "lat": 8.035757,
+  "lon": 2.485411,
+  "tel": "",
+  "commune": "Savè",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Adéchina",
+  "lat": 6.367433,
+  "lon": 2.420099,
+  "tel": "0121321565",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Adétona Lom-Nava",
+  "lat": 6.377205,
+  "lon": 2.448666,
+  "tel": "0194012397",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Adja-Ouèrè",
+  "lat": 6.99864,
+  "lon": 2.626663,
+  "tel": "0159418323",
+  "commune": "Adja-Ouèrè",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Adjohoun",
+  "lat": 6.718031,
+  "lon": 2.483183,
+  "tel": "0157000445",
+  "commune": "Adjohoun",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Agbado",
+  "lat": 7.92808,
+  "lon": 1.97952,
+  "tel": "0122540555",
+  "commune": "Savalou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Agbodjèdo (Ex Lotus Blanc)",
+  "lat": 6.391656,
+  "lon": 2.447185,
+  "tel": "0121335445",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Aïdjèdo (Ex-Jeanne d’Arc)",
+  "lat": 6.383325,
+  "lon": 2.425137,
+  "tel": "0121323199",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Aïtchédji Séminaire",
+  "lat": 6.446927,
+  "lon": 2.334114,
+  "tel": "",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Akassato",
+  "lat": 6.511091,
+  "lon": 2.360702,
+  "tel": "0195846910",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Akossombo",
+  "lat": 6.378528,
+  "lon": 2.390244,
+  "tel": "0121381107",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Alafia",
+  "lat": 6.369414,
+  "lon": 2.415429,
+  "tel": "0121323442",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Alafia Plus",
+  "lat": 9.863196,
+  "lon": 2.715818,
+  "tel": "0190260210",
+  "commune": "N'Dali",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Alhéri Glodénou",
+  "lat": 6.52846,
+  "lon": 2.364129,
+  "tel": "",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Alpha Oméga Bazounkpa",
+  "lat": 6.389237,
+  "lon": 2.250421,
+  "tel": "0154445893",
+  "commune": "Ouidah",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Amen",
+  "lat": 6.366192,
+  "lon": 2.416479,
+  "tel": "0167478505",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Arafat",
+  "lat": 9.33421,
+  "lon": 2.65098,
+  "tel": "",
+  "commune": "Parakou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Asovic de Gouka",
+  "lat": 8.128105,
+  "lon": 1.965234,
+  "tel": "",
+  "commune": "Bantè",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Atinkanmey",
+  "lat": 6.361818,
+  "lon": 2.434385,
+  "tel": "0121315020",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Attogon",
+  "lat": 6.73047,
+  "lon": 2.163606,
+  "tel": "0196574367",
+  "commune": "Allada",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Ave Maria Carrefour Zakpo",
+  "lat": 7.1996,
+  "lon": 2.06965,
+  "tel": "0168002462",
+  "commune": "Bohicon",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Avotrou",
+  "lat": 6.377112,
+  "lon": 2.475377,
+  "tel": "0194012238",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Ayessi Godomey",
+  "lat": 6.385218,
+  "lon": 2.3454,
+  "tel": "",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Azally II",
+  "lat": 7.182001,
+  "lon": 1.993632,
+  "tel": "0122500370",
+  "commune": "Abomey",
+  "approx": true,
+  "src": "centre de la commune",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Azonnigbo",
+  "lat": 7.17544,
+  "lon": 2.06272,
+  "tel": "0122510363",
+  "commune": "Bohicon",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Banikanni",
+  "lat": 9.34069,
+  "lon": 2.62709,
+  "tel": "0123610484",
+  "commune": "Parakou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Bantè",
+  "lat": 8.40965,
+  "lon": 1.89107,
+  "tel": "0197894836",
+  "commune": "Bantè",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Beyerou",
+  "lat": 9.311402,
+  "lon": 2.603203,
+  "tel": "0196157731",
+  "commune": "Parakou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Bien Être",
+  "lat": 6.38186,
+  "lon": 2.472288,
+  "tel": "0160507050",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Bolarin",
+  "lat": 6.366,
+  "lon": 2.477,
+  "tel": "0121336423",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Bwendora",
+  "lat": 10.241506,
+  "lon": 2.677351,
+  "tel": "0195857984",
+  "commune": "Bembèrèkè",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Cadjehoun (Ex Vodjè)",
+  "lat": 6.36114,
+  "lon": 2.39788,
+  "tel": "0121304720",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Camp Guézo",
+  "lat": 6.357784,
+  "lon": 2.421814,
+  "tel": "0121313555",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Camp Séro Kpéra",
+  "lat": 9.350604,
+  "lon": 2.637346,
+  "tel": "0157280842",
+  "commune": "Parakou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Carrefour Gninnin",
+  "lat": 6.479102,
+  "lon": 2.329808,
+  "tel": "0164098015",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Carrefour Hubert K. MAGA",
+  "lat": 9.322162,
+  "lon": 2.61801,
+  "tel": "0195542763",
+  "commune": "Parakou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Carrefour Y de Igolo",
+  "lat": 6.653443,
+  "lon": 2.715551,
+  "tel": "0160601100",
+  "commune": "Ifangni",
+  "approx": false,
+  "src": "registre",
+  "zone": true
+ },
+ {
+  "n": "Centrale de Banikoara",
+  "lat": 11.29815,
+  "lon": 2.43401,
+  "tel": "",
+  "commune": "Banikoara",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Centrale de Houègbo",
+  "lat": 6.800715,
+  "lon": 2.172,
+  "tel": "0197669945",
+  "commune": "Toffo",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Centrale de Kpomassè",
+  "lat": 6.479239,
+  "lon": 2.034375,
+  "tel": "",
+  "commune": "Kpomasse",
+  "approx": true,
+  "src": "centre de la commune",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Cica Santé Akassato",
+  "lat": 6.50042,
+  "lon": 2.362117,
+  "tel": "0197098770",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Ciné Concorde",
+  "lat": 6.372211,
+  "lon": 2.451955,
+  "tel": "0121339343",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Cité Arconville",
+  "lat": 6.473351,
+  "lon": 2.353079,
+  "tel": "",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Cité de Paix (HOUEGBO) (Ex Saint Enfant Jesus de Houegbo)",
+  "lat": 6.811483,
+  "lon": 2.174923,
+  "tel": "0195943685",
+  "commune": "Toffo",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Cité des Bangana",
+  "lat": 10.333005,
+  "lon": 1.693204,
+  "tel": "0195846943",
+  "commune": "Kouandé",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Cité des Kobourou",
+  "lat": 9.33008,
+  "lon": 2.62138,
+  "tel": "0168594249",
+  "commune": "Parakou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Clément de Tchétti",
+  "lat": 7.929732,
+  "lon": 1.978095,
+  "tel": "0155079595",
+  "commune": "Savalou",
+  "approx": true,
+  "src": "centre de la commune",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Cléments de Patargo",
+  "lat": 9.710668,
+  "lon": 1.665161,
+  "tel": "",
+  "commune": "Djougou",
+  "approx": true,
+  "src": "centre de la commune",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Cœur d'Or",
+  "lat": 7.196864,
+  "lon": 2.062051,
+  "tel": "",
+  "commune": "Bohicon",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Confiance",
+  "lat": 9.39768,
+  "lon": 2.62046,
+  "tel": "0162741544",
+  "commune": "Parakou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Copargo",
+  "lat": 9.834496,
+  "lon": 1.549809,
+  "tel": "0195846917",
+  "commune": "Copargo",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Cristal Santé Agla Akplomey",
+  "lat": 6.378183,
+  "lon": 2.353478,
+  "tel": "0195497092",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Dagbédé de Vassého",
+  "lat": 6.360356,
+  "lon": 2.105245,
+  "tel": "",
+  "commune": "Ouidah",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Dara Fari (Ex Capitaine FariI)",
+  "lat": 11.85773,
+  "lon": 3.39165,
+  "tel": "0195337586",
+  "commune": "Malanville",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Dassa Carrefour",
+  "lat": 7.78003,
+  "lon": 2.1837,
+  "tel": "0166667021",
+  "commune": "Dassa-Zoumè",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie De L’Aigle Royal",
+  "lat": 6.364122,
+  "lon": 2.364122,
+  "tel": "",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie De la Centrale Maria-Gleta 2 (Pharmacie Camp Guézo 2)",
+  "lat": 6.42898,
+  "lon": 2.301466,
+  "tel": "0195953290",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie De la Haie Vive",
+  "lat": 6.35674,
+  "lon": 2.39999,
+  "tel": "",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie De la Mosquée Centrale Zongo",
+  "lat": 6.357734,
+  "lon": 2.423448,
+  "tel": "0121311828",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie De la Paix",
+  "lat": 6.365718,
+  "lon": 2.407883,
+  "tel": "0121303865",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie De la Savane",
+  "lat": 7.9702,
+  "lon": 2.23996,
+  "tel": "0122540082",
+  "commune": "Glazoué",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie De la Vallée de l’Ouémé",
+  "lat": 6.669758,
+  "lon": 2.497367,
+  "tel": "0197694813",
+  "commune": "Adjohoun",
+  "approx": false,
+  "src": "osm",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie De l'Abattoir",
+  "lat": 6.3687,
+  "lon": 2.4843,
+  "tel": "0195846922",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie De l'Amitié",
+  "lat": 6.382337,
+  "lon": 2.379285,
+  "tel": "0121300512",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie De l'Atacora",
+  "lat": 10.307908,
+  "lon": 1.378977,
+  "tel": "0147808049",
+  "commune": "Natitingou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie De l'Espérance",
+  "lat": 6.38222,
+  "lon": 2.414606,
+  "tel": "0121324069",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie De l'Etoile",
+  "lat": 6.369913,
+  "lon": 2.412053,
+  "tel": "",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie De l'immaculée Conception",
+  "lat": 6.43978,
+  "lon": 2.32236,
+  "tel": "0197949672",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Dèkoungbé",
+  "lat": 6.383325,
+  "lon": 2.332769,
+  "tel": "0195428824",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Déo Gratias Godomey",
+  "lat": 6.38667,
+  "lon": 2.29533,
+  "tel": "0196217914",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Des 3 banques",
+  "lat": 9.34611,
+  "lon": 2.62526,
+  "tel": "0195682078",
+  "commune": "Parakou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Des Collines",
+  "lat": 7.777585,
+  "lon": 2.193816,
+  "tel": "0122530077",
+  "commune": "Dassa-Zoumè",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Des musées d'Abomey",
+  "lat": 7.191902,
+  "lon": 1.992965,
+  "tel": "",
+  "commune": "Abomey",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Dhanvantari ma",
+  "lat": 11.134075,
+  "lon": 2.941168,
+  "tel": "0151452236",
+  "commune": "Kandi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Divine Miséricorde de Akodeha",
+  "lat": 6.404197,
+  "lon": 1.884086,
+  "tel": "",
+  "commune": "Comè",
+  "approx": true,
+  "src": "centre de la commune",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Don de Dieu (Cotonou)",
+  "lat": 6.361346,
+  "lon": 2.379678,
+  "tel": "0195966842",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Don de Dieu (Nikki)",
+  "lat": 9.934521,
+  "lon": 3.209103,
+  "tel": "0123144935",
+  "commune": "Nikki",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Donan de Savalou",
+  "lat": 7.937392,
+  "lon": 1.979494,
+  "tel": "",
+  "commune": "Savalou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Du Campus (Parakou)",
+  "lat": 9.32831,
+  "lon": 2.61408,
+  "tel": "0197517179",
+  "commune": "Parakou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Du Campus UAC",
+  "lat": 6.425186,
+  "lon": 2.348485,
+  "tel": "0195064073",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "osm",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Du Carrefour Toviklin",
+  "lat": 6.890177,
+  "lon": 1.827282,
+  "tel": "",
+  "commune": "Toviklin",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Du Château d’eau",
+  "lat": 6.450302,
+  "lon": 2.344631,
+  "tel": "0121360018",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Du Lac",
+  "lat": 6.4466,
+  "lon": 2.35472,
+  "tel": "0121360162",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Du Lycée",
+  "lat": 9.35214,
+  "lon": 2.61629,
+  "tel": "0197989156",
+  "commune": "Parakou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Du Marché Abomey",
+  "lat": 7.18183,
+  "lon": 1.987,
+  "tel": "0122500316",
+  "commune": "Abomey",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Du Marché Saint Michel",
+  "lat": 6.370777,
+  "lon": 2.425583,
+  "tel": "",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Du Plateau",
+  "lat": 9.38243,
+  "lon": 2.63422,
+  "tel": "0196148149",
+  "commune": "Parakou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Du Port",
+  "lat": 6.3512,
+  "lon": 2.4321,
+  "tel": "0195490433",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Du Rond Point",
+  "lat": 6.362938,
+  "lon": 2.413702,
+  "tel": "0121302709",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Du Sahel (décès)",
+  "lat": 11.86211,
+  "lon": 3.39302,
+  "tel": "0123670182",
+  "commune": "Malanville",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Eden d'Ourbouga",
+  "lat": 10.270869,
+  "lon": 1.379275,
+  "tel": "0156681905",
+  "commune": "Natitingou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie El Béthesda",
+  "lat": 6.66127,
+  "lon": 2.160224,
+  "tel": "0196213030",
+  "commune": "Allada",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie El-Shadday Choukran",
+  "lat": 9.375643,
+  "lon": 2.614361,
+  "tel": "0158013286",
+  "commune": "Parakou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Emmanuel",
+  "lat": 6.444688,
+  "lon": 2.341831,
+  "tel": "0197075867",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Enoryves",
+  "lat": 6.9722,
+  "lon": 2.6529,
+  "tel": "0195488509",
+  "commune": "Pobè",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Espace Santé",
+  "lat": 6.383325,
+  "lon": 2.332769,
+  "tel": "0121352256",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Esplanade Dantokpa (Ex Des 4 Thérapies)",
+  "lat": 6.36945,
+  "lon": 2.430383,
+  "tel": "0121323330",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Etoile de Kpokon",
+  "lat": 7.17544,
+  "lon": 2.06374,
+  "tel": "",
+  "commune": "Bohicon",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Eyitayo de Womey",
+  "lat": 6.404078,
+  "lon": 2.307069,
+  "tel": "0190043735",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Eyram",
+  "lat": 6.624407,
+  "lon": 1.902607,
+  "tel": "0152270018",
+  "commune": "Bopa",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Fèmi",
+  "lat": 6.380983,
+  "lon": 2.431612,
+  "tel": "0197684731",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Fidjrossè",
+  "lat": 6.364224,
+  "lon": 2.384594,
+  "tel": "0121301973",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Fidjrossè Plage",
+  "lat": 6.3539,
+  "lon": 2.35592,
+  "tel": "0195453321",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Fifamè",
+  "lat": 6.527985,
+  "lon": 2.350457,
+  "tel": "0164678989",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Fleuve de vie",
+  "lat": 6.43619,
+  "lon": 2.342562,
+  "tel": "",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Forum Santé",
+  "lat": 6.367815,
+  "lon": 2.424268,
+  "tel": "0169591307",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Ganhi",
+  "lat": 6.355174,
+  "lon": 2.437043,
+  "tel": "0160805039",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Ganou (Ex Guéma)",
+  "lat": 9.38862,
+  "lon": 2.62217,
+  "tel": "0197893327",
+  "commune": "Parakou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Gbèdjromédé",
+  "lat": 6.383476,
+  "lon": 2.4137,
+  "tel": "0121321752",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Gbégamey (Ex CCB)",
+  "lat": 6.363727,
+  "lon": 2.408434,
+  "tel": "0121303249",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Gbèna",
+  "lat": 6.362229,
+  "lon": 2.081164,
+  "tel": "0191909115",
+  "commune": "Ouidah",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Gloria Déi de Dogbo",
+  "lat": 6.801405,
+  "lon": 1.781282,
+  "tel": "0122463130",
+  "commune": "Dogbo",
+  "approx": true,
+  "src": "centre de la commune",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Godomey Centre",
+  "lat": 6.393826,
+  "lon": 2.340709,
+  "tel": "0121351095",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Godomey Fignonhou",
+  "lat": 6.374202,
+  "lon": 2.338554,
+  "tel": "0196953506",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Godomey PK 14",
+  "lat": 6.386726,
+  "lon": 2.323386,
+  "tel": "0121001185",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Gorobani",
+  "lat": 9.345841,
+  "lon": 2.571802,
+  "tel": "",
+  "commune": "Parakou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Gratias Minontchou",
+  "lat": 6.392467,
+  "lon": 2.45205,
+  "tel": "",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Hèdomey Dekoungbe",
+  "lat": 6.370866,
+  "lon": 2.317341,
+  "tel": "0195188199",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Hêvié",
+  "lat": 6.408485,
+  "lon": 2.264268,
+  "tel": "0121006994",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Hillacondji Don de Dieu (Ex Notre Dame du perpétuel secours)",
+  "lat": 6.25277,
+  "lon": 1.643871,
+  "tel": "",
+  "commune": "Grand-Popo",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Hôtel de Ville",
+  "lat": 6.416471,
+  "lon": 1.86481,
+  "tel": "0150161708",
+  "commune": "Comè",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Houéfa de Sodohoué",
+  "lat": 7.17142,
+  "lon": 2.08999,
+  "tel": "0194125648",
+  "commune": "Bohicon",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Houénoussou",
+  "lat": 6.39224,
+  "lon": 2.33346,
+  "tel": "0121351792",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Houeze Pharma",
+  "lat": 8.8818,
+  "lon": 2.5999,
+  "tel": "0165426555",
+  "commune": "Tchaourou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Hounchédé",
+  "lat": 6.382,
+  "lon": 2.4636,
+  "tel": "0121330039",
+  "commune": "Cotonou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Iita",
+  "lat": 6.4135,
+  "lon": 2.33251,
+  "tel": "0195441946",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Imane",
+  "lat": 9.36391,
+  "lon": 2.63951,
+  "tel": "0160594509",
+  "commune": "Parakou",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Ireti",
+  "lat": 7.985217,
+  "lon": 2.541758,
+  "tel": "0197477036",
+  "commune": "Savè",
+  "approx": true,
+  "src": "centre de la commune",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Jack & cie",
+  "lat": 6.609401,
+  "lon": 2.358393,
+  "tel": "0197881091",
+  "commune": "Abomey-Calavi",
+  "approx": false,
+  "src": "registre",
+  "zone": false
+ },
+ {
+  "n": "Pharmacie Ita Sumba",
+  "lat": 6.6873794,
+  "lon": 2.7662349,
+  "tel": "",
+  "commune": "Ifangni",
+  "approx": false,
+  "src": "osm",
+  "zone": true
+ }
+]

@@ -1,0 +1,2562 @@
+[
+ {
+  "commune": "Adjarra",
+  "arrondissement": "adjarra-i",
+  "slug": "adovie",
+  "n": "Adovié",
+  "lat": 6.529611,
+  "lon": 2.6578782,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "adjarra-i",
+  "slug": "adovie-alaga",
+  "n": "Adovié Alaga",
+  "lat": 6.5321601,
+  "lon": 2.6608046,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "adjarra-i",
+  "slug": "ahouandji",
+  "n": "Ahouandji",
+  "lat": 6.5311648,
+  "lon": 2.663426,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "adjarra-i",
+  "slug": "hounhoueko",
+  "n": "Hounhouèko",
+  "lat": 6.5329089,
+  "lon": 2.6671455,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "adjarra-i",
+  "slug": "hounsinvie",
+  "n": "Hounsinvié",
+  "lat": 6.5265863,
+  "lon": 2.6663953,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "adjarra-i",
+  "slug": "hounve-adjarra",
+  "n": "Hounvè-Adjarra",
+  "lat": 6.527118,
+  "lon": 2.6627116,
+  "precision": "exacte",
+  "src": "nominatim"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "adjarra-i",
+  "slug": "sedje-gbeta",
+  "n": "Sèdjè-Gbéta",
+  "lat": 6.5299248500000004,
+  "lon": 2.6630602,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement adjarra-i"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "adjarra-ii",
+  "slug": "adjinan",
+  "n": "Adjinan",
+  "lat": 6.5246411,
+  "lon": 2.6741339,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "adjarra-ii",
+  "slug": "adjinan-aga",
+  "n": "Adjinan-Aga",
+  "lat": 6.5247939,
+  "lon": 2.6695868,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "adjarra-ii",
+  "slug": "agboto",
+  "n": "Agboto",
+  "lat": 6.5141819,
+  "lon": 2.6717604,
+  "precision": "exacte",
+  "src": "nominatim"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "adjarra-ii",
+  "slug": "drogbo",
+  "n": "Drogbo",
+  "lat": 6.5192728,
+  "lon": 2.6779601,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "adjarra-ii",
+  "slug": "houegbo-3",
+  "n": "Houêgbo",
+  "lat": 6.5270279,
+  "lon": 2.6733772,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "adjarra-ii",
+  "slug": "kpota-adjarra-ii",
+  "n": "Kpota-Adjarra II",
+  "lat": 6.5293909,
+  "lon": 2.6693088,
+  "precision": "exacte",
+  "src": "nominatim"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "adjarra-ii",
+  "slug": "sota",
+  "n": "Sota",
+  "lat": 6.511006,
+  "lon": 2.6658195,
+  "precision": "exacte",
+  "src": "nominatim"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "adjarra-ii",
+  "slug": "sota-tcheme",
+  "n": "Sota-Tchémè",
+  "lat": 6.5214735,
+  "lon": 2.6717066714285713,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement adjarra-ii"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "aglogbe",
+  "slug": "agbomey-takplikpo",
+  "n": "Agbomey-Takplikpo",
+  "lat": 6.4521885,
+  "lon": 2.6818713,
+  "precision": "proche",
+  "src": "osm ~ Agbomey-Takpliko"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "aglogbe",
+  "slug": "aglogbe",
+  "n": "Aglogbé",
+  "lat": 6.4825959,
+  "lon": 2.6725745,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "aglogbe",
+  "slug": "ayihounzo",
+  "n": "Ayihounzo",
+  "lat": 6.4825959,
+  "lon": 2.6725745,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement aglogbe"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "aglogbe",
+  "slug": "bokovi-tchaka",
+  "n": "Bokovi-Tchaka",
+  "lat": 6.4649666,
+  "lon": 2.688865,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "aglogbe",
+  "slug": "do-hongla",
+  "n": "Do-Hongla",
+  "lat": 6.4753149,
+  "lon": 2.6966071,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "aglogbe",
+  "slug": "hahame",
+  "n": "Hahamè",
+  "lat": 6.4731075,
+  "lon": 2.669519,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "aglogbe",
+  "slug": "sedje",
+  "n": "Sèdjè",
+  "lat": 6.4700217,
+  "lon": 2.6800848,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement aglogbe"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "aglogbe",
+  "slug": "tokome",
+  "n": "Tokomè",
+  "lat": 6.4700217,
+  "lon": 2.6800848,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "aglogbe",
+  "slug": "vidjinan",
+  "n": "Vidjinan",
+  "lat": 6.4685332,
+  "lon": 2.6682733,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "honvie",
+  "slug": "adjati-djogbehoue",
+  "n": "Adjati-Djogbèhouè",
+  "lat": 6.5277474,
+  "lon": 2.6557564,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "honvie",
+  "slug": "adjati-vedo",
+  "n": "Adjati-vèdo",
+  "lat": 6.5273518,
+  "lon": 2.6515778,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "honvie",
+  "slug": "djevie-wadon",
+  "n": "Djèvié-Wadon",
+  "lat": 6.5129399,
+  "lon": 2.6473101,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "honvie",
+  "slug": "dossuvie",
+  "n": "Dossuvié",
+  "lat": 6.52158092,
+  "lon": 2.64959918,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement honvie"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "honvie",
+  "slug": "gassako",
+  "n": "Gassako",
+  "lat": 6.5050255,
+  "lon": 2.6630527,
+  "precision": "proche",
+  "src": "osm ~ Epp Gasako"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "honvie",
+  "slug": "honvie-centre",
+  "n": "Honvié centre",
+  "lat": 6.52158092,
+  "lon": 2.64959918,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement honvie"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "honvie",
+  "slug": "hounsa-assiogbossa",
+  "n": "Hounsa-Assiogbossa",
+  "lat": 6.5225606,
+  "lon": 2.6503028,
+  "precision": "exacte",
+  "src": "nominatim"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "honvie",
+  "slug": "kpadovie",
+  "n": "Kpadovié",
+  "lat": 6.5173049,
+  "lon": 2.6430488,
+  "precision": "exacte",
+  "src": "nominatim"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "honvie",
+  "slug": "kpadovie-gbada",
+  "n": "Kpadovié-Gbada",
+  "lat": 6.5241603,
+  "lon": 2.6462398,
+  "precision": "proche",
+  "src": "osm ~ Kpovié-Gbada"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "malanhoui",
+  "slug": "agaougbeta",
+  "n": "Agaougbèta",
+  "lat": 6.4764585,
+  "lon": 2.6644801,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "malanhoui",
+  "slug": "agata",
+  "n": "Agata",
+  "lat": 6.5097612,
+  "lon": 2.6469297,
+  "precision": "exacte",
+  "src": "nominatim"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "malanhoui",
+  "slug": "anagbo",
+  "n": "Anagbo",
+  "lat": 6.4993215,
+  "lon": 2.6839471,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "malanhoui",
+  "slug": "hevie-kpota",
+  "n": "Hêvié-Kpota",
+  "lat": 6.4931505,
+  "lon": 2.6560594,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "malanhoui",
+  "slug": "malanhoui",
+  "n": "Malanhoui",
+  "lat": 6.4876381,
+  "lon": 2.6604013,
+  "precision": "proche",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "malanhoui",
+  "slug": "malanhoui-kpodo",
+  "n": "Malanhoui-Kpodo",
+  "lat": 6.4823991,
+  "lon": 2.6604083,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "malanhoui",
+  "slug": "oueke",
+  "n": "Ouèkè",
+  "lat": 6.4843446,
+  "lon": 2.6873543,
+  "precision": "exacte",
+  "src": "nominatim"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "malanhoui",
+  "slug": "tanme",
+  "n": "Tanmè",
+  "lat": 6.4987704,
+  "lon": 2.6582618,
+  "precision": "proche",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "malanhoui",
+  "slug": "yevie",
+  "n": "Yèvié",
+  "lat": 6.5096821,
+  "lon": 2.6482595,
+  "precision": "exacte",
+  "src": "nominatim"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "mededjonou",
+  "slug": "alladako",
+  "n": "Alladako",
+  "lat": 6.5078813,
+  "lon": 2.6860392,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "mededjonou",
+  "slug": "alladako-degoeto",
+  "n": "Alladako-Dégoèto",
+  "lat": 6.5176151,
+  "lon": 2.6749353,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "mededjonou",
+  "slug": "djavi",
+  "n": "Djavi",
+  "lat": 6.5130194,
+  "lon": 2.6931412,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "mededjonou",
+  "slug": "djavi-zebe",
+  "n": "Djavi-Zèbè",
+  "lat": 6.5162356,
+  "lon": 2.6860477,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "mededjonou",
+  "slug": "gbangnito",
+  "n": "Gbangnito",
+  "lat": 6.4927443,
+  "lon": 2.6859534,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "mededjonou",
+  "slug": "gbehamey",
+  "n": "Gbéhamey",
+  "lat": 6.5101413,
+  "lon": 2.6728614,
+  "precision": "proche",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "mededjonou",
+  "slug": "lindja-dangbo",
+  "n": "Lindja-Dangbo",
+  "lat": 6.4895996,
+  "lon": 2.703672,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "mededjonou",
+  "slug": "mededjonou",
+  "n": "Médédjonou",
+  "lat": 6.5007957,
+  "lon": 2.7008488,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "mededjonou",
+  "slug": "mededjonou-gbehadji",
+  "n": "Médédjonou-Gbéhadji",
+  "lat": 6.4957428,
+  "lon": 2.6992667,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "mededjonou",
+  "slug": "seme",
+  "n": "Sèmè",
+  "lat": 6.490042,
+  "lon": 2.695325,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Adjarra",
+  "arrondissement": "mededjonou",
+  "slug": "tchakou",
+  "n": "Tchakou",
+  "lat": 6.481178,
+  "lon": 2.7080011,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "atchoukpa",
+  "slug": "male",
+  "n": "Malé",
+  "lat": 6.5394731,
+  "lon": 2.6324618,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement atchoukpa"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "atchoukpa",
+  "slug": "male-houngo",
+  "n": "Malé-Houngo",
+  "lat": 6.5394731,
+  "lon": 2.6324618,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement atchoukpa"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "atchoukpa",
+  "slug": "ouindodji",
+  "n": "Ouindodji",
+  "lat": 6.5394731,
+  "lon": 2.6324618,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement atchoukpa"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "atchoukpa",
+  "slug": "tanzoun",
+  "n": "Tanzoun",
+  "lat": 6.5394731,
+  "lon": 2.6324618,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement atchoukpa"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "atchoukpa",
+  "slug": "tanzoun-bliguede",
+  "n": "Tanzoun Bliguédé",
+  "lat": 6.5358595,
+  "lon": 2.6270877,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "atchoukpa",
+  "slug": "tchoukou-daho",
+  "n": "Tchoukou-Daho",
+  "lat": 6.5394731,
+  "lon": 2.6324618,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement atchoukpa"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "atchoukpa",
+  "slug": "todedji",
+  "n": "Todédji",
+  "lat": 6.540467,
+  "lon": 2.6430487,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "atchoukpa",
+  "slug": "tokpa-yonhossou",
+  "n": "Tokpa-Yonhossou",
+  "lat": 6.5509916,
+  "lon": 2.6235945,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "atchoukpa",
+  "slug": "vodenou",
+  "n": "Vodénou",
+  "lat": 6.5447477,
+  "lon": 2.6283616,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "atchoukpa",
+  "slug": "zoungue",
+  "n": "Zounguè",
+  "lat": 6.5439376,
+  "lon": 2.6364869,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "avrankou",
+  "slug": "alawa",
+  "n": "Alawa",
+  "lat": 6.5722763,
+  "lon": 2.6505535,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "avrankou",
+  "slug": "avaligbo",
+  "n": "Avaligbo",
+  "lat": 6.5488942,
+  "lon": 2.6691889,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "avrankou",
+  "slug": "dangbodji",
+  "n": "Dangbodji",
+  "lat": 6.568357,
+  "lon": 2.6584542,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "avrankou",
+  "slug": "gbegodo",
+  "n": "Gbégodo",
+  "lat": 6.5565847,
+  "lon": 2.6757242,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "avrankou",
+  "slug": "houedakome",
+  "n": "Houédakomè",
+  "lat": 6.5528666,
+  "lon": 2.6645668,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "avrankou",
+  "slug": "houeze",
+  "n": "Houézè",
+  "lat": 6.5623633,
+  "lon": 2.6608597,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "avrankou",
+  "slug": "houndome-aligo",
+  "n": "Houndomè-Aligo",
+  "lat": 6.5604703,
+  "lon": 2.6433829,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "avrankou",
+  "slug": "kogbome",
+  "n": "Kogbomè",
+  "lat": 6.5491169,
+  "lon": 2.6617543,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "avrankou",
+  "slug": "latche-houezounme",
+  "n": "Latchè-Houèzounmè",
+  "lat": 6.5527034,
+  "lon": 2.6523185,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "avrankou",
+  "slug": "sedje-avrankou",
+  "n": "Sèdjè-Avrankou",
+  "lat": 6.552401,
+  "lon": 2.6598011,
+  "precision": "exacte",
+  "src": "nominatim"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "djomon",
+  "slug": "affandji-tanme",
+  "n": "Affandji-Tanmè",
+  "lat": 6.5690555,
+  "lon": 2.6235194,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement djomon"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "djomon",
+  "slug": "ahovo",
+  "n": "Ahovo",
+  "lat": 6.5662132,
+  "lon": 2.6372243,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "djomon",
+  "slug": "bokousso",
+  "n": "Bokousso",
+  "lat": 6.5690555,
+  "lon": 2.6235194,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement djomon"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "djomon",
+  "slug": "danme-kpossou",
+  "n": "Danmè-Kpossou",
+  "lat": 6.5690555,
+  "lon": 2.6235194,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement djomon"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "djomon",
+  "slug": "djomon",
+  "n": "Djomon",
+  "lat": 6.5690555,
+  "lon": 2.6235194,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "djomon",
+  "slug": "gbetchou",
+  "n": "Gbétchou",
+  "lat": 6.5887244,
+  "lon": 2.6352742,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "djomon",
+  "slug": "gbodje-djomon",
+  "n": "Gbodjè-Djomon",
+  "lat": 6.5690555,
+  "lon": 2.6235194,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement djomon"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "djomon",
+  "slug": "houeli",
+  "n": "Houéli",
+  "lat": 6.5690555,
+  "lon": 2.6235194,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement djomon"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "djomon",
+  "slug": "houngo",
+  "n": "Houngo",
+  "lat": 6.5690555,
+  "lon": 2.6235194,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement djomon"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "djomon",
+  "slug": "lotin-gbedjehouin",
+  "n": "Lotin-Gbèdjèhouin",
+  "lat": 6.5690555,
+  "lon": 2.6235194,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement djomon"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "djomon",
+  "slug": "lotin-gbegodo",
+  "n": "Lotin-Gbégodo",
+  "lat": 6.5690555,
+  "lon": 2.6235194,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement djomon"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "djomon",
+  "slug": "sedje-ahovo",
+  "n": "Sèdjè-Ahovo",
+  "lat": 6.5643003,
+  "lon": 2.6265139,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "djomon",
+  "slug": "sekanme",
+  "n": "Sèkanmè",
+  "lat": 6.582107,
+  "lon": 2.6484214,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "gbozoume",
+  "slug": "agamadin",
+  "n": "Agamadin",
+  "lat": 6.585201,
+  "lon": 2.6636853,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "gbozoume",
+  "slug": "agbomasse",
+  "n": "Agbomassè",
+  "lat": 6.5796835,
+  "lon": 2.6698967,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "gbozoume",
+  "slug": "gbozounme",
+  "n": "Gbozounmè",
+  "lat": 6.5800317,
+  "lon": 2.6743125,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "gbozoume",
+  "slug": "houngon-djinon",
+  "n": "Houngon-Djinon",
+  "lat": 6.5687765,
+  "lon": 2.683196,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "gbozoume",
+  "slug": "seligon",
+  "n": "Séligon",
+  "lat": 6.593302,
+  "lon": 2.6674511,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "kouti",
+  "slug": "affomadje-kada",
+  "n": "Affomadjè-Kada",
+  "lat": 6.6053687,
+  "lon": 2.6494253,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement kouti"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "kouti",
+  "slug": "gbagla-ganfan",
+  "n": "Gbagla-Ganfan",
+  "lat": 6.6053687,
+  "lon": 2.6494253,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement kouti"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "kouti",
+  "slug": "gbagla-ganfan-flonou",
+  "n": "Gbagla-Ganfan Flonou",
+  "lat": 6.6053687,
+  "lon": 2.6494253,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement kouti"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "kouti",
+  "slug": "gbagla-koke",
+  "n": "Gbagla-Koké",
+  "lat": 6.6053687,
+  "lon": 2.6494253,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement kouti"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "kouti",
+  "slug": "gbohoungo",
+  "n": "Gbohoungo",
+  "lat": 6.6053687,
+  "lon": 2.6494253,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement kouti"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "kouti",
+  "slug": "kouti-karo",
+  "n": "Kouti-Karo",
+  "lat": 6.6053687,
+  "lon": 2.6494253,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement kouti"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "kouti",
+  "slug": "kouti-logon",
+  "n": "Kouti-Logon",
+  "lat": 6.6111872,
+  "lon": 2.6522211,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "kouti",
+  "slug": "kouti-yenawa",
+  "n": "Kouti-Yénawa",
+  "lat": 6.6053687,
+  "lon": 2.6494253,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement kouti"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "kouti",
+  "slug": "loko-dave",
+  "n": "Loko-Davé",
+  "lat": 6.5991262,
+  "lon": 2.6384479,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "kouti",
+  "slug": "tokpo",
+  "n": "Tokpo",
+  "lat": 6.5917258,
+  "lon": 2.651761,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "ouanho",
+  "slug": "gbakpo-acle",
+  "n": "Gbakpo-Aclé",
+  "lat": 6.5266109,
+  "lon": 2.6367594,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "ouanho",
+  "slug": "gbakpo-yenou",
+  "n": "Gbakpo-Yénou",
+  "lat": 6.5225693,
+  "lon": 2.6409463,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "ouanho",
+  "slug": "hehoun",
+  "n": "Hèhoun",
+  "lat": 6.5340839,
+  "lon": 2.6343748,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "ouanho",
+  "slug": "ouanho",
+  "n": "Ouanho",
+  "lat": 6.5330717,
+  "lon": 2.6492687,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "ouanho",
+  "slug": "tchakla",
+  "n": "Tchakla",
+  "lat": 6.5365018,
+  "lon": 2.6530695,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "sado",
+  "slug": "danme-tovihoudji",
+  "n": "Danmè-Tovihoudji",
+  "lat": 6.548693,
+  "lon": 2.6838127,
+  "precision": "proche",
+  "src": "osm ~ Danmè-Tovihoundji"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "sado",
+  "slug": "kate-kliko",
+  "n": "Katé-kliko",
+  "lat": 6.5475445,
+  "lon": 2.7000189,
+  "precision": "exacte",
+  "src": "nominatim"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "sado",
+  "slug": "kotan",
+  "n": "Kotan",
+  "lat": 6.5580967,
+  "lon": 2.6910496,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "sado",
+  "slug": "sado",
+  "n": "Sado",
+  "lat": 6.5386336,
+  "lon": 2.6980662,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "sado",
+  "slug": "vagnon",
+  "n": "Vagnon",
+  "lat": 6.5475205,
+  "lon": 2.6804295,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Avrankou",
+  "arrondissement": "sado",
+  "slug": "wamon",
+  "n": "Wamon",
+  "lat": 6.5321529,
+  "lon": 2.6919722,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Aguégués",
+  "arrondissement": "avagbodji",
+  "slug": "akpodon",
+  "n": "Akpodon",
+  "lat": 6.5211599,
+  "lon": 2.5405309,
+  "precision": "proche",
+  "src": "osm ~ Akpadon"
+ },
+ {
+  "commune": "Aguégués",
+  "arrondissement": "avagbodji",
+  "slug": "be-mbe",
+  "n": "Be'mbè",
+  "lat": 6.5229364,
+  "lon": 2.5358817,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement avagbodji"
+ },
+ {
+  "commune": "Aguégués",
+  "arrondissement": "avagbodji",
+  "slug": "be-mbe-akpa",
+  "n": "Be'mbè Akpa",
+  "lat": 6.5229364,
+  "lon": 2.5358817,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement avagbodji"
+ },
+ {
+  "commune": "Aguégués",
+  "arrondissement": "avagbodji",
+  "slug": "djekpe",
+  "n": "Djèkpé",
+  "lat": 6.5200885,
+  "lon": 2.5379663,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Aguégués",
+  "arrondissement": "avagbodji",
+  "slug": "gbodje",
+  "n": "Gbodjè",
+  "lat": 6.5025134,
+  "lon": 2.53723,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Aguégués",
+  "arrondissement": "avagbodji",
+  "slug": "goussa",
+  "n": "Goussa",
+  "lat": 6.5216076,
+  "lon": 2.5376484,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Aguégués",
+  "arrondissement": "avagbodji",
+  "slug": "houinta",
+  "n": "Houinta",
+  "lat": 6.5246116,
+  "lon": 2.5353685,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Aguégués",
+  "arrondissement": "houedome",
+  "slug": "agbodjedo-houedome",
+  "n": "Agbodjèdo-Houedome",
+  "lat": 6.4822938,
+  "lon": 2.5459246,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement houedome"
+ },
+ {
+  "commune": "Aguégués",
+  "arrondissement": "houedome",
+  "slug": "aholoukome",
+  "n": "Aholoukomè",
+  "lat": 6.4815547,
+  "lon": 2.5466327,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Aguégués",
+  "arrondissement": "houedome",
+  "slug": "akodji",
+  "n": "Akodji",
+  "lat": 6.4899674,
+  "lon": 2.5513087,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Aguégués",
+  "arrondissement": "houedome",
+  "slug": "akpakome",
+  "n": "Akpakomè",
+  "lat": 6.4804771,
+  "lon": 2.5452504,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Aguégués",
+  "arrondissement": "houedome",
+  "slug": "akpoloukome",
+  "n": "Akpoloukomè",
+  "lat": 6.4831001,
+  "lon": 2.5481829,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Aguégués",
+  "arrondissement": "houedome",
+  "slug": "dogodo",
+  "n": "Dogodo",
+  "lat": 6.4795932,
+  "lon": 2.5475911,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Aguégués",
+  "arrondissement": "houedome",
+  "slug": "somayi",
+  "n": "Somayi",
+  "lat": 6.4722858,
+  "lon": 2.5477826,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Aguégués",
+  "arrondissement": "houedome",
+  "slug": "zinviekome",
+  "n": "Zinviékomè",
+  "lat": 6.4864038,
+  "lon": 2.5478716,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Aguégués",
+  "arrondissement": "zoungame",
+  "slug": "aniviekome",
+  "n": "Aniviékomè",
+  "lat": 6.4462074,
+  "lon": 2.5427048,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Aguégués",
+  "arrondissement": "zoungame",
+  "slug": "djigbekome",
+  "n": "Djigbékomè",
+  "lat": 6.4502379,
+  "lon": 2.5414966,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Aguégués",
+  "arrondissement": "zoungame",
+  "slug": "donoukpa",
+  "n": "Donoukpa",
+  "lat": 6.4653009,
+  "lon": 2.5475295,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Aguégués",
+  "arrondissement": "zoungame",
+  "slug": "kindji-zoungame",
+  "n": "Kindji-Zoungame",
+  "lat": 6.4515774,
+  "lon": 2.5427265,
+  "precision": "exacte",
+  "src": "nominatim"
+ },
+ {
+  "commune": "Aguégués",
+  "arrondissement": "zoungame",
+  "slug": "kintokome",
+  "n": "Kintokomè",
+  "lat": 6.456638,
+  "lon": 2.5451823,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Aguégués",
+  "arrondissement": "zoungame",
+  "slug": "sohekome",
+  "n": "Sohèkomè",
+  "lat": 6.4603681,
+  "lon": 2.5445626,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Aguégués",
+  "arrondissement": "zoungame",
+  "slug": "trankome",
+  "n": "Trankomè",
+  "lat": 6.4637949,
+  "lon": 2.5461603,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Aguégués",
+  "arrondissement": "zoungame",
+  "slug": "woundekome",
+  "n": "Woundékomè",
+  "lat": 6.4538866,
+  "lon": 2.5445446,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "dangbo",
+  "slug": "dangbo",
+  "n": "Dangbo",
+  "lat": 6.5850619,
+  "lon": 2.5508708,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "dangbo",
+  "slug": "dangbo-honme",
+  "n": "Dangbo Honmè",
+  "lat": 6.6125434,
+  "lon": 2.5542697,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "dangbo",
+  "slug": "dogla",
+  "n": "Dogla",
+  "lat": 6.5962079,
+  "lon": 2.5434557,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "dangbo",
+  "slug": "dokome",
+  "n": "Dokomè",
+  "lat": 6.5834849,
+  "lon": 2.5485492,
+  "precision": "proche",
+  "src": "osm ~ Dokomey"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "dangbo",
+  "slug": "ke",
+  "n": "Kè",
+  "lat": 6.5843055,
+  "lon": 2.5442684,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "dangbo",
+  "slug": "kodekpeme",
+  "n": "Kodékpémè",
+  "lat": 6.5850619,
+  "lon": 2.5508708,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement dangbo"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "dangbo",
+  "slug": "monnotokpa",
+  "n": "Monnotokpa",
+  "lat": 6.5747984,
+  "lon": 2.5414574,
+  "precision": "proche",
+  "src": "osm ~ Monotokpa"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "dangbo",
+  "slug": "tove-dangbo",
+  "n": "Tovè Dangbo",
+  "lat": 6.5865544,
+  "lon": 2.537198,
+  "precision": "exacte",
+  "src": "nominatim"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "dekin",
+  "slug": "affio",
+  "n": "Affio",
+  "lat": 6.5662073,
+  "lon": 2.5154477,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement dekin"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "dekin",
+  "slug": "aligbo",
+  "n": "Aligbo",
+  "lat": 6.5662073,
+  "lon": 2.5154477,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement dekin"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "dekin",
+  "slug": "hounhoue",
+  "n": "Hounhouè",
+  "lat": 6.5662073,
+  "lon": 2.5154477,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement dekin"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "dekin",
+  "slug": "kodekpeme-2",
+  "n": "Kodékpémè",
+  "lat": 6.5662073,
+  "lon": 2.5154477,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement dekin"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "dekin",
+  "slug": "togbohounsou",
+  "n": "Togbohounsou",
+  "lat": 6.5662073,
+  "lon": 2.5154477,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement dekin"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "gbeko",
+  "slug": "agbanta",
+  "n": "Agbanta",
+  "lat": 6.6179998,
+  "lon": 2.4478902,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "gbeko",
+  "slug": "allanwadan",
+  "n": "Allanwadan",
+  "lat": 6.6056876,
+  "lon": 2.4497739,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement gbeko"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "gbeko",
+  "slug": "danko",
+  "n": "Danko",
+  "lat": 6.6268245,
+  "lon": 2.4577009,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "gbeko",
+  "slug": "gbeko-centre",
+  "n": "Gbéko centre",
+  "lat": 6.6056876,
+  "lon": 2.4497739,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "gbeko",
+  "slug": "gbeko-dekango",
+  "n": "Gbéko Dékango",
+  "lat": 6.6022913,
+  "lon": 2.4582568,
+  "precision": "proche",
+  "src": "osm ~ Gbéko-Dékangbo"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "gbeko",
+  "slug": "gbeko-sioli",
+  "n": "Gbéko Sioli",
+  "lat": 6.605517,
+  "lon": 2.4458972,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "gbeko",
+  "slug": "gbessoume",
+  "n": "Gbèssoumè",
+  "lat": 6.6056876,
+  "lon": 2.4497739,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement gbeko"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "gbeko",
+  "slug": "seho-djigbe",
+  "n": "Sèho Djigbé",
+  "lat": 6.6217085,
+  "lon": 2.4485768,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "houedomey",
+  "slug": "adjido",
+  "n": "Adjido",
+  "lat": 6.5845888,
+  "lon": 2.4964814,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "houedomey",
+  "slug": "agbonou",
+  "n": "Agbonou",
+  "lat": 6.6231584,
+  "lon": 2.4722778,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "houedomey",
+  "slug": "agondo",
+  "n": "Agondo",
+  "lat": 6.5892189,
+  "lon": 2.4914074,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "houedomey",
+  "slug": "agongue",
+  "n": "Agonguè",
+  "lat": 6.6167157,
+  "lon": 2.4760866,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "houedomey",
+  "slug": "dame-houedomey",
+  "n": "Damè-Houedomey",
+  "lat": 6.588686,
+  "lon": 2.4893045,
+  "precision": "exacte",
+  "src": "nominatim"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "houedomey",
+  "slug": "deweme-daho",
+  "n": "Dèwémè-Daho",
+  "lat": 6.6047366,
+  "lon": 2.4840045,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "houedomey",
+  "slug": "houedomey",
+  "n": "Houédomey",
+  "lat": 6.5841883,
+  "lon": 2.5005483,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "houedomey",
+  "slug": "sodji-houedomey",
+  "n": "Sodji-Houédomey",
+  "lat": 6.5841883,
+  "lon": 2.5005483,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement houedomey"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "houedomey",
+  "slug": "wozounmey",
+  "n": "Wozounmey",
+  "lat": 6.6081897,
+  "lon": 2.4732971,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "hozin",
+  "slug": "akpame",
+  "n": "Akpamè",
+  "lat": 6.5539196,
+  "lon": 2.5513868,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "hozin",
+  "slug": "akpame-vevi",
+  "n": "Akpamè Vèvi",
+  "lat": 6.5468706,
+  "lon": 2.5595837,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "hozin",
+  "slug": "djigbe-houngon",
+  "n": "Djigbé-Houngon",
+  "lat": 6.5358739,
+  "lon": 2.564466,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "hozin",
+  "slug": "djigbe-hozin",
+  "n": "Djigbé-Hozin",
+  "lat": 6.5358739,
+  "lon": 2.564466,
+  "precision": "exacte",
+  "src": "nominatim"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "hozin",
+  "slug": "hondji",
+  "n": "Hondji",
+  "lat": 6.5469559,
+  "lon": 2.54638,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "hozin",
+  "slug": "hozin",
+  "n": "Hozin",
+  "lat": 6.5325807,
+  "lon": 2.5499228,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "hozin",
+  "slug": "lake",
+  "n": "Lakè",
+  "lat": 6.526309,
+  "lon": 2.5694156,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "hozin",
+  "slug": "tokpa-koudjota",
+  "n": "Tokpa-Koudjota",
+  "lat": 6.5387163,
+  "lon": 2.556212,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "kessounou",
+  "slug": "glahounsa",
+  "n": "Glahounsa",
+  "lat": 6.5809224,
+  "lon": 2.4997859,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "kessounou",
+  "slug": "glahounsa-seme",
+  "n": "Glahounsa Sèmè",
+  "lat": 6.5790724,
+  "lon": 2.5195169,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement kessounou"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "kessounou",
+  "slug": "hetin-glehoue",
+  "n": "Hètin-Gléhoué",
+  "lat": 6.577103,
+  "lon": 2.5080949,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "kessounou",
+  "slug": "hetin-sota",
+  "n": "Hètin-Sota",
+  "lat": 6.586525,
+  "lon": 2.504149,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "kessounou",
+  "slug": "kessounou",
+  "n": "Kessounou",
+  "lat": 6.5790724,
+  "lon": 2.5195169,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "kessounou",
+  "slug": "kodonou",
+  "n": "Kodonou",
+  "lat": 6.5796478,
+  "lon": 2.5250703,
+  "precision": "exacte",
+  "src": "nominatim"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "zoungue",
+  "slug": "akokponawa",
+  "n": "Akokponawa",
+  "lat": 6.61282,
+  "lon": 2.5331188,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement zoungue"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "zoungue",
+  "slug": "fingninkanme",
+  "n": "Fingninkanmè",
+  "lat": 6.6083199,
+  "lon": 2.5399047,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "zoungue",
+  "slug": "mitro",
+  "n": "Mitro",
+  "lat": 6.6138141,
+  "lon": 2.5222041,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "zoungue",
+  "slug": "yokon",
+  "n": "Yokon",
+  "lat": 6.61282,
+  "lon": 2.5331188,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement zoungue"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "zoungue",
+  "slug": "zoungue-sai-lagare",
+  "n": "Zounguè Sai Lagare",
+  "lat": 6.61282,
+  "lon": 2.5331188,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement zoungue"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "zoungue",
+  "slug": "zoungue-zoungue",
+  "n": "Zounguè Zoungue",
+  "lat": 6.615157,
+  "lon": 2.5347325,
+  "precision": "exacte",
+  "src": "nominatim"
+ },
+ {
+  "commune": "Dangbo",
+  "arrondissement": "zoungue",
+  "slug": "zounta-zoungue",
+  "n": "Zounta-Zoungue",
+  "lat": 6.61282,
+  "lon": 2.5331188,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement zoungue"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "banigbe",
+  "slug": "akpadja",
+  "n": "Akpadja",
+  "lat": 6.5947689,
+  "lon": 2.7337691,
+  "precision": "proche",
+  "src": "osm ~ Akadja"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "banigbe",
+  "slug": "akpadja-agamadin",
+  "n": "Akpadja-Agamadin",
+  "lat": 6.5895495,
+  "lon": 2.7249525,
+  "precision": "proche",
+  "src": "osm ~ Akadja-Agamadin"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "banigbe",
+  "slug": "akpadja-gbodje",
+  "n": "Akpadja-Gbodjè",
+  "lat": 6.6306913000000005,
+  "lon": 2.71504695,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement banigbe"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "banigbe",
+  "slug": "akpadja-goutedo",
+  "n": "Akpadja-Goutèdo",
+  "lat": 6.604082,
+  "lon": 2.7307135,
+  "precision": "proche",
+  "src": "osm ~ Akadja-Goutèdo"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "banigbe",
+  "slug": "banigbe-nagot",
+  "n": "Banigbé -Nagot",
+  "lat": 6.649515,
+  "lon": 2.7039191,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "banigbe",
+  "slug": "banigbe-gare",
+  "n": "Banigbé Gare",
+  "lat": 6.6585807,
+  "lon": 2.6904389,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "banigbe",
+  "slug": "banigbe-lokossa",
+  "n": "Banigbé Lokossa",
+  "lat": 6.6394998,
+  "lon": 2.7010431,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "banigbe",
+  "slug": "dangban",
+  "n": "Dangban",
+  "lat": 6.6426847,
+  "lon": 2.71463,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "banigbe",
+  "slug": "doke",
+  "n": "Doké",
+  "lat": 6.6187329,
+  "lon": 2.7248613,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "banigbe",
+  "slug": "doke-hanzoume",
+  "n": "Doké-Hanzoumè",
+  "lat": 6.5990379,
+  "lon": 2.7184582,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "banigbe",
+  "slug": "doke-sedje",
+  "n": "Doké-Sèdjè",
+  "lat": 6.6152307,
+  "lon": 2.7154639,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "banigbe",
+  "slug": "hego",
+  "n": "Hègo",
+  "lat": 6.6296931,
+  "lon": 2.7072875,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "banigbe",
+  "slug": "lokossa-alihogodo",
+  "n": "Lokossa-Alihogodo",
+  "lat": 6.6317605,
+  "lon": 2.6968526,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "banigbe",
+  "slug": "loube",
+  "n": "Loubé",
+  "lat": 6.6661803,
+  "lon": 2.6940877,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "banigbe",
+  "slug": "sedo",
+  "n": "Sèdo",
+  "lat": 6.6316895,
+  "lon": 2.7211134,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "daagbe",
+  "slug": "adanmayi",
+  "n": "Adanmayi",
+  "lat": 6.5770047,
+  "lon": 2.6977229,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement daagbe"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "daagbe",
+  "slug": "daagbe-djedje",
+  "n": "Daagbé-Djèdje",
+  "lat": 6.5870255,
+  "lon": 2.703141,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "daagbe",
+  "slug": "daagbe-nagot",
+  "n": "Daagbé-Nagot",
+  "lat": 6.5726988,
+  "lon": 2.6961994,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "daagbe",
+  "slug": "dan-2",
+  "n": "Dan",
+  "lat": 6.5532819,
+  "lon": 2.7100851,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "daagbe",
+  "slug": "djegou-ayidjedo",
+  "n": "Djégou-Ayidjèdo",
+  "lat": 6.5594001,
+  "lon": 2.7219908,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "daagbe",
+  "slug": "djegou-djedje-2",
+  "n": "Djégou-Djèdje",
+  "lat": 6.5646405,
+  "lon": 2.7162025,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "daagbe",
+  "slug": "djegou-nagot",
+  "n": "Djégou-Nagot",
+  "lat": 6.5376743,
+  "lon": 2.710284,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "daagbe",
+  "slug": "gblogblo",
+  "n": "Gblogblo",
+  "lat": 6.5632031,
+  "lon": 2.7367779,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "daagbe",
+  "slug": "gblogblo-agbodjedo",
+  "n": "Gblogblo agbodjèdo",
+  "lat": 6.5684481,
+  "lon": 2.7423523,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "daagbe",
+  "slug": "loko-koukou",
+  "n": "Loko-Koukou",
+  "lat": 6.5842996,
+  "lon": 2.7103261,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "ifangni",
+  "slug": "araromi",
+  "n": "Araromi",
+  "lat": 6.7361916,
+  "lon": 2.7748632,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "ifangni",
+  "slug": "ayetedjou",
+  "n": "Ayétèdjou",
+  "lat": 6.6591302,
+  "lon": 2.7172494,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "ifangni",
+  "slug": "baodjo",
+  "n": "Baodjo",
+  "lat": 6.7312051,
+  "lon": 2.7739191,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "ifangni",
+  "slug": "ganmi",
+  "n": "Ganmi",
+  "lat": 6.6629878,
+  "lon": 2.7133226,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "ifangni",
+  "slug": "gbokou",
+  "n": "Gbokou",
+  "lat": 6.6511591,
+  "lon": 2.7384281,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "ifangni",
+  "slug": "gbokoutou",
+  "n": "Gbokoutou",
+  "lat": 6.7324839,
+  "lon": 2.7096698,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "ifangni",
+  "slug": "idi-oro",
+  "n": "Idi-Oro",
+  "lat": 6.6886051,
+  "lon": 2.7134085,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "ifangni",
+  "slug": "ifangni-odofin",
+  "n": "Ifangni-Odofin",
+  "lat": 6.6805991,
+  "lon": 2.718289,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement ifangni"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "ifangni",
+  "slug": "igolo",
+  "n": "Igolo",
+  "lat": 6.6502639,
+  "lon": 2.7318835,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "ifangni",
+  "slug": "iguignanhoun",
+  "n": "Iguignanhoun",
+  "lat": 6.7208911,
+  "lon": 2.7761936,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "ifangni",
+  "slug": "iko",
+  "n": "Iko",
+  "lat": 6.6445946,
+  "lon": 2.7345013,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "ifangni",
+  "slug": "ita-elekpete",
+  "n": "Ita-Elèkpètè",
+  "lat": 6.7082966,
+  "lon": 2.7484059,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "ifangni",
+  "slug": "ita-kpako",
+  "n": "Ita-Kpako",
+  "lat": 6.6796754,
+  "lon": 2.7488136,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "ifangni",
+  "slug": "ita-soumba",
+  "n": "Ita-Soumba",
+  "lat": 6.6967141,
+  "lon": 2.7769554,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "ifangni",
+  "slug": "iyoko",
+  "n": "Iyoko",
+  "lat": 6.6439765,
+  "lon": 2.7309072,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "ifangni",
+  "slug": "oke-odja",
+  "n": "Oké-Odja",
+  "lat": 6.6771819,
+  "lon": 2.7245986,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "ifangni",
+  "slug": "sori",
+  "n": "Sori",
+  "lat": 6.652001,
+  "lon": 2.7242178,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "ko-koumolou",
+  "slug": "djegou-djedje",
+  "n": "Djégou-Djèdje",
+  "lat": 6.5646405,
+  "lon": 2.7162025,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "ko-koumolou",
+  "slug": "kitigbo",
+  "n": "Kitigbo",
+  "lat": 6.6204726,
+  "lon": 2.6961004,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "ko-koumolou",
+  "slug": "ko-agonkessa",
+  "n": "Ko-Agonkessa",
+  "lat": 6.6154712,
+  "lon": 2.6765504,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement ko-koumolou"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "ko-koumolou",
+  "slug": "ko-ayidjedo",
+  "n": "Ko-Ayidjèdo",
+  "lat": 6.6161317,
+  "lon": 2.6797455,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "ko-koumolou",
+  "slug": "ko-dogba",
+  "n": "Ko-Dogba",
+  "lat": 6.6069246,
+  "lon": 2.6804023,
+  "precision": "exacte",
+  "src": "nominatim"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "ko-koumolou",
+  "slug": "ko-gbegodo",
+  "n": "Ko-Gbégodo",
+  "lat": 6.622667,
+  "lon": 2.675103,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "ko-koumolou",
+  "slug": "ko-houeze",
+  "n": "Ko-Houézè",
+  "lat": 6.6114881,
+  "lon": 2.6890396,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "ko-koumolou",
+  "slug": "ko-koumolou",
+  "n": "Ko-Koumolou",
+  "lat": 6.6154712,
+  "lon": 2.6765504,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "ko-koumolou",
+  "slug": "ko-ogou",
+  "n": "Ko-Ogou",
+  "lat": 6.6154712,
+  "lon": 2.6765504,
+  "precision": "arrondissement",
+  "src": "centre de l'arrondissement ko-koumolou"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "ko-koumolou",
+  "slug": "ko-zoungodo",
+  "n": "Ko-Zoungodo",
+  "lat": 6.6323504,
+  "lon": 2.6865585,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "lagbe",
+  "slug": "houmbo-djedje",
+  "n": "Houmbo-Djèdje",
+  "lat": 6.6958749,
+  "lon": 2.708484,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "lagbe",
+  "slug": "houmbo-nagot",
+  "n": "Houmbo-Nagot",
+  "lat": 6.7163081,
+  "lon": 2.7178872,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "lagbe",
+  "slug": "kouye",
+  "n": "Kouyè",
+  "lat": 6.6805406,
+  "lon": 2.6809604,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "lagbe",
+  "slug": "lagbe",
+  "n": "Lagbè",
+  "lat": 6.6826804,
+  "lon": 2.6932382,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "lagbe",
+  "slug": "okedjere",
+  "n": "Okédjéré",
+  "lat": 6.6926089,
+  "lon": 2.6846527,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "lagbe",
+  "slug": "sobe",
+  "n": "Sobè",
+  "lat": 6.6792492,
+  "lon": 2.7074325,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "lagbe",
+  "slug": "sobe-ayelawadje",
+  "n": "Sobè-Ayelawadjè",
+  "lat": 6.6833411,
+  "lon": 2.7127218,
+  "precision": "proche",
+  "src": "osm ~ Sobè-Ayéwaladjè"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "lagbe",
+  "slug": "sokou",
+  "n": "Sokou",
+  "lat": 6.7045926,
+  "lon": 2.6936253,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "lagbe",
+  "slug": "sokou-alohogbogo",
+  "n": "Sokou-Alohogbogo",
+  "lat": 6.7091382,
+  "lon": 2.691494,
+  "precision": "proche",
+  "src": "osm ~ Sokou-Alihogbogo"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "lagbe",
+  "slug": "zian-2",
+  "n": "Zian",
+  "lat": 6.687458,
+  "lon": 2.6758304,
+  "precision": "exacte",
+  "src": "nominatim"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "tchaada",
+  "slug": "agbodjedo-2",
+  "n": "Agbodjèdo",
+  "lat": 6.5684481,
+  "lon": 2.7423523,
+  "precision": "exacte",
+  "src": "nominatim"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "tchaada",
+  "slug": "dessah",
+  "n": "Dessah",
+  "lat": 6.604959,
+  "lon": 2.6889696,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "tchaada",
+  "slug": "ketou-gbecon",
+  "n": "Kétou Gbécon",
+  "lat": 6.5895457,
+  "lon": 2.6945175,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "tchaada",
+  "slug": "ketoukpe",
+  "n": "Kétoukpè",
+  "lat": 6.5879612,
+  "lon": 2.6873696,
+  "precision": "proche",
+  "src": "osm ~ Kétukpè"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "tchaada",
+  "slug": "ko-anagodo",
+  "n": "Ko-Anagodo",
+  "lat": 6.5991307,
+  "lon": 2.6742697,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "tchaada",
+  "slug": "mongba",
+  "n": "Mongba",
+  "lat": 6.5963995,
+  "lon": 2.701316,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "tchaada",
+  "slug": "tamondo",
+  "n": "Tamondo",
+  "lat": 6.6053374,
+  "lon": 2.6989889,
+  "precision": "exacte",
+  "src": "osm"
+ },
+ {
+  "commune": "Ifangni",
+  "arrondissement": "tchaada",
+  "slug": "tchaada-centre",
+  "n": "Tchaada Centre",
+  "lat": 6.5906151,
+  "lon": 2.6864254,
+  "precision": "exacte",
+  "src": "osm"
+ }
+]
