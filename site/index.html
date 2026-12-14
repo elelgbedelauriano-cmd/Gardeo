@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#10203b">
-<meta name="description" content="Trouvez tout de suite la pharmacie ouverte la plus proche de vous à Porto-Novo, et vos médicaments.">
+<meta name="description" content="Trouvez tout de suite la pharmacie ouverte la plus proche de vous à Porto-Novo, Sèmè-Podji et Akpro-Missérété, et vos médicaments.">
 <title>Gardéo · La pharmacie ouverte la plus proche</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -280,6 +280,10 @@ footer{padding:30px 0 120px;text-align:center;color:var(--muted);font-size:15px}
 .qlist{margin-top:12px;overflow:auto;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding-bottom:6px}
 .qlist button{margin:0!important;background:var(--bg)!important;color:var(--ink)!important;font-weight:700!important;font-size:17px!important;padding:16px 12px!important;border-radius:14px!important;text-align:left;border:2px solid transparent!important}
 .qlist button:active,.qlist button:hover{border-color:var(--blue)!important;background:var(--blue-soft)!important}
+.more{width:100%;padding:17px;border-radius:18px;border:2px dashed var(--line);background:#fff;color:var(--blue);font-weight:800;font-size:17px;transition:border-color .2s,background .2s}
+.more:hover{border-color:var(--blue);background:var(--blue-soft)}
+.why.approx,.why.where2{display:block;margin-top:2px;color:#8a97ad;font-size:14px}
+.qgrp{grid-column:1/-1;font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:10px 2px 2px}
 /* ---------- Téléphone ---------- */
 @media (max-width:900px){
   .links{display:none}
@@ -343,7 +347,7 @@ footer{padding:30px 0 120px;text-align:center;color:var(--muted);font-size:15px}
   <div class="wrap">
     <div class="today"><span id="today">Aujourd'hui</span><span class="sep"></span><span><b id="openCount">0</b> pharmacies ouvertes en ce moment</span></div>
     <h1 id="h1">La pharmacie <em>ouverte</em>,<br>la plus proche de vous.</h1>
-    <p class="lead">À Porto-Novo. En un clic, vous savez où aller et combien prévoir.</p>
+    <p class="lead">À Porto-Novo, Sèmè-Podji et Akpro-Missérété. En un clic, vous savez où aller et combien prévoir.</p>
   </div>
   <span class="plus p1"></span><span class="plus p2"></span><span class="plus p3"></span>
   <div class="floaty fl" id="fl"></div><div class="floaty fr" id="fr"></div>
@@ -431,7 +435,7 @@ footer{padding:30px 0 120px;text-align:center;color:var(--muted);font-size:15px}
   </div>
 </section>
 
-<footer>Maquette de démonstration. Pharmacies et adresses réelles (OpenStreetMap). Gardes, stocks et prix d'exemple.</footer>
+<footer>Maquette de démonstration. Pharmacies réelles (registre officiel des officines et OpenStreetMap). Gardes, stocks et prix d'exemple.</footer>
 
 <div class="dock"><div class="t"><span>La plus proche ouverte</span><b id="dockN">…</b></div><a id="dockGo" href="#" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.3 2.7a1 1 0 0 1 1.4 0l8.6 8.6a1 1 0 0 1 0 1.4l-8.6 8.6a1 1 0 0 1-1.4 0l-8.6-8.6a1 1 0 0 1 0-1.4z"/><path d="M9 14v-2.5a1.5 1.5 0 0 1 1.5-1.5H15"/><path d="m13 8 2 2-2 2"/></svg>Itinéraire</a></div>
 <div class="toast" id="toast"></div>
@@ -457,18 +461,12 @@ footer{padding:30px 0 120px;text-align:center;color:var(--muted);font-size:15px}
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
-/* Pharmacies réelles (OpenStreetMap) autour de Porto-Novo */
-const PH=[
-["Pharmacie Les Palmiers",6.504066,2.610648,""],["Pharmacie Place Bayol",6.472657,2.621312,""],["Pharmacie de l'Unité",6.519427,2.603333,"0120248271"],
-["Pharmacie Boulevard Djassin",6.477729,2.60574,""],["Pharmacie Dona",6.48794,2.613858,""],["Pharmacie de la Place Cachi",6.484506,2.620588,""],
-["Nouvelle Pharmacie",6.486884,2.631904,""],["Pharmacie Le Prestige du Pont",6.4706,2.621185,""],["Pharmacie Gbodje",6.512976,2.61485,""],
-["Pharmacie Cristal Dodji",6.500909,2.630755,""],["Pharmacie Adjara Docodji",6.480039,2.628321,""],["Pharmacie Agbokou",6.472161,2.641191,""],
-["Pharmacie Houinmè Adjibade",6.491177,2.625438,""],["Pharmacie Tokpota",6.485488,2.596732,""],["Pharmacie Kountouge",6.493151,2.637975,""],
-["Pharmacie du Cinquantenaire",6.509264,2.62371,""],["Pharmacie Centrale d'Adjarra",6.525122,2.65933,"0165649671"],["Pharmacie Grâce Divine de Agata",6.507866,2.646579,"0164104379"],
-["Pharmacie PM Malanhoui",6.490011,2.665409,"0195391253"],["Pharmacie Vakon",6.531593,2.589864,""],["Pharmacie Dowa",6.506074,2.599747,"0120245805"],["Pharmacie Oganla",6.474977,2.618382,""]
-].map((p,i)=>({id:i,n:p[0],lat:p[1],lon:p[2],tel:p[3]}));
-/* Exemple : 6 pharmacies de garde cette semaine */
-const GARDE={1:{c:"ok",m:8},4:{c:"ok",m:23},8:{c:"plan"},12:{c:"ok",m:41},17:{c:"ok",m:5},20:{c:"plan"}};
+/* Pharmacies réelles : registre officiel des officines (ABMed) + OpenStreetMap.
+   Porto-Novo, Sèmè-Podji, Akpro-Missérété. a=1 : adresse non précisée au registre, position approximative. */
+const COMMUNES={P:"Porto-Novo",S:"Sèmè-Podji",A:"Akpro-Missérété"};
+const PH=[["Pharmacie Adouni", 6.5637, 2.589, "0164689688", "A", 0],["Pharmacie Kpèdétin", 6.546217, 2.587966, "0120000331", "A", 0],["Pharmacie Sèdjro de Ouanho", 6.532368, 2.648177, "0162252718", "A", 0],["Pharmacie Vakon", 6.531593, 2.589864, "0195408705", "A", 0],["Nouvelle Pharmacie Kandévié", 6.486853, 2.632069, "0120225088", "P", 0],["Nouvelle Pharmacie du Grand Marché", 6.4768, 2.6263, "0120213438", "P", 0],["Pharmacie Adjarra Docodji", 6.480039, 2.628321, "0164330000", "P", 0],["Pharmacie Adjibadé (Houinmè)", 6.491177, 2.625438, "", "P", 0],["Pharmacie Agbokou", 6.472117, 2.641396, "0161799463", "P", 0],["Pharmacie Badirou de Tchinvié", 6.489138, 2.644196, "0167458575", "P", 1],["Pharmacie Boladji", 6.477893, 2.630813, "0120214988", "P", 1],["Pharmacie Carrefour Gbodjè", 6.512976, 2.61485, "0120247061", "P", 0],["Pharmacie Catchi", 6.484506, 2.620588, "0120222392", "P", 0],["Pharmacie Centrale Kokoyè", 6.476978, 2.622667, "0120213074", "P", 0],["Pharmacie Centrale d'Adjarra", 6.525122, 2.65933, "0120274095", "P", 0],["Pharmacie Cristal Dodji", 6.500909, 2.630755, "0120224103", "P", 0],["Pharmacie Djidjoho", 6.489138, 2.644196, "", "P", 0],["Pharmacie Djègan Kpèvi", 6.50589, 2.62051, "0163633535", "P", 1],["Pharmacie Dona", 6.48794, 2.613858, "0120223385", "P", 0],["Pharmacie Dowa", 6.506087, 2.599801, "0195280562", "P", 0],["Pharmacie Dowa Gbago Tabita", 6.510139, 2.603579, "", "P", 0],["Pharmacie Grâce Divine d'Agata", 6.507778, 2.646768, "0197339969", "P", 0],["Pharmacie Hounsa Rehoboth", 6.50556, 2.64222, "0120226729", "P", 1],["Pharmacie Koutongbé", 6.49315, 2.637975, "0120220054", "P", 0],["Pharmacie La Jouvence (Tokpota)", 6.498875, 2.604341, "0153452145", "P", 0],["Pharmacie La Place Kokoyè", 6.476978, 2.622667, "", "P", 1],["Pharmacie Le Prestige du Pont", 6.4706, 2.621185, "0196622227", "P", 0],["Pharmacie Les Palmiers", 6.504066, 2.610648, "0120223663", "P", 0],["Pharmacie Louho", 6.489038, 2.587307, "0144602424", "P", 0],["Pharmacie Malanhoui", 6.4898, 2.665144, "0122052101", "P", 0],["Pharmacie Metogninsè d'Anavié", 6.50239, 2.63733, "", "P", 1],["Pharmacie Miracle de Tanzoun", 6.526298, 2.625354, "", "P", 0],["Pharmacie Oganla", 6.474977, 2.618382, "0120214418", "P", 0],["Pharmacie Olatoundji", 6.500412, 2.62654, "0120223858", "P", 1],["Pharmacie Olayèmi Guévié", 6.50419, 2.62495, "0196443107", "P", 1],["Pharmacie Owodé", 6.49452, 2.62691, "0198665818", "P", 1],["Pharmacie Place Bayol", 6.472657, 2.621312, "0120214773", "P", 0],["Pharmacie Saint Raymond du Marché Agata", 6.507866, 2.646579, "0195568827", "P", 1],["Pharmacie Sainte Anne", 6.474539, 2.633937, "0195297979", "P", 0],["Pharmacie Sainte Marie", 6.477893, 2.630813, "0120223816", "P", 1],["Pharmacie Suru Léré", 6.486702, 2.644134, "0120213098", "P", 1],["Pharmacie Toffa 1er", 6.477893, 2.630813, "0120214554", "P", 1],["Pharmacie Tokpota 2 - Davo", 6.485488, 2.596732, "0120222315", "P", 0],["Pharmacie Vêkpa", 6.47177, 2.63397, "0120213655", "P", 1],["Pharmacie de l'Unité", 6.519427, 2.603333, "", "P", 0],["Pharmacie du Boulevard Djassin", 6.477729, 2.60574, "0120212757", "P", 0],["Pharmacie du Cinquantenaire", 6.509333, 2.623721, "0195844700", "P", 0],["Grande Pharmacie de Kraké", 6.378761, 2.697268, "", "S", 0],["Nouvelle Pharmacie Dona Déï", 6.369665, 2.52119, "", "S", 0],["Pharmacie Agblangandan", 6.3753, 2.4866, "0195575183", "S", 0],["Pharmacie Djeffa", 6.39408, 2.5528, "0196271879", "S", 1],["Pharmacie Ekpè", 6.374962, 2.546842, "", "S", 0],["Pharmacie Fontaine de Jouvence", 6.36804, 2.53948, "0197671433", "S", 1],["Pharmacie Ifèdé Route de Kétonou", 6.428933, 2.60607, "0157003605", "S", 0],["Pharmacie Kayossi", 6.399273, 2.577148, "", "S", 1],["Pharmacie L'Harmonie", 6.366206, 2.475202, "0197225324", "S", 0],["Pharmacie Les Chérubins", 6.370687, 2.507226, "", "S", 0],["Pharmacie Notre Dame de l'Atlantique", 6.420848, 2.628484, "", "S", 0],["Pharmacie Nouvel Horizon", 6.379541, 2.608283, "0120240067", "S", 0],["Pharmacie Saint-Pierre de Sèmè", 6.377758, 2.592, "0194220626", "S", 0],["Pharmacie Tohouè", 6.43066, 2.66307, "", "S", 1],["Pharmacie Val des Grâces", 6.370671, 2.492486, "0121155483", "S", 0]].map((p,i)=>({id:i,n:p[0],lat:p[1],lon:p[2],tel:p[3],c:COMMUNES[p[4]],a:!!p[5]}));
+/* Exemple : pharmacies de garde cette semaine */
+const GARDE={};[["Pharmacie Les Palmiers", "ok", 8],["Pharmacie Place Bayol", "ok", 23],["Pharmacie Oganla", "plan", 0],["Pharmacie Dowa", "ok", 41],["Pharmacie Agbokou", "ok", 5],["Pharmacie du Cinquantenaire", "plan", 0],["Pharmacie Agblangandan", "ok", 12],["Pharmacie Saint-Pierre de Sèmè", "plan", 0],["Pharmacie Vakon", "ok", 30]].forEach(([n,c,m])=>{const p=PH.find(x=>x.n===n);if(p)GARDE[p.id]=c==="ok"?{c,m}:{c}});
 /* Exemple : médicaments et prix */
 const MEDS=[
 {n:"Paracétamol 500 mg",f:"boîte de 16",p:600},{n:"Amoxicilline 500 mg",f:"boîte de 12",p:1800},
@@ -481,7 +479,7 @@ const MEDS=[
 function stock(pid,mi){const x=Math.sin(pid*12.9898+mi*78.233)*43758.5453;return (x-Math.floor(x))>.3}
 
 const DEMO={lat:6.4735,lon:2.6205};
-let me={...DEMO},tab="ph",filter="open",mob="list",picked=[],reported=new Set(),map,layer,markers={};
+let posKnown=false,showAll=false,me={...DEMO},tab="ph",filter="open",mob="list",picked=[],reported=new Set(),map,layer,markers={};
 const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
 const fmt=n=>n.toLocaleString("fr-FR").replace(/ | /g," ");
 const km=d=>d<1?Math.round(d*1000/10)*10+" m":d.toFixed(1).replace(".",",")+" km";
@@ -494,7 +492,7 @@ function state(p){
   if(g)return{open:true,c:"open",t:"Ouverte",w:g.c==="ok"?`La pharmacie l'a confirmé il y a ${g.m} min`:"Ouverte selon le planning de garde",g:true};
   const day=now.getDay();return{open:false,c:"closed",t:"Fermée",w:day===0||(day===6&&now.getHours()>=22)?"Elle rouvre lundi à 8 h":"Elle rouvre demain à 8 h",g:false};
 }
-const route=p=>`https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lon}`;
+const route=p=>p.a?`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(p.n+", "+p.c+", Bénin")}`:`https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lon}`;
 const walk=d=>Math.max(1,Math.round(d/4.8*60));
 
 function compute(){
@@ -511,23 +509,26 @@ function compute(){
 function render(){
   const arr=compute(),box=$("#list"),md=tab==="md";
   $("#title").textContent=md&&picked.length?"Où le trouver":filter==="garde"?"De garde cette semaine":filter==="open"?"Ouvertes maintenant":"Toutes les pharmacies";
-  $("#count").textContent=`${arr.length} pharmacie${arr.length>1?"s":""}, de la plus proche à la plus loin`;
+  $("#count").textContent=filter==="garde"&&!md&&posKnown&&!showAll&&arr.length>3?`Les 3 plus proches de vous, sur ${arr.length}`:`${arr.length} pharmacie${arr.length>1?"s":""}, de la plus proche à la plus loin`;
   if(md&&!picked.length){box.innerHTML='<div class="empty"><span class="eic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 20.5a5 5 0 0 1-7-7l6-6a5 5 0 0 1 7 7z"/><path d="m8.5 8.5 7 7"/></svg></span>Écrivez le nom de votre médicament, en haut.<br>On vous montre où il y en a.</div>';dock(arr);drawMap([]);return}
   if(!arr.length){box.innerHTML='<div class="empty"><span class="eic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></span>Aucune pour l\'instant.<br>Appuyez sur « Toutes ».</div>';dock(arr);drawMap([]);return}
-  box.innerHTML=arr.map((p,i)=>{
+  const cut=filter==="garde"&&!md&&posKnown&&!showAll&&arr.length>3;
+  const shown=cut?arr.slice(0,3):arr;
+  box.innerHTML=shown.map((p,i)=>{
     const best=i===0&&p.s.open&&(!md||p.nOk===picked.length);
     const meds=p.have?`<div class="meds">${p.have.map(h=>`<div class="med"><span>${h.m.n}</span>${h.ok?`<b>${fmt(h.m.p)} F</b>`:'<span class="no">Pas en stock</span>'}</div>`).join("")}<div class="total"><span>Prévoyez</span><span>${fmt(p.tot)} F</span></div></div>`:"";
     return `<article class="card${best?" best":""}" data-id="${p.id}" style="animation-delay:${Math.min(i,8)*60}ms">
       ${best?`<div class="ribbon"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>${md?"Elle a tout, et c'est la plus proche":"La plus proche"}</div>`:""}
       <div class="row"><div><div class="name">${p.n}</div>
         <span class="state ${p.s.c}"><i></i>${p.s.t}</span>${p.s.g?'<span class="garde">DE GARDE</span>':""}
-        <span class="why">${p.s.w}</span></div>
-        <div class="far"><b>${km(p.d)}</b><small><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13" cy="4" r="1.8"/><path d="m9 21 2.5-6.5L14 17v4M8 11l2.5-3.5 3 1 2 3 2.5 1"/><path d="m11.5 14.5-1-4"/></svg>${walk(p.d)} min à pied</small></div></div>
+        <span class="why">${p.s.w}</span>${p.a?`<span class="why approx">${p.c} · adresse à préciser, l'itinéraire la cherche par son nom</span>`:`<span class="why where2">${p.c}</span>`}</div>
+        <div class="far"><b>${p.a?"≈ ":""}${km(p.d)}</b><small><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13" cy="4" r="1.8"/><path d="m9 21 2.5-6.5L14 17v4M8 11l2.5-3.5 3 1 2 3 2.5 1"/><path d="m11.5 14.5-1-4"/></svg>${walk(p.d)} min à pied</small></div></div>
       ${meds}
       <div class="btns${p.tel?"":" one"}"><a class="go" href="${route(p)}" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.3 2.7a1 1 0 0 1 1.4 0l8.6 8.6a1 1 0 0 1 0 1.4l-8.6 8.6a1 1 0 0 1-1.4 0l-8.6-8.6a1 1 0 0 1 0-1.4z"/><path d="M9 14v-2.5a1.5 1.5 0 0 1 1.5-1.5H15"/><path d="m13 8 2 2-2 2"/></svg>Itinéraire</a>
         ${p.tel?`<a class="call" href="tel:+229${p.tel}"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.5l2 5-2.5 1.5a11 11 0 0 0 6 6l1.5-2.5 5 2V19a2 2 0 0 1-2 2A17 17 0 0 1 3 5.5a2 2 0 0 1 2-2"/></svg>Appeler</a>`:""}</div>
       <div class="small-links"><button data-share="${p.id}">Envoyer à quelqu'un</button>${p.s.open?`<button data-rep="${p.id}">Elle était fermée ?</button>`:""}</div>
-    </article>`}).join("");
+    </article>`}).join("")+(cut?`<button class="more" id="more">Voir les ${arr.length-3} autres pharmacies de garde</button>`:"");
+  if(cut)$("#more").onclick=()=>{showAll=true;render()};
   dock(arr);drawMap(arr);
 }
 function dock(arr){const o=arr.find(p=>p.s.open);$("#dockN").textContent=o?`${o.n.replace("Pharmacie ","")} · ${km(o.d)}`:"Aucune pour l'instant";$("#dockGo").href=o?route(o):"#"}
@@ -555,7 +556,7 @@ function setTab(t){const again=tab===t;tab=t;$$(".choice").forEach(c=>c.classLis
 
 $$(".choice").forEach(b=>b.onclick=()=>setTab(b.dataset.t));
 $$("[data-go=md]").forEach(a=>a.onclick=()=>setTab("md"));
-$$(".f").forEach(b=>b.onclick=()=>{filter=b.dataset.f;$$(".f").forEach(x=>x.classList.toggle("on",x===b));budget();render()});
+$$(".f").forEach(b=>b.onclick=()=>{filter=b.dataset.f;showAll=false;$$(".f").forEach(x=>x.classList.toggle("on",x===b));budget();render()});
 $$(".mobview button").forEach(b=>b.onclick=()=>{mob=b.dataset.v;$$(".mobview button").forEach(x=>x.classList.toggle("on",x===b));$("#mapcol").classList.toggle("show",mob==="map");$("#list").classList.toggle("hide",mob==="map");render()});
 const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
 $("#q").oninput=e=>{const v=norm(e.target.value.trim()),S=$("#sugg");if(!v){S.classList.remove("show");return}
@@ -571,8 +572,9 @@ $("#list").onclick=e=>{
     if(navigator.share)navigator.share({title:"Gardéo",text:txt}).catch(()=>{});else window.open("https://wa.me/?text="+encodeURIComponent(txt),"_blank")}
 };
 $("#list").onmouseover=e=>{const c=e.target.closest(".card");$$(".mk.hl").forEach(m=>m.classList.remove("hl"));if(c){const m=document.getElementById("mk"+c.dataset.id);if(m)m.classList.add("hl")}};
-/* Quartiers de Porto-Novo (positions OpenStreetMap) */
-const QUARTIERS=[["Adjina",6.47293,2.61117],["Agata",6.50787,2.64658],["Agbokou",6.47534,2.64626],["Akonaboè",6.51802,2.60063],["Akron",6.46837,2.63157],["Anavié",6.50239,2.63733],["Avakpa",6.47383,2.60732],["Djassin",6.48324,2.59902],["Djègan-Kpèvi",6.50589,2.62051],["Dowa",6.5089,2.59667],["Foun-Foun",6.49294,2.61437],["Gbodjè",6.51313,2.62122],["Hinkoudé",6.49125,2.64874],["Houinmè",6.49118,2.62544],["Houinvié",6.4832,2.59115],["Kandévié",6.49452,2.62691],["Louho",6.49309,2.58656],["Malanhoui",6.4824,2.66041],["Oganla",6.47498,2.61838],["Ouando",6.50477,2.60772],["Ouinlinda",6.47473,2.60841],["Tokpota",6.49221,2.6012],["Vakon",6.53367,2.59184]];
+/* Quartiers de ville et villages officiels (loi 2013-05) des 3 communes.
+   Positions : OpenStreetMap, Wikidata ; a=1 : position approximative (centre de l'arrondissement). */
+const QUARTIERS=[["Accron-Gogankomey", 6.4775, 2.63133, "P", 1],["Adjina Nord", 6.47293, 2.61117, "P", 0],["Adjina Sud", 6.47293, 2.61117, "P", 0],["Adomey", 6.4775, 2.63133, "P", 1],["Agbokou Aga", 6.47534, 2.64626, "P", 0],["Agbokou Bassodji Mairie", 6.47534, 2.64626, "P", 0],["Agbokou centre social", 6.47534, 2.64626, "P", 0],["Agbokou Odo", 6.47534, 2.64626, "P", 0],["Ahouantikomey", 6.47522, 2.62572, "P", 0],["Akonaboè", 6.51802, 2.60063, "P", 0],["Akpassa Odo Oba", 6.47228, 2.62927, "P", 0],["Anavié", 6.50239, 2.63733, "P", 0],["Anavié Voirie", 6.50239, 2.63733, "P", 0],["Attakè Olory-Togbé", 6.474539, 2.633937, "P", 0],["Attakè Yidi", 6.474539, 2.633937, "P", 0],["Avakpa Kpodji", 6.47383, 2.60732, "P", 0],["Avakpa Tokpa", 6.47383, 2.60732, "P", 0],["Avassa Bagoro Agbokomey", 6.47094, 2.62518, "P", 0],["Ayimlonfidé", 6.48323, 2.62869, "P", 0],["Ayétoro", 6.4775, 2.63133, "P", 1],["Djassin Daho", 6.48324, 2.59902, "P", 0],["Djassin Zounmè", 6.48324, 2.59902, "P", 0],["Djlado", 6.530793, 2.61628, "P", 0],["Djègan Daho", 6.48645, 2.64963, "P", 0],["Djègan Kpèvi", 6.50589, 2.62051, "P", 0],["Dodji", 6.497, 2.62881, "P", 0],["Donoukin Lissèssa", 6.49136, 2.6465, "P", 1],["Dota-Attingbansa-Azonzakomy", 6.4775, 2.63133, "P", 1],["Dowa", 6.50891, 2.59667, "P", 0],["Dowa Aliogbogo", 6.50477, 2.60772, "P", 0],["Dowa Dédomè", 6.51851, 2.58647, "P", 0],["Déguèkomè", 6.4775, 2.63133, "P", 1],["Foun-Foun Djaguidi", 6.49294, 2.61437, "P", 0],["Foun-Foun Gbègo", 6.49294, 2.61437, "P", 0],["Foun-Foun Sodji", 6.49294, 2.61437, "P", 0],["Foun-Foun Tokpa", 6.49294, 2.61437, "P", 0],["Ganto", 6.50329, 2.62856, "P", 0],["Gbassou-Itabodo", 6.4775, 2.63133, "P", 1],["Gbodjè", 6.51313, 2.62122, "P", 0],["Gbèdjromèdé Fusion", 6.49533, 2.62076, "P", 0],["Gbèzounkpa", 6.49136, 2.6465, "P", 1],["Gbêcon", 6.4775, 2.63133, "P", 1],["Guévié", 6.50419, 2.62495, "P", 1],["Guévié-Djèganto", 6.49136, 2.6465, "P", 1],["Guévié-Zinkomey", 6.4775, 2.63133, "P", 1],["Hassou Agué", 6.47853, 2.60317, "P", 1],["Hinkoudé", 6.49125, 2.64874, "P", 0],["Hlogou", 6.50419, 2.62495, "P", 1],["Hlongou", 6.50419, 2.62495, "P", 1],["Hondji-Honnou Filla", 6.4775, 2.63133, "P", 1],["Houinmè Château d'eau", 6.49118, 2.62544, "P", 0],["Houinmè Djaguidi", 6.49118, 2.62544, "P", 0],["Houinmè Ganto", 6.49118, 2.62544, "P", 0],["Houinmè Gbèdjromèdé", 6.49533, 2.62076, "P", 0],["Houinvié", 6.4832, 2.59115, "P", 0],["Hounsa", 6.50556, 2.64222, "P", 0],["Hounsouko", 6.4922, 2.63203, "P", 0],["Houègbo-Hlinkomey", 6.4775, 2.63133, "P", 1],["Houèzounmey", 6.4775, 2.63133, "P", 1],["Houéyogbé-Gbèdji", 6.46843, 2.6283, "P", 0],["Idi-araba", 6.4775, 2.63133, "P", 1],["Iléfiè", 6.4775, 2.63133, "P", 1],["Kandévié Missogbé", 6.49452, 2.62691, "P", 0],["Kandévié Owodé", 6.49452, 2.62691, "P", 0],["Kandévié Radio Hokon", 6.49452, 2.62691, "P", 0],["Koutongbé", 6.49639, 2.64113, "P", 0],["Kpogbonmè", 6.510328, 2.61708, "P", 0],["Kpota Sandodo", 6.49615, 2.65352, "P", 0],["Lokossa", 6.46972, 2.62722, "P", 0],["Louho", 6.49308, 2.58656, "P", 0],["Oganla Atakpamè", 6.47498, 2.61838, "P", 0],["Oganla Nord", 6.47498, 2.61838, "P", 0],["Oganla Poste", 6.47437, 2.62061, "P", 0],["Oganla Sokè", 6.47421, 2.62059, "P", 0],["Oganla Sud", 6.47498, 2.61838, "P", 0],["Oganla-Gare-Est", 6.47498, 2.61838, "P", 0],["Ouando", 6.50477, 2.60772, "P", 0],["Ouando Clékanmè", 6.50477, 2.60772, "P", 0],["Ouando Kotin", 6.50477, 2.60772, "P", 0],["Ouinlinda Aholoukomey", 6.47473, 2.60841, "P", 0],["Ouinlinda Hôpital", 6.47473, 2.60841, "P", 0],["Sadognon-Adjégounlè", 6.4775, 2.63133, "P", 1],["Sadognon-Woussa", 6.4775, 2.63133, "P", 1],["Sagbo Kossoukodé", 6.4775, 2.63133, "P", 1],["Sokomey-Toffinkomey", 6.4775, 2.63133, "P", 1],["Sèdjèko", 6.49136, 2.6465, "P", 1],["Sèto-Gbodjè", 6.51313, 2.62122, "P", 0],["Tchinvié", 6.4891375, 2.6441957, "P", 0],["Togoh-Adankomey", 6.4775, 2.63133, "P", 1],["Tokpota Dadjrougbé", 6.49221, 2.6012, "P", 0],["Tokpota Davo", 6.49221, 2.6012, "P", 0],["Tokpota Vèdo", 6.49221, 2.6012, "P", 0],["Tokpota Zinlivali", 6.49221, 2.6012, "P", 0],["Tokpota Zèbè", 6.49221, 2.6012, "P", 0],["Vêkpa", 6.47177, 2.63397, "P", 0],["Zounkpa Houèto", 6.51361, 2.65663, "P", 0],["Zèbou Aga", 6.47853, 2.60317, "P", 1],["Zèbou Ahouangbo", 6.47326, 2.62253, "P", 0],["Zèbou-itatigri", 6.47853, 2.60317, "P", 1],["Zèbou-Massè", 6.47853, 2.60317, "P", 1],["Agbalilamè", 6.38126, 2.48816, "S", 0],["Agblangandan", 6.37786, 2.48717, "S", 0],["Agongo", 6.38347, 2.61821, "S", 0],["Agonsa Gbo", 6.427575, 2.564385, "S", 0],["Ahlomè", 6.42593, 2.65513, "S", 0],["Aholouyèmè", 6.42917, 2.5651, "S", 0],["Akpokpota", 6.37572, 2.50494, "S", 1],["Awanou", 6.42937, 2.60413, "S", 0],["Ayokpo", 6.40556, 2.68108, "S", 1],["Davatin", 6.38253, 2.4864, "S", 0],["Dja", 6.40556, 2.68108, "S", 1],["Djèffa Glégbonou", 6.38822, 2.56299, "S", 0],["Djèffa Houédomè", 6.38822, 2.56044, "S", 0],["Djèffa Houédomè Gbago", 6.39408, 2.5528, "S", 0],["Djèffa Kowenou", 6.39329, 2.56649, "S", 0],["Djèho", 6.42811, 2.57042, "S", 0],["Djèrègbé", 6.42795, 2.62508, "S", 0],["Djèrègbé Houèla", 6.43013, 2.63063, "S", 0],["Ekpé Gbédjamè", 6.38773, 2.542, "S", 0],["Ekpé Kanhonnou", 6.39442, 2.53422, "S", 0],["Ekpé Wéchindahomè", 6.38773, 2.542, "S", 0],["Ekpé-Kpécomè", 6.38891, 2.53705, "S", 0],["Ekpé-Marina", 6.38773, 2.542, "S", 0],["Ekpé-PK10", 6.36577, 2.51983, "S", 0],["Ekpé-Seyivè", 6.38773, 2.542, "S", 0],["Gbakpodji -Agblangandan", 6.37787, 2.48717, "S", 0],["Gbokpa", 6.43764, 2.61281, "S", 0],["Gbéhonmè", 6.42863, 2.61114, "S", 0],["Glogbo", 6.38365, 2.69675, "S", 0],["Glogbo Plage", 6.37599, 2.69908, "S", 0],["Goho Aholouyèmè", 6.44018, 2.57363, "S", 0],["Houinta Djèrègbé", 6.4531, 2.62241, "S", 0],["Houèkè", 6.44173, 2.63895, "S", 0],["Hovidokpo", 6.41708, 2.69234, "S", 0],["Kadjacomè", 6.37572, 2.50494, "S", 1],["Kapakpakanmè", 6.37572, 2.50494, "S", 1],["Kpoguidi", 6.42516, 2.70205, "S", 0],["Kraké-Daho", 6.40219, 2.67272, "S", 0],["Kétonou", 6.42313, 2.54744, "S", 0],["Kétonou Tchinsa", 6.42313, 2.54744, "S", 0],["Lokokoukoumè", 6.37732, 2.48529, "S", 0],["Moudokomè", 6.37572, 2.50494, "S", 1],["Okoun-Sèmè", 6.37098, 2.62557, "S", 0],["Podji-Agué", 6.38025, 2.59894, "S", 0],["Podji-Agué Gbago", 6.37927, 2.59132, "S", 0],["Podji-Missérété", 6.39252, 2.57409, "S", 0],["Sèkandji", 6.36804, 2.53948, "S", 0],["Sèkandji Allamandossi", 6.37283, 2.50882, "S", 0],["Sèkandji Houéyogbé", 6.363827, 2.514775, "S", 0],["Sèmè-Podji", 6.3774, 2.57235, "S", 0],["Tchonvi", 6.40199, 2.50641, "S", 0],["Tchonvi Agbologoun", 6.397403, 2.526308, "S", 0],["Tohouè", 6.43066, 2.66307, "S", 0],["Torri-Agonsa", 6.43307, 2.58675, "S", 0],["Wégbégo-Adiemè", 6.38378, 2.66749, "S", 0],["Abogomè", 6.54718, 2.58302, "A", 0],["Abogomè-Hlihouè", 6.54718, 2.58302, "A", 0],["Agondozoun", 6.59063, 2.56149, "A", 0],["Agondozoun Tanmè", 6.57059, 2.58717, "A", 0],["Ahouandji-Zoungbome", 6.63028, 2.57206, "A", 1],["Akpakanmè", 6.56763, 2.60182, "A", 0],["Akpro-Hanzounmè", 6.56098, 2.58008, "A", 0],["Akpro-Misserété", 6.5585, 2.58934, "A", 0],["Allagba", 6.65821, 2.58584, "A", 0],["Amouloko", 6.63621, 2.59856, "A", 0],["Anianlin", 6.61988, 2.59417, "A", 0],["Blèhouan", 6.5656, 2.59678, "A", 0],["Danmè-Lokonon", 6.54355, 2.59109, "A", 0],["Danto", 6.526321, 2.611435, "A", 0],["Danto les palmiers", 6.522963, 2.607822, "A", 0],["Ganmi", 6.56295, 2.61263, "A", 0],["Gbakpo-Sèdjè", 6.62301, 2.60909, "A", 0],["Gbèdji", 6.55962, 2.59541, "A", 1],["Gomè-Doko", 6.59369, 2.58529, "A", 0],["Gomè-Sota", 6.58628, 2.58847, "A", 0],["Gouako-Kotoclomè", 6.537967, 2.608534, "A", 0],["Hounli", 6.61072, 2.56683, "A", 0],["Houèzounmè-Daho", 6.61368, 2.59169, "A", 0],["Houèzounmè-Kpadé", 6.61122, 2.59174, "A", 0],["Katagon", 6.62242, 2.59315, "A", 0],["Kiliti", 6.63199, 2.61488, "A", 0],["Koudjannada", 6.62147, 2.57078, "A", 0],["Kouvè", 6.56348, 2.56828, "A", 0],["Kpanou-Kpadé", 6.63028, 2.57206, "A", 1],["Kpogon", 6.56096, 2.60141, "A", 0],["Kpolè", 6.63934, 2.57889, "A", 0],["Ouiya", 6.59439, 2.60141, "A", 0],["Sogbè-Aligo", 6.60645, 2.59185, "A", 0],["Sohomey", 6.533323, 2.614477, "A", 0],["Tanmè", 6.57059, 2.58717, "A", 0],["Tchian", 6.59182, 2.58865, "A", 0],["Tchoukou-Kpèvi", 6.55702, 2.614, "A", 0],["Tohouikanmè", 6.61024, 2.6105, "A", 0],["Tokpa-Houété", 6.60857, 2.58624, "A", 0],["Vakon-Adanhou", 6.53617, 2.59391, "A", 0],["Vakon-Agatha", 6.53972, 2.58094, "A", 0],["Vakon-anago", 6.51851, 2.59019, "A", 0],["Vakon-Azonhouè", 6.530814, 2.591563, "A", 0],["Vakon-Gbo", 6.53617, 2.59391, "A", 0],["Vakon-Kpozoungo", 6.52379, 2.58622, "A", 0],["Vanté", 6.61005, 2.59631, "A", 1],["Wayi-sogbé", 6.612162, 2.58747, "A", 0],["Zoundji Gomè-Sota", 6.58792, 2.58833, "A", 0],["Zoungbomè-Kpadjrakanmè", 6.62571, 2.55254, "A", 0],["Zoungbomè-Zoungbomè", 6.62571, 2.55254, "A", 0]];
 const UA=navigator.userAgent,isAndroid=/android/i.test(UA);
 const inApp=/FBAN|FBAV|FB_IAB|Instagram|WhatsApp|Snapchat|TikTok|Line\/|; wv\)/i.test(UA);
 const ICON_PIN='<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
@@ -600,20 +602,21 @@ function openInBrowser(){
     steps:isIOS?"<li>Touchez les <b>…</b> ou la flèche, en haut ou en bas.</li><li>Choisissez <b>Ouvrir dans Safari</b>.</li>":"",
     btns:isAndroid?[{l:"Ouvrir dans Chrome",c:"b1",href:`intent://${url}#Intent;scheme=https;package=com.android.chrome;end`},btnQ,btnClose]:[{...btnQ,c:"b1"},btnClose],diag:diagTxt(0,"appli")});
 }
-function useReal(p,acc,label){
-  me=p;const far=dist(p.lat,p.lon,DEMO.lat,DEMO.lon);
+function useReal(p,acc,label,qa){
+  me=p;posKnown=true;showAll=false;const far=Math.min(...QUARTIERS.map(q=>dist(p.lat,p.lon,q[1],q[2])));
   $("#locT").textContent=label?`Vous êtes à ${label}`:"Vous êtes ici";
-  $("#locS").textContent=label?"Quartier choisi":far>15?`Votre vraie position, à ${Math.round(far)} km de Porto-Novo`:`Votre vraie position${acc?` (à ${Math.round(acc)} m près)`:""}`;
-  toast(label?`C'est noté : ${label}.`:far>15?"Position trouvée. Pour l'instant, Gardéo couvre Porto-Novo.":"C'est bon, on vous a trouvé.");
-  if(map)map.setView([me.lat,me.lon],far>15?11:14);
+  $("#locS").textContent=label?(qa?"Quartier choisi · position approximative":"Quartier choisi"):far>8?`Votre vraie position, à ${Math.round(far)} km de la zone couverte`:`Votre vraie position${acc?` (à ${Math.round(acc)} m près)`:""}`;
+  toast(label?`C'est noté : ${label}.`:far>8?"Position trouvée. Pour l'instant, Gardéo couvre Porto-Novo, Sèmè-Podji et Akpro-Missérété.":"C'est bon, on vous a trouvé.");
+  if(map)map.setView([me.lat,me.lon],far>8?11:14);
   budget();render();setTimeout(()=>goTo($("#resultats")),450);
 }
+const qHTML=f=>{const v=norm(f||"");let h="",last="";QUARTIERS.filter(q=>norm(q[0]+" "+COMMUNES[q[3]]).includes(v)).forEach(q=>{if(q[3]!==last){last=q[3];h+=`<div class="qgrp">${COMMUNES[q[3]]}</div>`}h+=`<button data-q="${q[0]}|${q[3]}">${q[0]}</button>`});return h||'<p class="gtxt">Aucun quartier trouvé. Essayez une autre orthographe.</p>'};
 function openQ(){
-  const draw=f=>{const v=norm(f||"");$("#qList").innerHTML=QUARTIERS.filter(q=>norm(q[0]).includes(v)).map(q=>`<button data-q="${q[0]}">${q[0]}</button>`).join("")||'<p class="gtxt">Aucun quartier trouvé.</p>'};
+  const draw=f=>{$("#qList").innerHTML=qHTML(f)};
   $("#qFind").value="";draw();closeSheets();$("#qSheet").classList.add("show");
 }
-$("#qFind").oninput=e=>{const v=norm(e.target.value);$("#qList").innerHTML=QUARTIERS.filter(q=>norm(q[0]).includes(v)).map(q=>`<button data-q="${q[0]}">${q[0]}</button>`).join("")||'<p class="gtxt">Aucun quartier trouvé.</p>'};
-$("#qList").onclick=e=>{const b=e.target.closest("[data-q]");if(!b)return;const q=QUARTIERS.find(x=>x[0]===b.dataset.q);closeSheets();useReal({lat:q[1],lon:q[2]},0,q[0])};
+$("#qFind").oninput=e=>{$("#qList").innerHTML=qHTML(e.target.value)};
+$("#qList").onclick=e=>{const b=e.target.closest("[data-q]");if(!b)return;const [n,c]=b.dataset.q.split("|"),q=QUARTIERS.find(x=>x[0]===n&&x[3]===c);closeSheets();useReal({lat:q[1],lon:q[2]},0,q[0],q[4])};
 $("#qClose").onclick=closeSheets;
 $("#pickQ").onclick=openQ;
 $$(".sheet").forEach(sh=>sh.addEventListener("click",e=>{if(e.target===sh)closeSheets()}));

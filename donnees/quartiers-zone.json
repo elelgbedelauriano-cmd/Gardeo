@@ -1,0 +1,2052 @@
+[
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "1er-arrondissement-3",
+  "slug": "accron-gogankomey",
+  "n": "Accron-Gogankomey",
+  "lat": 6.4775,
+  "lon": 2.63133,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "1er-arrondissement-3",
+  "slug": "adomey",
+  "n": "Adomey",
+  "lat": 6.4775,
+  "lon": 2.63133,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "1er-arrondissement-3",
+  "slug": "ahouantikomey",
+  "n": "Ahouantikomey",
+  "lat": 6.47522,
+  "lon": 2.62572,
+  "precision": "exacte",
+  "source": "wikidata (Ahouantikomey)"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "1er-arrondissement-3",
+  "slug": "akpassa-odo-oba",
+  "n": "Akpassa Odo Oba",
+  "lat": 6.47228,
+  "lon": 2.62927,
+  "precision": "proche",
+  "source": "lieux osm (mot akpassa, 1)"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "1er-arrondissement-3",
+  "slug": "avassa-bagoro-agbokomey",
+  "n": "Avassa Bagoro Agbokomey",
+  "lat": 6.47094,
+  "lon": 2.62518,
+  "precision": "proche",
+  "source": "parent:avassa"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "1er-arrondissement-3",
+  "slug": "ayetoro-2",
+  "n": "Ayétoro",
+  "lat": 6.4775,
+  "lon": 2.63133,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "1er-arrondissement-3",
+  "slug": "ayimlonfide",
+  "n": "Ayimlonfidé",
+  "lat": 6.48323,
+  "lon": 2.62869,
+  "precision": "exacte",
+  "source": "nominatim"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "1er-arrondissement-3",
+  "slug": "deguekome",
+  "n": "Déguèkomè",
+  "lat": 6.4775,
+  "lon": 2.63133,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "1er-arrondissement-3",
+  "slug": "dota-attingbansa-azonzakomy",
+  "n": "Dota-Attingbansa-Azonzakomy",
+  "lat": 6.4775,
+  "lon": 2.63133,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "1er-arrondissement-3",
+  "slug": "ganto",
+  "n": "Ganto",
+  "lat": 6.50329,
+  "lon": 2.62856,
+  "precision": "exacte",
+  "source": "wikidata (Ganto)"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "1er-arrondissement-3",
+  "slug": "gbassou-itabodo",
+  "n": "Gbassou-Itabodo",
+  "lat": 6.4775,
+  "lon": 2.63133,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "1er-arrondissement-3",
+  "slug": "gbecon",
+  "n": "Gbêcon",
+  "lat": 6.4775,
+  "lon": 2.63133,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "1er-arrondissement-3",
+  "slug": "guevie-zinkomey",
+  "n": "Guévié-Zinkomey",
+  "lat": 6.4775,
+  "lon": 2.63133,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "1er-arrondissement-3",
+  "slug": "hondji-honnou-filla",
+  "n": "Hondji-Honnou Filla",
+  "lat": 6.4775,
+  "lon": 2.63133,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "1er-arrondissement-3",
+  "slug": "houegbo-hlinkomey",
+  "n": "Houègbo-Hlinkomey",
+  "lat": 6.4775,
+  "lon": 2.63133,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "1er-arrondissement-3",
+  "slug": "houeyogbe-gbedji",
+  "n": "Houéyogbé-Gbèdji",
+  "lat": 6.46843,
+  "lon": 2.6283,
+  "precision": "proche",
+  "source": "mot:gbedji"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "1er-arrondissement-3",
+  "slug": "houezounmey",
+  "n": "Houèzounmey",
+  "lat": 6.4775,
+  "lon": 2.63133,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "1er-arrondissement-3",
+  "slug": "idi-araba",
+  "n": "Idi-araba",
+  "lat": 6.4775,
+  "lon": 2.63133,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "1er-arrondissement-3",
+  "slug": "ilefie",
+  "n": "iléfiè",
+  "lat": 6.4775,
+  "lon": 2.63133,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "1er-arrondissement-3",
+  "slug": "kpota-sandodo",
+  "n": "Kpota Sandodo",
+  "lat": 6.49615,
+  "lon": 2.65352,
+  "precision": "proche",
+  "source": "lieux osm (mot kpota, 3)"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "1er-arrondissement-3",
+  "slug": "lokossa-1er-arrondissement",
+  "n": "Lokossa 1er arrondissement",
+  "lat": 6.46972,
+  "lon": 2.62722,
+  "precision": "exacte",
+  "source": "wikidata (Lokossa)"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "1er-arrondissement-3",
+  "slug": "oganla-gare-est",
+  "n": "Oganla-Gare-Est",
+  "lat": 6.47498,
+  "lon": 2.61838,
+  "precision": "proche",
+  "source": "parent:oganla"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "1er-arrondissement-3",
+  "slug": "sadognon-adjegounle",
+  "n": "Sadognon-Adjégounlè",
+  "lat": 6.4775,
+  "lon": 2.63133,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "1er-arrondissement-3",
+  "slug": "sadognon-woussa",
+  "n": "Sadognon-Woussa",
+  "lat": 6.4775,
+  "lon": 2.63133,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "1er-arrondissement-3",
+  "slug": "sagbo-kossoukode",
+  "n": "Sagbo Kossoukodé",
+  "lat": 6.4775,
+  "lon": 2.63133,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "1er-arrondissement-3",
+  "slug": "sokomey-toffinkomey",
+  "n": "Sokomey-Toffinkomey",
+  "lat": 6.4775,
+  "lon": 2.63133,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "1er-arrondissement-3",
+  "slug": "togoh-adankomey",
+  "n": "Togoh-Adankomey",
+  "lat": 6.4775,
+  "lon": 2.63133,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "1er-arrondissement-3",
+  "slug": "vekpa-2",
+  "n": "Vêkpa",
+  "lat": 6.47177,
+  "lon": 2.63397,
+  "precision": "exacte",
+  "source": "nominatim"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "2eme-arrondissement",
+  "slug": "agbokou-aga",
+  "n": "Agbokou Aga",
+  "lat": 6.47534,
+  "lon": 2.64626,
+  "precision": "proche",
+  "source": "parent:agbokou"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "2eme-arrondissement",
+  "slug": "agbokou-bassodji-mairie",
+  "n": "Agbokou Bassodji Mairie",
+  "lat": 6.47534,
+  "lon": 2.64626,
+  "precision": "proche",
+  "source": "parent:agbokou"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "2eme-arrondissement",
+  "slug": "agbokou-centre-social",
+  "n": "Agbokou centre social",
+  "lat": 6.47534,
+  "lon": 2.64626,
+  "precision": "proche",
+  "source": "parent:agbokou"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "2eme-arrondissement",
+  "slug": "agbokou-odo",
+  "n": "Agbokou Odo",
+  "lat": 6.47534,
+  "lon": 2.64626,
+  "precision": "proche",
+  "source": "parent:agbokou"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "2eme-arrondissement",
+  "slug": "attake-olory-togbe",
+  "n": "Attakè Olory-Togbé",
+  "lat": 6.474539,
+  "lon": 2.633937,
+  "precision": "proche",
+  "source": "pharmacie Sainte Anne"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "2eme-arrondissement",
+  "slug": "attake-yidi",
+  "n": "Attakè Yidi",
+  "lat": 6.474539,
+  "lon": 2.633937,
+  "precision": "proche",
+  "source": "pharmacie Sainte Anne"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "2eme-arrondissement",
+  "slug": "djegan-daho",
+  "n": "Djègan Daho",
+  "lat": 6.48645,
+  "lon": 2.64963,
+  "precision": "exacte",
+  "source": "nominatim"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "2eme-arrondissement",
+  "slug": "donoukin-lissessa",
+  "n": "Donoukin Lissèssa",
+  "lat": 6.49136,
+  "lon": 2.6465,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "2eme-arrondissement",
+  "slug": "gbezounkpa",
+  "n": "Gbèzounkpa",
+  "lat": 6.49136,
+  "lon": 2.6465,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "2eme-arrondissement",
+  "slug": "guevie-djeganto",
+  "n": "Guévié-Djèganto",
+  "lat": 6.49136,
+  "lon": 2.6465,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "2eme-arrondissement",
+  "slug": "hinkoude",
+  "n": "Hinkoudé",
+  "lat": 6.49125,
+  "lon": 2.64874,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "2eme-arrondissement",
+  "slug": "kandevie-radio-hokon",
+  "n": "Kandévié Radio Hokon",
+  "lat": 6.49452,
+  "lon": 2.62691,
+  "precision": "proche",
+  "source": "parent:kandevie"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "2eme-arrondissement",
+  "slug": "koutongbe",
+  "n": "Koutongbé",
+  "lat": 6.49639,
+  "lon": 2.64113,
+  "precision": "exacte",
+  "source": "nominatim"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "2eme-arrondissement",
+  "slug": "sedjeko",
+  "n": "Sèdjèko",
+  "lat": 6.49136,
+  "lon": 2.6465,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "2eme-arrondissement",
+  "slug": "tchinvie",
+  "n": "Tchinvié",
+  "lat": 6.4891375,
+  "lon": 2.6441957,
+  "precision": "proche",
+  "source": "pharmacie Djidjoho"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "2eme-arrondissement",
+  "slug": "zounkpa-houeto",
+  "n": "Zounkpa Houèto",
+  "lat": 6.51361,
+  "lon": 2.65663,
+  "precision": "proche",
+  "source": "lieux osm (mot zounkpa, 1)"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "3eme-arrondissement",
+  "slug": "adjina-nord",
+  "n": "Adjina Nord",
+  "lat": 6.47293,
+  "lon": 2.61117,
+  "precision": "proche",
+  "source": "parent:adjina"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "3eme-arrondissement",
+  "slug": "adjina-sud",
+  "n": "Adjina Sud",
+  "lat": 6.47293,
+  "lon": 2.61117,
+  "precision": "proche",
+  "source": "parent:adjina"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "3eme-arrondissement",
+  "slug": "avakpa-kpodji",
+  "n": "Avakpa Kpodji",
+  "lat": 6.47383,
+  "lon": 2.60732,
+  "precision": "proche",
+  "source": "parent:avakpa"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "3eme-arrondissement",
+  "slug": "avakpa-tokpa",
+  "n": "Avakpa Tokpa",
+  "lat": 6.47383,
+  "lon": 2.60732,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "3eme-arrondissement",
+  "slug": "djassin-daho",
+  "n": "Djassin Daho",
+  "lat": 6.48324,
+  "lon": 2.59902,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "3eme-arrondissement",
+  "slug": "djassin-zounme",
+  "n": "Djassin Zounmè",
+  "lat": 6.48324,
+  "lon": 2.59902,
+  "precision": "proche",
+  "source": "parent:djassin"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "3eme-arrondissement",
+  "slug": "foun-foun-djaguidi",
+  "n": "Foun-Foun Djaguidi",
+  "lat": 6.49294,
+  "lon": 2.61437,
+  "precision": "proche",
+  "source": "parent:foun foun"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "3eme-arrondissement",
+  "slug": "foun-foun-gbego",
+  "n": "Foun-Foun Gbègo",
+  "lat": 6.49294,
+  "lon": 2.61437,
+  "precision": "proche",
+  "source": "parent:foun foun"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "3eme-arrondissement",
+  "slug": "foun-foun-sodji",
+  "n": "Foun-Foun Sodji",
+  "lat": 6.49294,
+  "lon": 2.61437,
+  "precision": "proche",
+  "source": "parent:foun foun"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "3eme-arrondissement",
+  "slug": "foun-foun-tokpa",
+  "n": "Foun-Foun Tokpa",
+  "lat": 6.49294,
+  "lon": 2.61437,
+  "precision": "proche",
+  "source": "parent:foun foun"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "3eme-arrondissement",
+  "slug": "hassou-ague",
+  "n": "Hassou Agué",
+  "lat": 6.47853,
+  "lon": 2.60317,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "3eme-arrondissement",
+  "slug": "oganla-atakpame",
+  "n": "Oganla Atakpamè",
+  "lat": 6.47498,
+  "lon": 2.61838,
+  "precision": "proche",
+  "source": "parent:oganla"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "3eme-arrondissement",
+  "slug": "oganla-nord",
+  "n": "Oganla Nord",
+  "lat": 6.47498,
+  "lon": 2.61838,
+  "precision": "proche",
+  "source": "parent:oganla"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "3eme-arrondissement",
+  "slug": "oganla-poste",
+  "n": "Oganla Poste",
+  "lat": 6.47437,
+  "lon": 2.62061,
+  "precision": "exacte",
+  "source": "wikidata (Oganla Poste)"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "3eme-arrondissement",
+  "slug": "oganla-soke",
+  "n": "Oganla Sokè",
+  "lat": 6.47421,
+  "lon": 2.62059,
+  "precision": "exacte",
+  "source": "wikidata (Oganla Sokè)"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "3eme-arrondissement",
+  "slug": "oganla-sud",
+  "n": "Oganla Sud",
+  "lat": 6.47498,
+  "lon": 2.61838,
+  "precision": "proche",
+  "source": "parent:oganla"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "3eme-arrondissement",
+  "slug": "ouinlinda-aholoukomey",
+  "n": "Ouinlinda Aholoukomey",
+  "lat": 6.47473,
+  "lon": 2.60841,
+  "precision": "proche",
+  "source": "parent:ouinlinda"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "3eme-arrondissement",
+  "slug": "ouinlinda-hopital",
+  "n": "Ouinlinda Hôpital",
+  "lat": 6.47473,
+  "lon": 2.60841,
+  "precision": "proche",
+  "source": "parent:ouinlinda"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "3eme-arrondissement",
+  "slug": "zebou-aga",
+  "n": "Zèbou Aga",
+  "lat": 6.47853,
+  "lon": 2.60317,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "3eme-arrondissement",
+  "slug": "zebou-ahouangbo",
+  "n": "Zèbou Ahouangbo",
+  "lat": 6.47326,
+  "lon": 2.62253,
+  "precision": "proche",
+  "source": "lieux osm (mot ahouangbo, 1)"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "3eme-arrondissement",
+  "slug": "zebou-itatigri",
+  "n": "Zèbou-itatigri",
+  "lat": 6.47853,
+  "lon": 2.60317,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "3eme-arrondissement",
+  "slug": "zebou-masse",
+  "n": "Zèbou-Massè",
+  "lat": 6.47853,
+  "lon": 2.60317,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "4eme-arrondissement",
+  "slug": "anavie",
+  "n": "Anavié",
+  "lat": 6.50239,
+  "lon": 2.63733,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "4eme-arrondissement",
+  "slug": "anavie-voirie",
+  "n": "Anavié Voirie",
+  "lat": 6.50239,
+  "lon": 2.63733,
+  "precision": "proche",
+  "source": "parent:anavie"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "4eme-arrondissement",
+  "slug": "djegan-kpevi",
+  "n": "Djègan Kpèvi",
+  "lat": 6.50589,
+  "lon": 2.62051,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "4eme-arrondissement",
+  "slug": "dodji-4eme-arrondissement",
+  "n": "Dodji-4eme Arrondissement",
+  "lat": 6.497,
+  "lon": 2.62881,
+  "precision": "exacte",
+  "source": "wikidata (Dodji)"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "4eme-arrondissement",
+  "slug": "gbedjromede-fusion",
+  "n": "Gbèdjromèdé Fusion",
+  "lat": 6.49533,
+  "lon": 2.62076,
+  "precision": "proche",
+  "source": "lieux osm (mot gbedjromede, 1)"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "4eme-arrondissement",
+  "slug": "gbodje-2",
+  "n": "Gbodjè",
+  "lat": 6.51313,
+  "lon": 2.62122,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "4eme-arrondissement",
+  "slug": "guevie",
+  "n": "Guévié",
+  "lat": 6.50419,
+  "lon": 2.62495,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "4eme-arrondissement",
+  "slug": "hlogou",
+  "n": "Hlogou",
+  "lat": 6.50419,
+  "lon": 2.62495,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "4eme-arrondissement",
+  "slug": "hlongou",
+  "n": "Hlongou",
+  "lat": 6.50419,
+  "lon": 2.62495,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "4eme-arrondissement",
+  "slug": "houinme-chateau-d-eau",
+  "n": "Houinmè Château d'eau",
+  "lat": 6.49118,
+  "lon": 2.62544,
+  "precision": "proche",
+  "source": "parent:houinme"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "4eme-arrondissement",
+  "slug": "houinme-djaguidi",
+  "n": "Houinmè Djaguidi",
+  "lat": 6.49118,
+  "lon": 2.62544,
+  "precision": "proche",
+  "source": "parent:houinme"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "4eme-arrondissement",
+  "slug": "houinme-ganto",
+  "n": "Houinmè Ganto",
+  "lat": 6.49118,
+  "lon": 2.62544,
+  "precision": "proche",
+  "source": "parent:houinme"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "4eme-arrondissement",
+  "slug": "houinme-gbedjromede",
+  "n": "Houinmè Gbèdjromèdé",
+  "lat": 6.49533,
+  "lon": 2.62076,
+  "precision": "exacte",
+  "source": "nominatim"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "4eme-arrondissement",
+  "slug": "hounsa-4eme-arrondissement",
+  "n": "Hounsa 4eme Arrondissement",
+  "lat": 6.50556,
+  "lon": 2.64222,
+  "precision": "exacte",
+  "source": "wikidata (Hounsa)"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "4eme-arrondissement",
+  "slug": "hounsouko",
+  "n": "Hounsouko",
+  "lat": 6.4922,
+  "lon": 2.63203,
+  "precision": "exacte",
+  "source": "wikidata (Hounsouko)"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "4eme-arrondissement",
+  "slug": "kandevie-missogbe",
+  "n": "Kandévié Missogbé",
+  "lat": 6.49452,
+  "lon": 2.62691,
+  "precision": "proche",
+  "source": "parent:kandevie"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "4eme-arrondissement",
+  "slug": "kandevie-owode",
+  "n": "Kandévié Owodé",
+  "lat": 6.49452,
+  "lon": 2.62691,
+  "precision": "proche",
+  "source": "parent:kandevie"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "4eme-arrondissement",
+  "slug": "kpogbonme",
+  "n": "Kpogbonmè",
+  "lat": 6.510328,
+  "lon": 2.61708,
+  "precision": "exacte",
+  "source": "osm (Kpokbonmè)"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "4eme-arrondissement",
+  "slug": "seto-gbodje",
+  "n": "Sèto-Gbodjè",
+  "lat": 6.51313,
+  "lon": 2.62122,
+  "precision": "proche",
+  "source": "mot:gbodje"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "5eme-arrondissement",
+  "slug": "akonaboe",
+  "n": "Akonaboè",
+  "lat": 6.51802,
+  "lon": 2.60063,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "5eme-arrondissement",
+  "slug": "djlado",
+  "n": "Djlado",
+  "lat": 6.530793,
+  "lon": 2.61628,
+  "precision": "exacte",
+  "source": "osm (Djrado)"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "5eme-arrondissement",
+  "slug": "dowa",
+  "n": "Dowa",
+  "lat": 6.50891,
+  "lon": 2.59667,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "5eme-arrondissement",
+  "slug": "dowa-aliogbogo",
+  "n": "Dowa Aliogbogo",
+  "lat": 6.50477,
+  "lon": 2.60772,
+  "precision": "exacte",
+  "source": "wikidata (Dowa Aliogbogo)"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "5eme-arrondissement",
+  "slug": "dowa-dedome",
+  "n": "Dowa Dédomè",
+  "lat": 6.51851,
+  "lon": 2.58647,
+  "precision": "exacte",
+  "source": "wikidata (Dowa Dédomè)"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "5eme-arrondissement",
+  "slug": "houinvie",
+  "n": "Houinvié",
+  "lat": 6.4832,
+  "lon": 2.59115,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "5eme-arrondissement",
+  "slug": "louho",
+  "n": "Louho",
+  "lat": 6.49308,
+  "lon": 2.58656,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "5eme-arrondissement",
+  "slug": "ouando",
+  "n": "Ouando",
+  "lat": 6.50477,
+  "lon": 2.60772,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "5eme-arrondissement",
+  "slug": "ouando-clekanme",
+  "n": "Ouando Clékanmè",
+  "lat": 6.50477,
+  "lon": 2.60772,
+  "precision": "proche",
+  "source": "parent:ouando"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "5eme-arrondissement",
+  "slug": "ouando-kotin",
+  "n": "Ouando Kotin",
+  "lat": 6.50477,
+  "lon": 2.60772,
+  "precision": "proche",
+  "source": "parent:ouando"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "5eme-arrondissement",
+  "slug": "tokpota-dadjrougbe",
+  "n": "Tokpota Dadjrougbé",
+  "lat": 6.49221,
+  "lon": 2.6012,
+  "precision": "proche",
+  "source": "parent:tokpota"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "5eme-arrondissement",
+  "slug": "tokpota-davo",
+  "n": "Tokpota Davo",
+  "lat": 6.49221,
+  "lon": 2.6012,
+  "precision": "proche",
+  "source": "parent:tokpota"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "5eme-arrondissement",
+  "slug": "tokpota-vedo",
+  "n": "Tokpota Vèdo",
+  "lat": 6.49221,
+  "lon": 2.6012,
+  "precision": "proche",
+  "source": "parent:tokpota"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "5eme-arrondissement",
+  "slug": "tokpota-zebe",
+  "n": "Tokpota Zèbè",
+  "lat": 6.49221,
+  "lon": 2.6012,
+  "precision": "proche",
+  "source": "parent:tokpota"
+ },
+ {
+  "commune": "Porto-Novo",
+  "arrondissement": "5eme-arrondissement",
+  "slug": "tokpota-zinlivali",
+  "n": "Tokpota Zinlivali",
+  "lat": 6.49221,
+  "lon": 2.6012,
+  "precision": "proche",
+  "source": "parent:tokpota"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "akpro-misserete",
+  "slug": "abogome",
+  "n": "Abogomè",
+  "lat": 6.54718,
+  "lon": 2.58302,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "akpro-misserete",
+  "slug": "abogome-hlihoue",
+  "n": "Abogomè-Hlihouè",
+  "lat": 6.54718,
+  "lon": 2.58302,
+  "precision": "proche",
+  "source": "parent:abogome"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "akpro-misserete",
+  "slug": "akpakanme",
+  "n": "Akpakanmè",
+  "lat": 6.56763,
+  "lon": 2.60182,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "akpro-misserete",
+  "slug": "akpro-hanzounme",
+  "n": "Akpro-Hanzounmè",
+  "lat": 6.56098,
+  "lon": 2.58008,
+  "precision": "exacte",
+  "source": "nominatim (Akpro-Hanzounmè, Dangbo, Ouémé, Bénin)"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "akpro-misserete",
+  "slug": "akpro-misserete",
+  "n": "Akpro-Misserété",
+  "lat": 6.5585,
+  "lon": 2.58934,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "akpro-misserete",
+  "slug": "blehouan",
+  "n": "Blèhouan",
+  "lat": 6.5656,
+  "lon": 2.59678,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "akpro-misserete",
+  "slug": "danme-lokonon",
+  "n": "Danmè-Lokonon",
+  "lat": 6.54355,
+  "lon": 2.59109,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "akpro-misserete",
+  "slug": "ganmi-akpro-misserete",
+  "n": "Ganmi-Akpro Misserete",
+  "lat": 6.56295,
+  "lon": 2.61263,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "akpro-misserete",
+  "slug": "gbedji-akpro-misserete",
+  "n": "Gbèdji-Akpro-Misserete",
+  "lat": 6.55962,
+  "lon": 2.59541,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "akpro-misserete",
+  "slug": "kouve",
+  "n": "Kouvè",
+  "lat": 6.56348,
+  "lon": 2.56828,
+  "precision": "exacte",
+  "source": "nominatim (Kouvè, Dangbo, Ouémé, Bénin)"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "akpro-misserete",
+  "slug": "kpogon",
+  "n": "Kpogon",
+  "lat": 6.56096,
+  "lon": 2.60141,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "akpro-misserete",
+  "slug": "tanme-akpro-misserete",
+  "n": "Tanmè-Akpro-Misserete",
+  "lat": 6.57059,
+  "lon": 2.58717,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "gome-sota",
+  "slug": "agondozoun",
+  "n": "Agondozoun",
+  "lat": 6.59063,
+  "lon": 2.56149,
+  "precision": "exacte",
+  "source": "nominatim (Agondozoun, Dangbo, Ouémé, Bénin)"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "gome-sota",
+  "slug": "agondozoun-tanme",
+  "n": "Agondozoun Tanmè",
+  "lat": 6.57059,
+  "lon": 2.58717,
+  "precision": "proche",
+  "source": "mot:tanme"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "gome-sota",
+  "slug": "gome-doko",
+  "n": "Gomè-Doko",
+  "lat": 6.59369,
+  "lon": 2.58529,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "gome-sota",
+  "slug": "gome-sota",
+  "n": "Gomè-Sota",
+  "lat": 6.58628,
+  "lon": 2.58847,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "gome-sota",
+  "slug": "hounli",
+  "n": "Hounli",
+  "lat": 6.61072,
+  "lon": 2.56683,
+  "precision": "exacte",
+  "source": "nominatim (Hounli, Adjohoun, Ouémé, Bénin)"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "gome-sota",
+  "slug": "tchoukou-kpevi",
+  "n": "Tchoukou-Kpèvi",
+  "lat": 6.55702,
+  "lon": 2.614,
+  "precision": "proche",
+  "source": "lieux osm (mot tchoukou, 1)"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "gome-sota",
+  "slug": "zoundji-gome-sota",
+  "n": "Zoundji Gomè-Sota",
+  "lat": 6.58792,
+  "lon": 2.58833,
+  "precision": "proche",
+  "source": "lieux osm (mot gome, 4)"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "katagon",
+  "slug": "amouloko",
+  "n": "Amouloko",
+  "lat": 6.63621,
+  "lon": 2.59856,
+  "precision": "exacte",
+  "source": "nominatim (Amouloko, Sakété, Plateau, Bénin)"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "katagon",
+  "slug": "anianlin",
+  "n": "Anianlin",
+  "lat": 6.61988,
+  "lon": 2.59417,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "katagon",
+  "slug": "gbakpo-sedje",
+  "n": "Gbakpo-Sèdjè",
+  "lat": 6.62301,
+  "lon": 2.60909,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "katagon",
+  "slug": "houezounme-daho",
+  "n": "Houèzounmè-Daho",
+  "lat": 6.61368,
+  "lon": 2.59169,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "katagon",
+  "slug": "katagon",
+  "n": "Katagon",
+  "lat": 6.62242,
+  "lon": 2.59315,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "katagon",
+  "slug": "kiliti",
+  "n": "Kiliti",
+  "lat": 6.63199,
+  "lon": 2.61488,
+  "precision": "exacte",
+  "source": "nominatim (Kiliti, Sakété, Plateau, Bénin)"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "katagon",
+  "slug": "ouiya",
+  "n": "Ouiya",
+  "lat": 6.59439,
+  "lon": 2.60141,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "katagon",
+  "slug": "sogbe-aligo",
+  "n": "Sogbè-Aligo",
+  "lat": 6.60645,
+  "lon": 2.59185,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "katagon",
+  "slug": "tchian",
+  "n": "Tchian",
+  "lat": 6.59182,
+  "lon": 2.58865,
+  "precision": "exacte",
+  "source": "nominatim"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "katagon",
+  "slug": "tohouikanme",
+  "n": "Tohouikanmè",
+  "lat": 6.61024,
+  "lon": 2.6105,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "katagon",
+  "slug": "tokpa-houete",
+  "n": "Tokpa-Houété",
+  "lat": 6.60857,
+  "lon": 2.58624,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "katagon",
+  "slug": "vante",
+  "n": "Vanté",
+  "lat": 6.61005,
+  "lon": 2.59631,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "katagon",
+  "slug": "wayi-sogbe",
+  "n": "wayi-sogbé",
+  "lat": 6.612162,
+  "lon": 2.58747,
+  "precision": "exacte",
+  "source": "osm (Ouayi-Sogbé)"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "vakon",
+  "slug": "danto",
+  "n": "Danto",
+  "lat": 6.526321,
+  "lon": 2.611435,
+  "precision": "exacte",
+  "source": "osm (Danto)"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "vakon",
+  "slug": "danto-les-palmiers",
+  "n": "Danto les palmiers",
+  "lat": 6.522963,
+  "lon": 2.607822,
+  "precision": "exacte",
+  "source": "osm (Danto-Les-Palmiers)"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "vakon",
+  "slug": "gouako-kotoclome",
+  "n": "Gouako-Kotoclomè",
+  "lat": 6.537967,
+  "lon": 2.608534,
+  "precision": "exacte",
+  "source": "osm (Goako-Kotoclomè)"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "vakon",
+  "slug": "sohomey",
+  "n": "Sohomey",
+  "lat": 6.533323,
+  "lon": 2.614477,
+  "precision": "exacte",
+  "source": "osm (Sohomey)"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "vakon",
+  "slug": "vakon-adanhou",
+  "n": "Vakon-Adanhou",
+  "lat": 6.53617,
+  "lon": 2.59391,
+  "precision": "proche",
+  "source": "parent:vakon"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "vakon",
+  "slug": "vakon-agatha",
+  "n": "Vakon-Agatha",
+  "lat": 6.53972,
+  "lon": 2.58094,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "vakon",
+  "slug": "vakon-anago",
+  "n": "Vakon-anago",
+  "lat": 6.51851,
+  "lon": 2.59019,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "vakon",
+  "slug": "vakon-azonhoue",
+  "n": "Vakon-Azonhouè",
+  "lat": 6.530814,
+  "lon": 2.591563,
+  "precision": "exacte",
+  "source": "osm (Vakon-Azohouè)"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "vakon",
+  "slug": "vakon-gbo",
+  "n": "Vakon-Gbo",
+  "lat": 6.53617,
+  "lon": 2.59391,
+  "precision": "proche",
+  "source": "parent:vakon"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "vakon",
+  "slug": "vakon-kpozoungo",
+  "n": "Vakon-Kpozoungo",
+  "lat": 6.52379,
+  "lon": 2.58622,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "zoungbome",
+  "slug": "ahouandji-zoungbome",
+  "n": "Ahouandji-Zoungbome",
+  "lat": 6.63028,
+  "lon": 2.57206,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "zoungbome",
+  "slug": "allagba",
+  "n": "Allagba",
+  "lat": 6.65821,
+  "lon": 2.58584,
+  "precision": "exacte",
+  "source": "nominatim (Allagba, Adjohoun, Ouémé, Bénin)"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "zoungbome",
+  "slug": "houezounme-kpade",
+  "n": "Houèzounmè-Kpadé",
+  "lat": 6.61122,
+  "lon": 2.59174,
+  "precision": "proche",
+  "source": "lieux osm (mot houezounme, 2)"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "zoungbome",
+  "slug": "koudjannada",
+  "n": "Koudjannada",
+  "lat": 6.62147,
+  "lon": 2.57078,
+  "precision": "exacte",
+  "source": "nominatim (Koudjannada, Adjohoun, Ouémé, Bénin)"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "zoungbome",
+  "slug": "kpanou-kpade",
+  "n": "Kpanou-Kpadé",
+  "lat": 6.63028,
+  "lon": 2.57206,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "zoungbome",
+  "slug": "kpole",
+  "n": "Kpolè",
+  "lat": 6.63934,
+  "lon": 2.57889,
+  "precision": "exacte",
+  "source": "nominatim (Kpolè, Adjohoun, Ouémé, Bénin)"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "zoungbome",
+  "slug": "zoungbome-kpadjrakanme",
+  "n": "Zoungbomè-Kpadjrakanmè",
+  "lat": 6.62571,
+  "lon": 2.55254,
+  "precision": "exacte",
+  "source": "nominatim (Zoungbomè-Kpadjrakanmè, Adjohoun, Ouémé, Bénin)"
+ },
+ {
+  "commune": "Akpro-Missérété",
+  "arrondissement": "zoungbome",
+  "slug": "zoungbome-zoungbome",
+  "n": "Zoungbomè-Zoungbomè",
+  "lat": 6.62571,
+  "lon": 2.55254,
+  "precision": "exacte",
+  "source": "nominatim (Zoungbomè-Kpadjrakanmè, Adjohoun, Ouémé, Bénin)"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "agblangandan",
+  "slug": "agbalilame",
+  "n": "Agbalilamè",
+  "lat": 6.38126,
+  "lon": 2.48816,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "agblangandan",
+  "slug": "agblangandan",
+  "n": "Agblangandan",
+  "lat": 6.37786,
+  "lon": 2.48717,
+  "precision": "exacte",
+  "source": "nominatim"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "agblangandan",
+  "slug": "akpokpota",
+  "n": "Akpokpota",
+  "lat": 6.37572,
+  "lon": 2.50494,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "agblangandan",
+  "slug": "davatin",
+  "n": "Davatin",
+  "lat": 6.38253,
+  "lon": 2.4864,
+  "precision": "proche",
+  "source": "lieux osm (nom complet, 1)"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "agblangandan",
+  "slug": "gbakpodji-agblangandan",
+  "n": "Gbakpodji -Agblangandan",
+  "lat": 6.37787,
+  "lon": 2.48717,
+  "precision": "proche",
+  "source": "lieux osm (mot agblangandan, 3)"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "agblangandan",
+  "slug": "kadjacome",
+  "n": "Kadjacomè",
+  "lat": 6.37572,
+  "lon": 2.50494,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "agblangandan",
+  "slug": "kapakpakanme",
+  "n": "Kapakpakanmè",
+  "lat": 6.37572,
+  "lon": 2.50494,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "agblangandan",
+  "slug": "lokokoukoume",
+  "n": "Lokokoukoumè",
+  "lat": 6.37732,
+  "lon": 2.48529,
+  "precision": "proche",
+  "source": "lieux osm (nom complet, 1)"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "agblangandan",
+  "slug": "moudokome",
+  "n": "Moudokomè",
+  "lat": 6.37572,
+  "lon": 2.50494,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "agblangandan",
+  "slug": "sekandji",
+  "n": "Sèkandji",
+  "lat": 6.36804,
+  "lon": 2.53948,
+  "precision": "exacte",
+  "source": "nominatim"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "agblangandan",
+  "slug": "sekandji-allamandossi",
+  "n": "Sèkandji Allamandossi",
+  "lat": 6.37283,
+  "lon": 2.50882,
+  "precision": "proche",
+  "source": "lieux osm (mot sekandji, 6)"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "agblangandan",
+  "slug": "sekandji-houeyogbe",
+  "n": "Sèkandji Houéyogbé",
+  "lat": 6.363827,
+  "lon": 2.514775,
+  "precision": "exacte",
+  "source": "osm (Sèkandji-Houéyogbél)"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "aholouyeme",
+  "slug": "agonsa-gbo",
+  "n": "Agonsa Gbo",
+  "lat": 6.427575,
+  "lon": 2.564385,
+  "precision": "exacte",
+  "source": "osm (Agonsagbo)"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "aholouyeme",
+  "slug": "aholouyeme",
+  "n": "Aholouyèmè",
+  "lat": 6.42917,
+  "lon": 2.5651,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "aholouyeme",
+  "slug": "djeho",
+  "n": "Djèho",
+  "lat": 6.42811,
+  "lon": 2.57042,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "aholouyeme",
+  "slug": "goho-aholouyeme",
+  "n": "Goho Aholouyèmè",
+  "lat": 6.44018,
+  "lon": 2.57363,
+  "precision": "exacte",
+  "source": "nominatim"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "aholouyeme",
+  "slug": "ketonou",
+  "n": "Kétonou",
+  "lat": 6.42313,
+  "lon": 2.54744,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "aholouyeme",
+  "slug": "ketonou-tchinsa",
+  "n": "Kétonou Tchinsa",
+  "lat": 6.42313,
+  "lon": 2.54744,
+  "precision": "proche",
+  "source": "parent:ketonou"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "aholouyeme",
+  "slug": "torri-agonsa",
+  "n": "Torri-Agonsa",
+  "lat": 6.43307,
+  "lon": 2.58675,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "djeregbe",
+  "slug": "awanou",
+  "n": "Awanou",
+  "lat": 6.42937,
+  "lon": 2.60413,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "djeregbe",
+  "slug": "djeregbe",
+  "n": "Djèrègbé",
+  "lat": 6.42795,
+  "lon": 2.62508,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "djeregbe",
+  "slug": "djeregbe-houela",
+  "n": "Djèrègbé Houèla",
+  "lat": 6.43013,
+  "lon": 2.63063,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "djeregbe",
+  "slug": "gbehonme",
+  "n": "Gbéhonmè",
+  "lat": 6.42863,
+  "lon": 2.61114,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "djeregbe",
+  "slug": "gbokpa",
+  "n": "Gbokpa",
+  "lat": 6.43764,
+  "lon": 2.61281,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "djeregbe",
+  "slug": "houeke",
+  "n": "Houèkè",
+  "lat": 6.44173,
+  "lon": 2.63895,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "djeregbe",
+  "slug": "houinta-djeregbe",
+  "n": "Houinta Djèrègbé",
+  "lat": 6.4531,
+  "lon": 2.62241,
+  "precision": "proche",
+  "source": "parent:houinta"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "ekpe",
+  "slug": "djeffa-glegbonou",
+  "n": "Djèffa Glégbonou",
+  "lat": 6.38822,
+  "lon": 2.56299,
+  "precision": "proche",
+  "source": "lieux osm (mot djeffa, 11)"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "ekpe",
+  "slug": "djeffa-houedome",
+  "n": "Djèffa Houédomè",
+  "lat": 6.38822,
+  "lon": 2.56044,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "ekpe",
+  "slug": "djeffa-houedome-gbago",
+  "n": "Djèffa Houédomè Gbago",
+  "lat": 6.39408,
+  "lon": 2.5528,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "ekpe",
+  "slug": "djeffa-kowenou",
+  "n": "Djèffa Kowenou",
+  "lat": 6.39329,
+  "lon": 2.56649,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "ekpe",
+  "slug": "ekpe-gbedjame",
+  "n": "Ekpé Gbédjamè",
+  "lat": 6.38773,
+  "lon": 2.542,
+  "precision": "proche",
+  "source": "parent:ekpe"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "ekpe",
+  "slug": "ekpe-kanhonnou",
+  "n": "Ekpé Kanhonnou",
+  "lat": 6.39442,
+  "lon": 2.53422,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "ekpe",
+  "slug": "ekpe-wechindahome",
+  "n": "Ekpé Wéchindahomè",
+  "lat": 6.38773,
+  "lon": 2.542,
+  "precision": "proche",
+  "source": "parent:ekpe"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "ekpe",
+  "slug": "ekpe-kpecome",
+  "n": "Ekpé-Kpécomè",
+  "lat": 6.38891,
+  "lon": 2.53705,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "ekpe",
+  "slug": "ekpe-marina",
+  "n": "Ekpé-Marina",
+  "lat": 6.38773,
+  "lon": 2.542,
+  "precision": "proche",
+  "source": "parent:ekpe"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "ekpe",
+  "slug": "ekpe-pk10",
+  "n": "Ekpé-PK10",
+  "lat": 6.36577,
+  "lon": 2.51983,
+  "precision": "exacte",
+  "source": "nominatim"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "ekpe",
+  "slug": "ekpe-seyive",
+  "n": "Ekpé-Seyivè",
+  "lat": 6.38773,
+  "lon": 2.542,
+  "precision": "proche",
+  "source": "parent:ekpe"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "ekpe",
+  "slug": "tchonvi",
+  "n": "Tchonvi",
+  "lat": 6.40199,
+  "lon": 2.50641,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "ekpe",
+  "slug": "tchonvi-agbologoun",
+  "n": "Tchonvi Agbologoun",
+  "lat": 6.397403,
+  "lon": 2.526308,
+  "precision": "exacte",
+  "source": "osm (Tchonvi-Agbolougoun)"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "seme-podji",
+  "slug": "agongo",
+  "n": "Agongo",
+  "lat": 6.38347,
+  "lon": 2.61821,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "seme-podji",
+  "slug": "okoun-seme",
+  "n": "Okoun-Sèmè",
+  "lat": 6.37098,
+  "lon": 2.62557,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "seme-podji",
+  "slug": "podji-ague",
+  "n": "Podji-Agué",
+  "lat": 6.38025,
+  "lon": 2.59894,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "seme-podji",
+  "slug": "podji-ague-gbago",
+  "n": "Podji-Agué Gbago",
+  "lat": 6.37927,
+  "lon": 2.59132,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "seme-podji",
+  "slug": "podji-misserete",
+  "n": "Podji-Missérété",
+  "lat": 6.39252,
+  "lon": 2.57409,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "seme-podji",
+  "slug": "seme-podji",
+  "n": "Sèmè-Podji",
+  "lat": 6.3774,
+  "lon": 2.57235,
+  "precision": "exacte",
+  "source": "nominatim"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "tohoue",
+  "slug": "ahlome",
+  "n": "Ahlomè",
+  "lat": 6.42593,
+  "lon": 2.65513,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "tohoue",
+  "slug": "ayokpo",
+  "n": "Ayokpo",
+  "lat": 6.40556,
+  "lon": 2.68108,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "tohoue",
+  "slug": "dja",
+  "n": "Dja",
+  "lat": 6.40556,
+  "lon": 2.68108,
+  "precision": "arrondissement",
+  "source": "centre arrondissement"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "tohoue",
+  "slug": "glogbo",
+  "n": "Glogbo",
+  "lat": 6.38365,
+  "lon": 2.69675,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "tohoue",
+  "slug": "glogbo-plage",
+  "n": "Glogbo Plage",
+  "lat": 6.37599,
+  "lon": 2.69908,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "tohoue",
+  "slug": "hovidokpo",
+  "n": "Hovidokpo",
+  "lat": 6.41708,
+  "lon": 2.69234,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "tohoue",
+  "slug": "kpoguidi",
+  "n": "Kpoguidi",
+  "lat": 6.42516,
+  "lon": 2.70205,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "tohoue",
+  "slug": "krake-daho",
+  "n": "Kraké-Daho",
+  "lat": 6.40219,
+  "lon": 2.67272,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "tohoue",
+  "slug": "tohoue",
+  "n": "Tohouè",
+  "lat": 6.43066,
+  "lon": 2.66307,
+  "precision": "exacte",
+  "source": "osm"
+ },
+ {
+  "commune": "Sèmè-Podji",
+  "arrondissement": "tohoue",
+  "slug": "wegbego-adieme",
+  "n": "Wégbégo-Adiemè",
+  "lat": 6.38378,
+  "lon": 2.66749,
+  "precision": "exacte",
+  "source": "osm"
+ }
+]

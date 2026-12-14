@@ -1,0 +1,560 @@
+[
+ {
+  "n": "Pharmacie Adouni",
+  "lat": 6.5637,
+  "lon": 2.589,
+  "tel": "0164689688",
+  "commune": "Akpro-Missérété",
+  "approx": false,
+  "src": "registre"
+ },
+ {
+  "n": "Pharmacie Kpèdétin",
+  "lat": 6.546217,
+  "lon": 2.587966,
+  "tel": "0120000331",
+  "commune": "Akpro-Missérété",
+  "approx": false,
+  "src": "osm"
+ },
+ {
+  "n": "Pharmacie Sèdjro de Ouanho",
+  "lat": 6.532368,
+  "lon": 2.648177,
+  "tel": "0162252718",
+  "commune": "Akpro-Missérété",
+  "approx": false,
+  "src": "registre"
+ },
+ {
+  "n": "Pharmacie Vakon",
+  "lat": 6.531593,
+  "lon": 2.589864,
+  "tel": "0195408705",
+  "commune": "Akpro-Missérété",
+  "approx": false,
+  "src": "osm"
+ },
+ {
+  "n": "Nouvelle Pharmacie Kandévié",
+  "lat": 6.486853,
+  "lon": 2.632069,
+  "tel": "0120225088",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "registre"
+ },
+ {
+  "n": "Nouvelle Pharmacie du Grand Marché",
+  "lat": 6.4768,
+  "lon": 2.6263,
+  "tel": "0120213438",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "registre"
+ },
+ {
+  "n": "Pharmacie Adjarra Docodji",
+  "lat": 6.480039,
+  "lon": 2.628321,
+  "tel": "0164330000",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "osm"
+ },
+ {
+  "n": "Pharmacie Adjibadé (Houinmè)",
+  "lat": 6.491177,
+  "lon": 2.625438,
+  "tel": "",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "osm"
+ },
+ {
+  "n": "Pharmacie Agbokou",
+  "lat": 6.472117,
+  "lon": 2.641396,
+  "tel": "0161799463",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "registre"
+ },
+ {
+  "n": "Pharmacie Badirou de Tchinvié",
+  "lat": 6.489138,
+  "lon": 2.644196,
+  "tel": "0167458575",
+  "commune": "Porto-Novo",
+  "approx": true,
+  "src": "quartier Tchinvié"
+ },
+ {
+  "n": "Pharmacie Boladji",
+  "lat": 6.477893,
+  "lon": 2.630813,
+  "tel": "0120214988",
+  "commune": "Porto-Novo",
+  "approx": true,
+  "src": "centre de l'arrondissement"
+ },
+ {
+  "n": "Pharmacie Carrefour Gbodjè",
+  "lat": 6.512976,
+  "lon": 2.61485,
+  "tel": "0120247061",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "osm"
+ },
+ {
+  "n": "Pharmacie Catchi",
+  "lat": 6.484506,
+  "lon": 2.620588,
+  "tel": "0120222392",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "osm (Pharmacie de la place Cachi)"
+ },
+ {
+  "n": "Pharmacie Centrale Kokoyè",
+  "lat": 6.476978,
+  "lon": 2.622667,
+  "tel": "0120213074",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "registre"
+ },
+ {
+  "n": "Pharmacie Centrale d'Adjarra",
+  "lat": 6.525122,
+  "lon": 2.65933,
+  "tel": "0120274095",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "osm (ancienne liste)"
+ },
+ {
+  "n": "Pharmacie Cristal Dodji",
+  "lat": 6.500909,
+  "lon": 2.630755,
+  "tel": "0120224103",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "osm"
+ },
+ {
+  "n": "Pharmacie Djidjoho",
+  "lat": 6.489138,
+  "lon": 2.644196,
+  "tel": "",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "registre"
+ },
+ {
+  "n": "Pharmacie Djègan Kpèvi",
+  "lat": 6.50589,
+  "lon": 2.62051,
+  "tel": "0163633535",
+  "commune": "Porto-Novo",
+  "approx": true,
+  "src": "quartier Djègan Kpèvi"
+ },
+ {
+  "n": "Pharmacie Dona",
+  "lat": 6.48794,
+  "lon": 2.613858,
+  "tel": "0120223385",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "osm"
+ },
+ {
+  "n": "Pharmacie Dowa",
+  "lat": 6.506087,
+  "lon": 2.599801,
+  "tel": "0195280562",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "registre"
+ },
+ {
+  "n": "Pharmacie Dowa Gbago Tabita",
+  "lat": 6.510139,
+  "lon": 2.603579,
+  "tel": "",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "registre"
+ },
+ {
+  "n": "Pharmacie Grâce Divine d'Agata",
+  "lat": 6.507778,
+  "lon": 2.646768,
+  "tel": "0197339969",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "osm"
+ },
+ {
+  "n": "Pharmacie Hounsa Rehoboth",
+  "lat": 6.50556,
+  "lon": 2.64222,
+  "tel": "0120226729",
+  "commune": "Porto-Novo",
+  "approx": true,
+  "src": "quartier Hounsa 4eme Arrondissement"
+ },
+ {
+  "n": "Pharmacie Koutongbé",
+  "lat": 6.49315,
+  "lon": 2.637975,
+  "tel": "0120220054",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "osm (Pharmacie Kountouge)"
+ },
+ {
+  "n": "Pharmacie La Jouvence (Tokpota)",
+  "lat": 6.498875,
+  "lon": 2.604341,
+  "tel": "0153452145",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "registre"
+ },
+ {
+  "n": "Pharmacie La Place Kokoyè",
+  "lat": 6.476978,
+  "lon": 2.622667,
+  "tel": "",
+  "commune": "Porto-Novo",
+  "approx": true,
+  "src": "repère : Centrale Kokoyè"
+ },
+ {
+  "n": "Pharmacie Le Prestige du Pont",
+  "lat": 6.4706,
+  "lon": 2.621185,
+  "tel": "0196622227",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "osm"
+ },
+ {
+  "n": "Pharmacie Les Palmiers",
+  "lat": 6.504066,
+  "lon": 2.610648,
+  "tel": "0120223663",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "osm"
+ },
+ {
+  "n": "Pharmacie Louho",
+  "lat": 6.489038,
+  "lon": 2.587307,
+  "tel": "0144602424",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "registre"
+ },
+ {
+  "n": "Pharmacie Malanhoui",
+  "lat": 6.4898,
+  "lon": 2.665144,
+  "tel": "0122052101",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "registre"
+ },
+ {
+  "n": "Pharmacie Metogninsè d'Anavié",
+  "lat": 6.50239,
+  "lon": 2.63733,
+  "tel": "",
+  "commune": "Porto-Novo",
+  "approx": true,
+  "src": "quartier Anavié"
+ },
+ {
+  "n": "Pharmacie Miracle de Tanzoun",
+  "lat": 6.526298,
+  "lon": 2.625354,
+  "tel": "",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "registre"
+ },
+ {
+  "n": "Pharmacie Oganla",
+  "lat": 6.474977,
+  "lon": 2.618382,
+  "tel": "0120214418",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "osm"
+ },
+ {
+  "n": "Pharmacie Olatoundji",
+  "lat": 6.500412,
+  "lon": 2.62654,
+  "tel": "0120223858",
+  "commune": "Porto-Novo",
+  "approx": true,
+  "src": "centre de l'arrondissement"
+ },
+ {
+  "n": "Pharmacie Olayèmi Guévié",
+  "lat": 6.50419,
+  "lon": 2.62495,
+  "tel": "0196443107",
+  "commune": "Porto-Novo",
+  "approx": true,
+  "src": "quartier Guévié"
+ },
+ {
+  "n": "Pharmacie Owodé",
+  "lat": 6.49452,
+  "lon": 2.62691,
+  "tel": "0198665818",
+  "commune": "Porto-Novo",
+  "approx": true,
+  "src": "quartier Kandévié Owodé"
+ },
+ {
+  "n": "Pharmacie Place Bayol",
+  "lat": 6.472657,
+  "lon": 2.621312,
+  "tel": "0120214773",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "osm"
+ },
+ {
+  "n": "Pharmacie Saint Raymond du Marché Agata",
+  "lat": 6.507866,
+  "lon": 2.646579,
+  "tel": "0195568827",
+  "commune": "Porto-Novo",
+  "approx": true,
+  "src": "repère : Agata"
+ },
+ {
+  "n": "Pharmacie Sainte Anne",
+  "lat": 6.474539,
+  "lon": 2.633937,
+  "tel": "0195297979",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "registre"
+ },
+ {
+  "n": "Pharmacie Sainte Marie",
+  "lat": 6.477893,
+  "lon": 2.630813,
+  "tel": "0120223816",
+  "commune": "Porto-Novo",
+  "approx": true,
+  "src": "centre de l'arrondissement"
+ },
+ {
+  "n": "Pharmacie Suru Léré",
+  "lat": 6.486702,
+  "lon": 2.644134,
+  "tel": "0120213098",
+  "commune": "Porto-Novo",
+  "approx": true,
+  "src": "centre de l'arrondissement"
+ },
+ {
+  "n": "Pharmacie Toffa 1er",
+  "lat": 6.477893,
+  "lon": 2.630813,
+  "tel": "0120214554",
+  "commune": "Porto-Novo",
+  "approx": true,
+  "src": "centre de l'arrondissement"
+ },
+ {
+  "n": "Pharmacie Tokpota 2 - Davo",
+  "lat": 6.485488,
+  "lon": 2.596732,
+  "tel": "0120222315",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "osm"
+ },
+ {
+  "n": "Pharmacie Vêkpa",
+  "lat": 6.47177,
+  "lon": 2.63397,
+  "tel": "0120213655",
+  "commune": "Porto-Novo",
+  "approx": true,
+  "src": "quartier Vêkpa"
+ },
+ {
+  "n": "Pharmacie de l'Unité",
+  "lat": 6.519427,
+  "lon": 2.603333,
+  "tel": "",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "osm"
+ },
+ {
+  "n": "Pharmacie du Boulevard Djassin",
+  "lat": 6.477729,
+  "lon": 2.60574,
+  "tel": "0120212757",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "osm"
+ },
+ {
+  "n": "Pharmacie du Cinquantenaire",
+  "lat": 6.509333,
+  "lon": 2.623721,
+  "tel": "0195844700",
+  "commune": "Porto-Novo",
+  "approx": false,
+  "src": "registre"
+ },
+ {
+  "n": "Grande Pharmacie de Kraké",
+  "lat": 6.378761,
+  "lon": 2.697268,
+  "tel": "",
+  "commune": "Sèmè-Podji",
+  "approx": false,
+  "src": "registre"
+ },
+ {
+  "n": "Nouvelle Pharmacie Dona Déï",
+  "lat": 6.369665,
+  "lon": 2.52119,
+  "tel": "",
+  "commune": "Sèmè-Podji",
+  "approx": false,
+  "src": "registre"
+ },
+ {
+  "n": "Pharmacie Agblangandan",
+  "lat": 6.3753,
+  "lon": 2.4866,
+  "tel": "0195575183",
+  "commune": "Sèmè-Podji",
+  "approx": false,
+  "src": "registre"
+ },
+ {
+  "n": "Pharmacie Djeffa",
+  "lat": 6.39408,
+  "lon": 2.5528,
+  "tel": "0196271879",
+  "commune": "Sèmè-Podji",
+  "approx": true,
+  "src": "quartier Djèffa Houédomè Gbago"
+ },
+ {
+  "n": "Pharmacie Ekpè",
+  "lat": 6.374962,
+  "lon": 2.546842,
+  "tel": "",
+  "commune": "Sèmè-Podji",
+  "approx": false,
+  "src": "registre"
+ },
+ {
+  "n": "Pharmacie Fontaine de Jouvence",
+  "lat": 6.36804,
+  "lon": 2.53948,
+  "tel": "0197671433",
+  "commune": "Sèmè-Podji",
+  "approx": true,
+  "src": "quartier Sèkandji"
+ },
+ {
+  "n": "Pharmacie Ifèdé Route de Kétonou",
+  "lat": 6.428933,
+  "lon": 2.60607,
+  "tel": "0157003605",
+  "commune": "Sèmè-Podji",
+  "approx": false,
+  "src": "registre"
+ },
+ {
+  "n": "Pharmacie Kayossi",
+  "lat": 6.399273,
+  "lon": 2.577148,
+  "tel": "",
+  "commune": "Sèmè-Podji",
+  "approx": true,
+  "src": "commune de Sèmè-Podji"
+ },
+ {
+  "n": "Pharmacie L'Harmonie",
+  "lat": 6.366206,
+  "lon": 2.475202,
+  "tel": "0197225324",
+  "commune": "Sèmè-Podji",
+  "approx": false,
+  "src": "registre"
+ },
+ {
+  "n": "Pharmacie Les Chérubins",
+  "lat": 6.370687,
+  "lon": 2.507226,
+  "tel": "",
+  "commune": "Sèmè-Podji",
+  "approx": false,
+  "src": "osm"
+ },
+ {
+  "n": "Pharmacie Notre Dame de l'Atlantique",
+  "lat": 6.420848,
+  "lon": 2.628484,
+  "tel": "",
+  "commune": "Sèmè-Podji",
+  "approx": false,
+  "src": "osm (Pharmacie Djeregbé)"
+ },
+ {
+  "n": "Pharmacie Nouvel Horizon",
+  "lat": 6.379541,
+  "lon": 2.608283,
+  "tel": "0120240067",
+  "commune": "Sèmè-Podji",
+  "approx": false,
+  "src": "osm (Nouvelle Horizont)"
+ },
+ {
+  "n": "Pharmacie Saint-Pierre de Sèmè",
+  "lat": 6.377758,
+  "lon": 2.592,
+  "tel": "0194220626",
+  "commune": "Sèmè-Podji",
+  "approx": false,
+  "src": "registre"
+ },
+ {
+  "n": "Pharmacie Tohouè",
+  "lat": 6.43066,
+  "lon": 2.66307,
+  "tel": "",
+  "commune": "Sèmè-Podji",
+  "approx": true,
+  "src": "quartier Tohouè"
+ },
+ {
+  "n": "Pharmacie Val des Grâces",
+  "lat": 6.370671,
+  "lon": 2.492486,
+  "tel": "0121155483",
+  "commune": "Sèmè-Podji",
+  "approx": false,
+  "src": "registre"
+ }
+]
