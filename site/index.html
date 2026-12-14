@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#10203b">
+<meta name="description" content="Trouvez tout de suite la pharmacie ouverte la plus proche de vous à Porto-Novo, et vos médicaments.">
+<title>Gardéo · La pharmacie ouverte la plus proche</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Gardéo">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+:root{
+  --ink:#10203b; --ink2:#1b3158; --blue:#244bee; --blue-soft:#eaf0ff; --green:#00e676; --green-deep:#00994d;
+  --green-soft:#e3fcef; --muted:#475873; --line:#dfe6f0; --bg:#f5f8fc; --amber:#b36200; --amber-soft:#fff3e0;
+  --shadow:0 18px 40px -20px rgba(16,32,59,.28);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font-family:Inter,system-ui,Arial,sans-serif;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.5;overflow-x:hidden}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+input{font:inherit}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.word span{color:var(--green)}
+
+/* ---------- Barre du haut ---------- */
+.nav{position:sticky;top:0;z-index:60;background:rgba(16,32,59,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff}
+.nav .wrap{display:flex;align-items:center;gap:28px;height:72px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:24px;letter-spacing:-.5px;text-decoration:none}
+.mark{width:38px;height:38px;border-radius:12px;background:var(--green);position:relative;flex:none}
+.mark::before,.mark::after{content:"";position:absolute;background:var(--ink);border-radius:2px;left:50%;top:50%;transform:translate(-50%,-50%)}
+.mark::before{width:20px;height:7px}.mark::after{width:7px;height:20px}
+.links{display:flex;gap:26px;margin-left:12px}
+.links a{text-decoration:none;font-weight:600;font-size:16px;color:#c9d6ee;transition:color .2s}
+.links a:hover{color:#fff}
+.install{margin-left:auto;display:flex;align-items:center;gap:8px;background:var(--green);color:var(--ink);font-weight:800;font-size:15px;padding:11px 18px;border-radius:14px;transition:transform .15s}
+.install:hover{transform:translateY(-2px)}
+.install svg{width:18px;height:18px}
+
+/* ---------- Accueil ---------- */
+.hero{padding-bottom:190px!important;background:radial-gradient(90% 120% at 85% 0%,#2b52f0 0%,var(--ink2) 42%,var(--ink) 100%);color:#fff;position:relative;overflow:hidden;padding:64px 0 150px}
+.hero::before{content:"";position:absolute;width:520px;height:520px;right:-160px;top:-180px;border-radius:50%;background:radial-gradient(circle,rgba(0,230,118,.32),transparent 65%);animation:float 10s ease-in-out infinite}
+.hero::after{content:"";position:absolute;width:380px;height:380px;left:-160px;bottom:-200px;border-radius:50%;background:radial-gradient(circle,rgba(36,75,238,.5),transparent 70%);animation:float 12s ease-in-out infinite reverse}
+@keyframes float{50%{transform:translate(-40px,50px) scale(1.08)}}
+.hero .wrap{position:relative;z-index:2;text-align:center}
+.today{display:inline-flex;align-items:center;gap:12px;font-size:15px;font-weight:600;color:#c9d6ee;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);padding:9px 18px;border-radius:99px;opacity:0;animation:rise .7s .1s cubic-bezier(.2,.8,.2,1) forwards}
+.today b{color:var(--green);font-size:17px;font-variant-numeric:tabular-nums}
+.today .sep{width:1px;height:16px;background:rgba(255,255,255,.2)}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+h1 .w>span{display:inline-block;transform:translateY(105%);animation:wordup .8s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes wordup{to{transform:none}}
+.lead{opacity:0;animation:rise .8s .75s cubic-bezier(.2,.8,.2,1) forwards}
+/* Ligne de battement de cœur */
+.ecg{position:absolute;left:0;right:0;bottom:96px;height:90px;z-index:1;pointer-events:none;-webkit-mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.ecg svg{width:100%;height:100%;overflow:visible}
+.ecg path{fill:none;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.ecg .base{stroke:rgba(255,255,255,.10);stroke-width:2}
+.ecg .run{stroke:var(--green);stroke-width:3;filter:drop-shadow(0 0 6px rgba(0,230,118,.9));stroke-dasharray:220 1700;animation:beat 3.6s linear infinite}
+.ecg .r2{stroke:#7fa0ff;stroke-width:2;filter:drop-shadow(0 0 5px rgba(127,160,255,.8));animation-delay:-1.8s;opacity:.7}
+@keyframes beat{from{stroke-dashoffset:220}to{stroke-dashoffset:-1680}}
+/* Grandes croix qui dérivent */
+.plus{position:absolute;z-index:0;opacity:.07;pointer-events:none}
+.plus::before,.plus::after{content:"";position:absolute;background:#fff;border-radius:12px;left:50%;top:50%;transform:translate(-50%,-50%)}
+.plus::before{width:100%;height:32%}.plus::after{width:32%;height:100%}
+.p1{width:180px;height:180px;left:6%;top:14%;animation:drift 16s ease-in-out infinite}
+.p2{width:90px;height:90px;right:12%;top:58%;animation:drift 13s ease-in-out infinite reverse}
+.p3{width:60px;height:60px;left:38%;top:72%;animation:drift 11s ease-in-out infinite;opacity:.05}
+@keyframes drift{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(24px,-30px) rotate(45deg)}}
+/* Petites cartes vivantes (vraies pharmacies) */
+.floaty{position:absolute;z-index:3;background:rgba(255,255,255,.96);color:var(--ink);border-radius:20px;padding:14px 16px;box-shadow:0 24px 50px -20px rgba(0,0,0,.55);width:236px;display:none;opacity:0;animation:rise .8s 1.1s cubic-bezier(.2,.8,.2,1) forwards}
+.floaty .in{transition:opacity .45s,transform .45s}
+.floaty .in.out{opacity:0;transform:translateY(-10px)}
+.floaty small{display:block;font-size:12.5px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.6px}
+.floaty b{display:block;font-size:16px;margin-top:4px;line-height:1.25}
+.floaty .ln{display:flex;align-items:center;justify-content:space-between;margin-top:8px;font-size:14px}
+.floaty .ok{color:var(--green-deep);font-weight:800;background:var(--green-soft);padding:3px 10px;border-radius:99px}
+.floaty .km{font-weight:800}
+.fl{left:max(24px,calc(50% - 640px));top:150px;animation:rise .8s 1.1s cubic-bezier(.2,.8,.2,1) forwards,bob 6s 2s ease-in-out infinite}
+.fr{right:max(24px,calc(50% - 640px));top:250px;animation:rise .8s 1.4s cubic-bezier(.2,.8,.2,1) forwards,bob 7s 2.4s ease-in-out infinite reverse}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-1.5deg)}50%{transform:translateY(-14px) rotate(1.5deg)}}
+@media (min-width:1180px){.floaty{display:block}}
+/* Apparitions au défilement */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.seen{opacity:1;transform:none}
+.choice .ic{transition:transform .4s cubic-bezier(.3,1.6,.5,1)}
+.choice.on .ic{animation:icon 3.2s ease-in-out infinite}
+@keyframes icon{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-5px) rotate(-6deg)}}
+.mk{animation:drop .55s cubic-bezier(.3,1.5,.5,1) both}
+@keyframes drop{from{transform:translateY(-26px) rotate(-45deg);opacity:0}to{transform:rotate(-45deg);opacity:1}}
+.step .em{display:inline-block;transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
+.step:hover .em{transform:scale(1.18) rotate(-8deg)}
+.step{transition:transform .3s,box-shadow .3s}
+.step:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+h1{font-size:clamp(36px,6vw,64px);line-height:1.06;letter-spacing:-2px;font-weight:800;margin:22px auto 0;max-width:820px}
+h1 em{font-style:normal;color:var(--green)}
+.lead{color:#c9d6ee;font-size:clamp(17px,2vw,20px);margin:18px auto 0;max-width:560px}
+
+/* ---------- Les 2 gros choix ---------- */
+.choose{margin-top:-120px;position:relative;z-index:5}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:860px;margin:0 auto}
+.choice{background:#fff;border-radius:28px;padding:28px;text-align:left;box-shadow:var(--shadow);border:3px solid transparent;display:flex;gap:18px;align-items:center;transition:transform .2s,border-color .2s}
+.choice:hover{transform:translateY(-4px)}
+.choice.on{border-color:var(--blue)}
+.choice .ic{width:68px;height:68px;border-radius:20px;display:grid;place-items:center;flex:none}
+.choice.ph .ic{background:var(--green-soft)}
+.choice.md .ic{background:var(--blue-soft)}
+.choice b{display:block;font-size:22px;letter-spacing:-.5px;line-height:1.2}
+.choice small{display:block;color:var(--muted);font-size:16px;margin-top:4px}
+.choice .tick{margin-left:auto;width:30px;height:30px;border-radius:50%;border:2.5px solid var(--line);flex:none;display:grid;place-items:center;transition:all .2s}
+.choice.on .tick{background:var(--blue);border-color:var(--blue)}
+.choice.on .tick::after{content:"";width:8px;height:14px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
+
+.where{max-width:860px;margin:18px auto 0;display:flex;align-items:center;gap:14px;background:#fff;border-radius:20px;padding:14px 16px 14px 20px;border:1px solid var(--line)}
+
+.where b{display:block;font-size:16px}.where small{color:var(--muted);font-size:15px}
+.where button{margin-left:auto;background:var(--blue);color:#fff;font-weight:700;font-size:15px;padding:12px 18px;border-radius:14px;white-space:nowrap}
+
+/* Recherche médicaments */
+.medbox{max-width:860px;margin:18px auto 0;display:none}
+.medbox.show{display:block;animation:in .4s ease}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}
+.medbox label{display:block;font-weight:700;font-size:19px;margin-bottom:10px;text-align:center}
+.field{position:relative}
+.field input{width:100%;border:2.5px solid var(--line);border-radius:20px;padding:20px 20px 20px 58px;font-size:19px;outline:none;background:#fff;transition:border .2s,box-shadow .2s}
+.field input:focus{border-color:var(--blue);box-shadow:0 0 0 5px rgba(36,75,238,.12)}
+.field .lens{position:absolute;left:20px;top:50%;transform:translateY(-50%)}
+.sugg{position:absolute;left:0;right:0;top:calc(100% + 8px);background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);overflow:hidden;z-index:40;display:none}
+.sugg.show{display:block}
+.sugg button{display:flex;width:100%;text-align:left;padding:16px 20px;gap:10px;align-items:center;border-bottom:1px solid var(--bg);font-size:17px;font-weight:600}
+.sugg button:hover,.sugg button:focus{background:var(--bg);outline:none}
+.sugg small{color:var(--muted);margin-left:auto;font-size:14px;font-weight:400}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;justify-content:center}
+.chip{display:flex;align-items:center;gap:10px;background:var(--ink);color:#fff;padding:10px 10px 10px 16px;border-radius:99px;font-size:16px;font-weight:600;animation:pop .35s cubic-bezier(.3,1.6,.5,1)}
+.chip button{width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.2);font-size:16px;line-height:1}
+@keyframes pop{from{transform:scale(.6);opacity:0}}
+.budget{margin-top:18px;border-radius:24px;padding:22px 24px;background:linear-gradient(135deg,var(--green-deep),#00b85c);color:#fff;display:none;align-items:center;gap:20px}
+.budget.show{display:flex;animation:in .4s ease}
+.budget .big{font-size:40px;font-weight:800;letter-spacing:-1.5px;line-height:1;white-space:nowrap}
+.budget .big span{font-size:18px;margin-left:4px}
+.budget p{font-size:16px;line-height:1.45}
+.budget p b{display:block;font-size:18px}
+
+/* ---------- Icônes ---------- */
+.i{width:1em;height:1em;flex:none;display:inline-block;vertical-align:-.15em}
+.choice .ic .i{width:32px;height:32px}
+.choice.ph .ic{color:var(--green-deep)}.choice.md .ic{color:var(--blue)}
+.field .lens{display:flex;color:var(--muted)}.field .lens .i{width:22px;height:22px}
+.where .pin{width:44px;height:44px;border-radius:14px;background:var(--blue-soft);color:var(--blue);display:grid;place-items:center;flex:none}.where .pin .i{width:22px;height:22px}
+.mobview button{display:flex;align-items:center;justify-content:center;gap:8px}.mobview .i{width:18px;height:18px}
+.go .i,.call .i{width:20px;height:20px}
+.dock a{display:flex;align-items:center;gap:8px}.dock a .i{width:18px;height:18px}
+.far small{display:inline-flex;align-items:center;gap:4px}.far small .i{width:15px;height:15px}
+.ribbon .i{width:15px;height:15px}
+.empty .eic{display:grid;place-items:center;width:64px;height:64px;border-radius:20px;background:var(--blue-soft);color:var(--blue);margin:0 auto 14px}.empty .eic .i{width:30px;height:30px}
+.step .em{width:72px;height:72px;border-radius:22px;background:var(--blue-soft);color:var(--blue);display:inline-grid!important;place-items:center;position:relative}
+.step .em .i{width:34px;height:34px}
+.trust .step .em{background:#fff;color:var(--green-deep)}
+.step .em .n{position:absolute;right:-8px;top:-8px;margin:0;width:28px;height:28px;font-size:13px;border:3px solid #fff}
+.where{transition:box-shadow .3s,border-color .3s}
+.where.flash{animation:flash 1.6s ease}
+@keyframes flash{0%,100%{box-shadow:0 0 0 0 rgba(36,75,238,0);border-color:var(--line)}25%,60%{box-shadow:0 0 0 6px rgba(36,75,238,.18);border-color:var(--blue)}}
+#gps:disabled{opacity:.75}
+/* ---------- Résultats ---------- */
+.results{padding:56px 0 20px}
+.head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.head h2{font-size:clamp(26px,3vw,34px);letter-spacing:-1px;line-height:1.15}
+.head p{color:var(--muted);font-size:16px;margin-top:4px}
+.filters{display:flex;gap:10px;flex-wrap:wrap}
+.f{border:2px solid var(--line);background:#fff;padding:10px 18px;border-radius:99px;font-size:16px;font-weight:700;color:var(--muted);transition:all .2s}
+.f.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.mobview{display:none}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;margin-top:24px;align-items:start}
+.list{display:flex;flex-direction:column;gap:16px}
+.mapcol{position:sticky;top:92px}
+#map{height:calc(100vh - 120px);max-height:720px;min-height:420px;border-radius:28px;border:1px solid var(--line);z-index:1}
+
+.card{background:#fff;border-radius:24px;border:2px solid var(--line);padding:22px;position:relative;opacity:0;transform:translateY(14px);animation:card .5s cubic-bezier(.2,.8,.2,1) forwards;transition:border-color .2s,box-shadow .2s}
+@keyframes card{to{opacity:1;transform:none}}
+.card:hover,.card.hl{border-color:var(--blue);box-shadow:var(--shadow)}
+.card.best{border-color:var(--green-deep);background:linear-gradient(180deg,#f2fff8,#fff 60%)}
+.ribbon{display:inline-flex;align-items:center;gap:8px;background:var(--green-deep);color:#fff;font-size:14px;font-weight:800;padding:6px 12px;border-radius:99px;margin-bottom:14px;letter-spacing:.2px}
+.row{display:flex;gap:16px;align-items:flex-start}
+.name{font-weight:800;font-size:21px;line-height:1.25;letter-spacing:-.4px}
+.state{display:inline-flex;align-items:center;gap:8px;margin-top:10px;font-size:16px;font-weight:800;padding:7px 14px;border-radius:99px}
+.state i{width:10px;height:10px;border-radius:50%;background:currentColor}
+.open{background:var(--green-soft);color:var(--green-deep)}
+.open i{animation:blink 2s infinite}
+@keyframes blink{50%{opacity:.3}}
+.closed{background:#eef1f6;color:#5d6b82}
+.check{background:var(--amber-soft);color:var(--amber)}
+.why{display:block;color:var(--muted);font-size:15px;margin-top:8px}
+.far{margin-left:auto;text-align:right;flex:none}
+.far b{display:block;font-size:24px;letter-spacing:-.8px;line-height:1.1}
+.far small{color:var(--muted);font-size:15px}
+.garde{display:inline-block;margin-left:8px;font-size:13px;font-weight:800;background:var(--ink);color:#fff;padding:5px 10px;border-radius:99px;vertical-align:middle}
+.meds{margin-top:16px;background:var(--bg);border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.med{display:flex;justify-content:space-between;gap:12px;font-size:16px}
+.med b{white-space:nowrap}
+.med .no{white-space:nowrap;color:#c0392b;font-weight:700}
+.total{display:flex;justify-content:space-between;font-weight:800;font-size:18px;padding-top:10px;border-top:2px solid var(--line)}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.go,.call{display:flex;align-items:center;justify-content:center;gap:10px;font-weight:800;font-size:18px;padding:16px;border-radius:18px;text-decoration:none;transition:transform .15s,background .2s}
+.go{background:var(--blue);color:#fff}
+.go:hover{background:#1c3ed4}
+.call{background:#fff;border:2px solid var(--line)}
+.btns.one{grid-template-columns:1fr}
+#resultats,#comment{scroll-margin-top:72px}
+.go:active,.call:active{transform:scale(.97)}
+.small-links{display:flex;gap:18px;margin-top:14px;flex-wrap:wrap}
+.small-links button{font-size:15px;color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+.empty{background:#fff;border-radius:24px;border:2px dashed var(--line);padding:40px 24px;text-align:center;color:var(--muted);font-size:18px}
+
+.mk{width:34px;height:34px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--green-deep);border:3px solid #fff;box-shadow:0 4px 12px rgba(0,0,0,.3);transition:transform .2s}
+.mk.c{background:#9aa7bd}.mk.g{background:var(--ink)}
+.mk.hl{transform:rotate(-45deg) scale(1.35)}
+.me{width:20px;height:20px;border-radius:50%;background:var(--blue);border:3px solid #fff;box-shadow:0 0 0 10px rgba(36,75,238,.2)}
+
+/* ---------- Comment ça marche ---------- */
+.how{padding:70px 0}
+.how h2,.trust h2{font-size:clamp(28px,3.4vw,40px);letter-spacing:-1.2px;text-align:center;line-height:1.15}
+.how .sub,.trust .sub{text-align:center;color:var(--muted);font-size:18px;margin:10px auto 0;max-width:560px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.step{background:#fff;border-radius:28px;padding:30px;border:1px solid var(--line);text-align:center}
+
+.step .n{display:inline-grid;place-items:center;border-radius:50%;background:var(--ink);color:#fff;font-weight:800}
+.step b{display:block;font-size:21px;margin-top:12px;letter-spacing:-.4px}
+.step p{color:var(--muted);font-size:17px;margin-top:6px}
+.trust{background:#fff;padding:70px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.trust .steps .step{background:var(--bg);border:0}
+.app-cta{padding:70px 0}
+.app-box{background:var(--ink);color:#fff;border-radius:32px;padding:44px;display:flex;align-items:center;gap:36px;position:relative;overflow:hidden}
+.app-box::after{content:"";position:absolute;right:-80px;top:-80px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(0,230,118,.3),transparent 70%)}
+.app-box h2{font-size:clamp(26px,3vw,36px);letter-spacing:-1px;line-height:1.15}
+.app-box p{color:#c9d6ee;font-size:18px;margin-top:10px;max-width:520px}
+.app-box .install{margin-left:auto;font-size:18px;padding:18px 26px;border-radius:18px;position:relative;z-index:2;flex:none}
+.phone{width:150px;height:290px;border-radius:30px;border:6px solid #2a3d63;background:linear-gradient(180deg,#1b3158,#10203b);flex:none;display:grid;place-items:center;position:relative;z-index:2}
+.phone .mark{width:64px;height:64px;border-radius:18px}
+.phone .mark::before{width:34px;height:11px}.phone .mark::after{width:11px;height:34px}
+footer{padding:30px 0 120px;text-align:center;color:var(--muted);font-size:15px}
+
+/* ---------- Barre du bas (téléphone) ---------- */
+.dock{display:none}
+.toast{position:fixed;left:50%;top:86px;transform:translate(-50%,-30px);opacity:0;background:var(--ink);color:#fff;padding:14px 20px;border-radius:16px;font-size:16px;font-weight:600;z-index:100;transition:all .35s cubic-bezier(.2,.9,.3,1.2);max-width:92%;box-shadow:var(--shadow);pointer-events:none;text-align:center}
+.toast.show{transform:translate(-50%,0);opacity:1}
+.sheet{position:fixed;inset:0;background:rgba(16,32,59,.55);z-index:120;display:none;align-items:flex-end;justify-content:center}
+.sheet.show{display:flex}
+.sheet .in{background:#fff;border-radius:28px 28px 0 0;padding:28px 24px 36px;max-width:520px;width:100%;animation:up .35s ease}
+@keyframes up{from{transform:translateY(100%)}}
+.sheet h3{font-size:24px;letter-spacing:-.5px}
+.sheet ol{margin:16px 0 0 22px;font-size:18px;display:flex;flex-direction:column;gap:10px}
+.sheet button{margin-top:22px;width:100%;background:var(--ink);color:#fff;font-weight:800;padding:16px;border-radius:16px;font-size:18px}
+
+/* ---------- Téléphone ---------- */
+@media (max-width:900px){
+  .links{display:none}
+  .split{grid-template-columns:1fr}
+  .mapcol{position:static;display:none}
+  .mapcol.show{display:block}
+  #map{height:62vh}
+  .list.hide{display:none}
+  .mobview{display:flex;background:#fff;border:2px solid var(--line);border-radius:16px;padding:4px;margin-top:18px}
+  .mobview button{flex:1;padding:12px;border-radius:12px;font-weight:800;font-size:16px;color:var(--muted)}
+  .mobview button.on{background:var(--ink);color:#fff}
+  .steps{grid-template-columns:1fr}
+  .app-box{flex-direction:column;text-align:center;padding:34px 24px}
+  .app-box p{margin-left:auto;margin-right:auto}
+  .app-box .install{margin:0 auto}
+  .phone{display:none}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 16px}
+  .nav .wrap{height:64px}
+  .install{padding:10px 14px;font-size:14px}
+  .hero{padding:40px 0 150px!important}
+  .ecg{bottom:84px;height:70px}
+  .today{font-size:14px;gap:8px;padding:8px 14px}
+  #today,.today .sep{display:none}
+  .p1{width:120px;height:120px}
+  h1{letter-spacing:-1.2px}
+  .choose{margin-top:-96px}
+  .choices{grid-template-columns:1fr;gap:12px}
+  .choice{padding:18px;border-radius:22px}
+  .choice .ic{width:56px;height:56px;font-size:28px;border-radius:16px}
+  .choice b{font-size:19px}.choice small{font-size:15px}
+  .where{flex-wrap:wrap}
+  .where button{margin-left:0;width:100%}
+  .results{padding-top:40px}
+  .card{padding:18px}
+  .name{font-size:19px}
+  .far b{font-size:20px}
+  .budget{flex-direction:column;align-items:flex-start;gap:10px}
+  .dock{display:flex;position:fixed;left:12px;right:12px;bottom:12px;background:var(--ink);color:#fff;border-radius:20px;align-items:center;gap:10px;padding:10px 10px 10px 16px;z-index:50;box-shadow:0 18px 40px -12px rgba(16,32,59,.6)}
+  .dock .t{font-size:13px;line-height:1.3;min-width:0}.dock .t b{display:block;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .dock a{margin-left:auto;background:var(--green);color:var(--ink);font-weight:800;padding:13px 16px;border-radius:14px;text-decoration:none;font-size:15px;white-space:nowrap}
+}
+@media (display-mode:standalone){.install{display:none!important}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.card,.rv,.today,.lead,.floaty{opacity:1;transform:none}h1 .w>span{transform:none}}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="mark"></span><span class="word">Gard<span>éo</span></span></a>
+    <div class="links"><a href="#resultats">Pharmacies</a><a href="#top" data-go="md">Médicaments</a><a href="#comment">Comment ça marche</a></div>
+    <button class="install" data-install><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Installer l'appli</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="today"><span id="today">Aujourd'hui</span><span class="sep"></span><span><b id="openCount">0</b> pharmacies ouvertes en ce moment</span></div>
+    <h1 id="h1">La pharmacie <em>ouverte</em>,<br>la plus proche de vous.</h1>
+    <p class="lead">À Porto-Novo. En un clic, vous savez où aller et combien prévoir.</p>
+  </div>
+  <span class="plus p1"></span><span class="plus p2"></span><span class="plus p3"></span>
+  <div class="floaty fl" id="fl"></div><div class="floaty fr" id="fr"></div>
+  <div class="ecg" aria-hidden="true"><svg viewBox="0 0 1200 90" preserveAspectRatio="none"><path id="ecgBase" class="base"/><path id="ecgRun" class="run"/><path id="ecgRun2" class="run r2"/></svg></div>
+</header>
+
+<section class="choose">
+  <div class="wrap">
+    <div class="choices">
+      <button class="choice ph on" data-t="ph"><span class="ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M12 8v8M8 12h8"/></svg></span><span><b>Je cherche une pharmacie</b><small>Celles qui sont ouvertes, près de moi</small></span><span class="tick"></span></button>
+      <button class="choice md" data-t="md"><span class="ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 20.5a5 5 0 0 1-7-7l6-6a5 5 0 0 1 7 7z"/><path d="m8.5 8.5 7 7"/></svg></span><span><b>Je cherche un médicament</b><small>Où il y en a, et son prix</small></span><span class="tick"></span></button>
+    </div>
+
+    <div class="medbox" id="medbox">
+      <label for="q">Écrivez le nom du médicament</label>
+      <div class="field">
+        <span class="lens"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></span>
+        <input id="q" placeholder="Par exemple : paracétamol" autocomplete="off">
+        <div class="sugg" id="sugg"></div>
+      </div>
+      <div class="chips" id="chips"></div>
+      <div class="budget" id="budget">
+        <div class="big" id="sum">0<span>F</span></div>
+        <p id="budgetP"></p>
+      </div>
+    </div>
+
+    <div class="where">
+      <span class="pin"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+      <div><b id="locT">Position d'exemple : Porto-Novo centre</b><small id="locS">Appuyez sur le bouton pour utiliser la vôtre</small></div>
+      <button id="gps">Utiliser ma vraie position</button>
+    </div>
+  </div>
+</section>
+
+<section class="results" id="resultats">
+  <div class="wrap">
+    <div class="head">
+      <div><h2 id="title">Ouvertes maintenant</h2><p id="count"></p></div>
+      <div class="filters" id="filters">
+        <button class="f on" data-f="open">Ouvertes</button>
+        <button class="f" data-f="garde">De garde</button>
+        <button class="f" data-f="all">Toutes</button>
+      </div>
+    </div>
+    <div class="mobview"><button class="on" data-v="list"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg>Liste</button><button data-v="map"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg>Carte</button></div>
+    <div class="split">
+      <div class="list" id="list"></div>
+      <div class="mapcol" id="mapcol"><div id="map"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="comment">
+  <div class="wrap">
+    <h2 class="rv">Comment ça marche ?</h2>
+    <p class="sub">Trois gestes. C'est tout.</p>
+    <div class="steps">
+      <div class="step rv"><div class="em"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V10"/><path d="M12 9.5a1.5 1.5 0 0 1 3 0V11"/><path d="M15 10.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-1a6 6 0 0 1-4.7-2.3L4 15.5a1.6 1.6 0 0 1 2.4-2L9 15.5"/></svg><span class="n">1</span></div><b>Choisissez</b><p>Une pharmacie ou un médicament.</p></div>
+      <div class="step rv"><div class="em"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg><span class="n">2</span></div><b>Regardez la plus proche</b><p>Elle est en haut, en vert : elle est ouverte.</p></div>
+      <div class="step rv"><div class="em"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.3 2.7a1 1 0 0 1 1.4 0l8.6 8.6a1 1 0 0 1 0 1.4l-8.6 8.6a1 1 0 0 1-1.4 0l-8.6-8.6a1 1 0 0 1 0-1.4z"/><path d="M9 14v-2.5a1.5 1.5 0 0 1 1.5-1.5H15"/><path d="m13 8 2 2-2 2"/></svg><span class="n">3</span></div><b>Appuyez sur « Itinéraire »</b><p>Le chemin s'affiche sur votre téléphone.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="trust">
+  <div class="wrap">
+    <h2 class="rv">Ouverte, c'est vraiment ouverte</h2>
+    <p class="sub">On vérifie tous les jours, de trois façons.</p>
+    <div class="steps">
+      <div class="step rv"><div class="em"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="3"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/><path d="m9 15 2 2 4-4"/></svg></div><b>Le planning officiel</b><p>Les pharmacies de garde de la semaine et les heures d'ouverture.</p></div>
+      <div class="step rv"><div class="em"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5.5c0 4.4 3 8 7 9.5 4-1.5 7-5.1 7-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg></div><b>La pharmacie nous le dit</b><p>Chaque soir, la pharmacie de garde confirme qu'elle est ouverte.</p></div>
+      <div class="step rv"><div class="em"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 14a6.5 6.5 0 0 1 3 6"/></svg></div><b>Vous nous aidez</b><p>Elle était fermée ? Dites-le en un clic. Tout le monde est prévenu.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="app-cta">
+  <div class="wrap">
+    <div class="app-box rv">
+      <div class="phone"><span class="mark"></span></div>
+      <div><h2>Gardéo sur votre téléphone</h2><p>Installez-le en un clic. Rien à télécharger dans un magasin d'applis, et ça prend très peu de place.</p></div>
+      <button class="install" data-install><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Installer</button>
+    </div>
+  </div>
+</section>
+
+<footer>Maquette de démonstration. Pharmacies et adresses réelles (OpenStreetMap). Gardes, stocks et prix d'exemple.</footer>
+
+<div class="dock"><div class="t"><span>La plus proche ouverte</span><b id="dockN">…</b></div><a id="dockGo" href="#" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.3 2.7a1 1 0 0 1 1.4 0l8.6 8.6a1 1 0 0 1 0 1.4l-8.6 8.6a1 1 0 0 1-1.4 0l-8.6-8.6a1 1 0 0 1 0-1.4z"/><path d="M9 14v-2.5a1.5 1.5 0 0 1 1.5-1.5H15"/><path d="m13 8 2 2-2 2"/></svg>Itinéraire</a></div>
+<div class="toast" id="toast"></div>
+<div class="sheet" id="sheet"><div class="in">
+  <h3>Installer Gardéo</h3>
+  <ol id="sheetSteps"></ol>
+  <button id="sheetOk">J'ai compris</button>
+</div></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+/* Pharmacies réelles (OpenStreetMap) autour de Porto-Novo */
+const PH=[
+["Pharmacie Les Palmiers",6.504066,2.610648,""],["Pharmacie Place Bayol",6.472657,2.621312,""],["Pharmacie de l'Unité",6.519427,2.603333,"0120248271"],
+["Pharmacie Boulevard Djassin",6.477729,2.60574,""],["Pharmacie Dona",6.48794,2.613858,""],["Pharmacie de la Place Cachi",6.484506,2.620588,""],
+["Nouvelle Pharmacie",6.486884,2.631904,""],["Pharmacie Le Prestige du Pont",6.4706,2.621185,""],["Pharmacie Gbodje",6.512976,2.61485,""],
+["Pharmacie Cristal Dodji",6.500909,2.630755,""],["Pharmacie Adjara Docodji",6.480039,2.628321,""],["Pharmacie Agbokou",6.472161,2.641191,""],
+["Pharmacie Houinmè Adjibade",6.491177,2.625438,""],["Pharmacie Tokpota",6.485488,2.596732,""],["Pharmacie Kountouge",6.493151,2.637975,""],
+["Pharmacie du Cinquantenaire",6.509264,2.62371,""],["Pharmacie Centrale d'Adjarra",6.525122,2.65933,"0165649671"],["Pharmacie Grâce Divine de Agata",6.507866,2.646579,"0164104379"],
+["Pharmacie PM Malanhoui",6.490011,2.665409,"0195391253"],["Pharmacie Vakon",6.531593,2.589864,""],["Pharmacie Dowa",6.506074,2.599747,"0120245805"],["Pharmacie Oganla",6.474977,2.618382,""]
+].map((p,i)=>({id:i,n:p[0],lat:p[1],lon:p[2],tel:p[3]}));
+/* Exemple : 6 pharmacies de garde cette semaine */
+const GARDE={1:{c:"ok",m:8},4:{c:"ok",m:23},8:{c:"plan"},12:{c:"ok",m:41},17:{c:"ok",m:5},20:{c:"plan"}};
+/* Exemple : médicaments et prix */
+const MEDS=[
+{n:"Paracétamol 500 mg",f:"boîte de 16",p:600},{n:"Amoxicilline 500 mg",f:"boîte de 12",p:1800},
+{n:"Artéméther-Luméfantrine 20/120",f:"boîte de 24",p:2500,k:"palu paludisme coartem"},{n:"Ibuprofène 400 mg",f:"boîte de 20",p:1150},
+{n:"Métronidazole 250 mg",f:"boîte de 20",p:850},{n:"Sels de réhydratation orale",f:"10 sachets",p:700,k:"sro diarrhée"},
+{n:"Oméprazole 20 mg",f:"boîte de 14",p:1600},{n:"Amlodipine 5 mg",f:"boîte de 30",p:2200,k:"tension"},
+{n:"Metformine 500 mg",f:"boîte de 30",p:1400,k:"diabète"},{n:"Cétirizine 10 mg",f:"boîte de 15",p:900,k:"allergie"},
+{n:"Salbutamol 100 µg",f:"inhalateur",p:3100,k:"asthme ventoline"},{n:"Fer + acide folique",f:"boîte de 30",p:1250},
+{n:"Vitamine C 500 mg",f:"tube de 24",p:800},{n:"Albendazole 400 mg",f:"1 comprimé",p:450,k:"vers"}];
+function stock(pid,mi){const x=Math.sin(pid*12.9898+mi*78.233)*43758.5453;return (x-Math.floor(x))>.3}
+
+const DEMO={lat:6.4735,lon:2.6205};
+let me={...DEMO},tab="ph",filter="open",mob="list",picked=[],reported=new Set(),map,layer,markers={};
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+const fmt=n=>n.toLocaleString("fr-FR").replace(/ | /g," ");
+const km=d=>d<1?Math.round(d*1000/10)*10+" m":d.toFixed(1).replace(".",",")+" km";
+function dist(a,b,c,d){const R=6371,t=x=>x*Math.PI/180,dl=t(c-a),dn=t(d-b);const h=Math.sin(dl/2)**2+Math.cos(t(a))*Math.cos(t(c))*Math.sin(dn/2)**2;return 2*R*Math.asin(Math.sqrt(h))*1.3}
+function normalOpen(d){const day=d.getDay(),h=d.getHours()+d.getMinutes()/60;return day>=1&&day<=6&&h>=8&&h<22}
+function state(p){
+  const now=new Date(),g=GARDE[p.id];
+  if(reported.has(p.id))return{open:false,c:"check",t:"À vérifier",w:"Quelqu'un l'a trouvée fermée",g:!!g};
+  if(normalOpen(now))return{open:true,c:"open",t:"Ouverte",w:g?"De garde cette semaine : ouverte jour et nuit":"Ouverte jusqu'à 22 h",g:!!g};
+  if(g)return{open:true,c:"open",t:"Ouverte",w:g.c==="ok"?`La pharmacie l'a confirmé il y a ${g.m} min`:"Ouverte selon le planning de garde",g:true};
+  const day=now.getDay();return{open:false,c:"closed",t:"Fermée",w:day===0||(day===6&&now.getHours()>=22)?"Elle rouvre lundi à 8 h":"Elle rouvre demain à 8 h",g:false};
+}
+const route=p=>`https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lon}`;
+const walk=d=>Math.max(1,Math.round(d/4.8*60));
+
+function compute(){
+  let arr=PH.map(p=>({...p,d:dist(me.lat,me.lon,p.lat,p.lon),s:state(p)}));
+  if(tab==="md"&&picked.length){
+    arr.forEach(p=>{p.have=picked.map(mi=>({m:MEDS[mi],ok:stock(p.id,mi)}));p.nOk=p.have.filter(h=>h.ok).length;p.tot=p.have.filter(h=>h.ok).reduce((a,h)=>a+h.m.p,0)});
+    arr=arr.filter(p=>p.nOk>0);
+  }
+  if(filter==="open")arr=arr.filter(p=>p.s.open);
+  if(filter==="garde")arr=arr.filter(p=>p.s.g);
+  arr.sort((a,b)=>tab==="md"&&picked.length?(b.nOk-a.nOk)||(a.d-b.d):(b.s.open-a.s.open)||(a.d-b.d));
+  return arr;
+}
+function render(){
+  const arr=compute(),box=$("#list"),md=tab==="md";
+  $("#title").textContent=md&&picked.length?"Où le trouver":filter==="garde"?"De garde cette semaine":filter==="open"?"Ouvertes maintenant":"Toutes les pharmacies";
+  $("#count").textContent=`${arr.length} pharmacie${arr.length>1?"s":""}, de la plus proche à la plus loin`;
+  if(md&&!picked.length){box.innerHTML='<div class="empty"><span class="eic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 20.5a5 5 0 0 1-7-7l6-6a5 5 0 0 1 7 7z"/><path d="m8.5 8.5 7 7"/></svg></span>Écrivez le nom de votre médicament, en haut.<br>On vous montre où il y en a.</div>';dock(arr);drawMap([]);return}
+  if(!arr.length){box.innerHTML='<div class="empty"><span class="eic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></span>Aucune pour l\'instant.<br>Appuyez sur « Toutes ».</div>';dock(arr);drawMap([]);return}
+  box.innerHTML=arr.map((p,i)=>{
+    const best=i===0&&p.s.open&&(!md||p.nOk===picked.length);
+    const meds=p.have?`<div class="meds">${p.have.map(h=>`<div class="med"><span>${h.m.n}</span>${h.ok?`<b>${fmt(h.m.p)} F</b>`:'<span class="no">Pas en stock</span>'}</div>`).join("")}<div class="total"><span>Prévoyez</span><span>${fmt(p.tot)} F</span></div></div>`:"";
+    return `<article class="card${best?" best":""}" data-id="${p.id}" style="animation-delay:${Math.min(i,8)*60}ms">
+      ${best?`<div class="ribbon"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>${md?"Elle a tout, et c'est la plus proche":"La plus proche"}</div>`:""}
+      <div class="row"><div><div class="name">${p.n}</div>
+        <span class="state ${p.s.c}"><i></i>${p.s.t}</span>${p.s.g?'<span class="garde">DE GARDE</span>':""}
+        <span class="why">${p.s.w}</span></div>
+        <div class="far"><b>${km(p.d)}</b><small><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13" cy="4" r="1.8"/><path d="m9 21 2.5-6.5L14 17v4M8 11l2.5-3.5 3 1 2 3 2.5 1"/><path d="m11.5 14.5-1-4"/></svg>${walk(p.d)} min à pied</small></div></div>
+      ${meds}
+      <div class="btns${p.tel?"":" one"}"><a class="go" href="${route(p)}" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.3 2.7a1 1 0 0 1 1.4 0l8.6 8.6a1 1 0 0 1 0 1.4l-8.6 8.6a1 1 0 0 1-1.4 0l-8.6-8.6a1 1 0 0 1 0-1.4z"/><path d="M9 14v-2.5a1.5 1.5 0 0 1 1.5-1.5H15"/><path d="m13 8 2 2-2 2"/></svg>Itinéraire</a>
+        ${p.tel?`<a class="call" href="tel:+229${p.tel}"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.5l2 5-2.5 1.5a11 11 0 0 0 6 6l1.5-2.5 5 2V19a2 2 0 0 1-2 2A17 17 0 0 1 3 5.5a2 2 0 0 1 2-2"/></svg>Appeler</a>`:""}</div>
+      <div class="small-links"><button data-share="${p.id}">Envoyer à quelqu'un</button>${p.s.open?`<button data-rep="${p.id}">Elle était fermée ?</button>`:""}</div>
+    </article>`}).join("");
+  dock(arr);drawMap(arr);
+}
+function dock(arr){const o=arr.find(p=>p.s.open);$("#dockN").textContent=o?`${o.n.replace("Pharmacie ","")} · ${km(o.d)}`:"Aucune pour l'instant";$("#dockGo").href=o?route(o):"#"}
+function drawMap(arr){
+  const visible=getComputedStyle($("#mapcol")).display!=="none";
+  if(!visible||typeof L==="undefined")return;
+  if(!map){map=L.map("map",{scrollWheelZoom:false}).setView([me.lat,me.lon],14);L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{attribution:"© OpenStreetMap"}).addTo(map);layer=L.layerGroup().addTo(map)}
+  layer.clearLayers();markers={};
+  L.marker([me.lat,me.lon],{icon:L.divIcon({className:"",html:'<div class="me"></div>',iconSize:[20,20]})}).bindTooltip("Vous êtes ici").addTo(layer);
+  arr.forEach(p=>{markers[p.id]=L.marker([p.lat,p.lon],{icon:L.divIcon({className:"",html:`<div class="mk${p.s.open?(p.s.g?" g":""):" c"}" id="mk${p.id}"></div>`,iconSize:[34,34],iconAnchor:[17,34]})})
+    .bindPopup(`<b>${p.n}</b><br>${p.s.t} · ${km(p.d)}<br><a href="${route(p)}" target="_blank">Itinéraire</a>`).addTo(layer)});
+  setTimeout(()=>map.invalidateSize(),60);
+}
+function budget(){
+  const b=$("#budget");if(tab!=="md"||!picked.length){b.classList.remove("show");return}
+  const total=picked.reduce((a,mi)=>a+MEDS[mi].p,0);b.classList.add("show");
+  $("#sum").innerHTML=`${fmt(total)}<span>F</span>`;
+  const full=compute().filter(p=>p.nOk===picked.length&&p.s.open);
+  $("#budgetP").innerHTML=full.length?`<b>Prévoyez cette somme.</b>Tout est à ${full[0].n}, à ${km(full[0].d)} de vous.`:"<b>Aucune pharmacie ouverte n'a tout.</b>Regardez en bas : certaines en ont une partie.";
+}
+function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("show");clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove("show"),2800)}
+function goTo(el){const y=el.getBoundingClientRect().top+scrollY-(innerWidth<=640?76:92);scrollTo({top:y,behavior:"smooth"})}
+function setTab(t){const again=tab===t;tab=t;$$(".choice").forEach(c=>c.classList.toggle("on",c.dataset.t===t));$("#medbox").classList.toggle("show",t==="md");budget();render();
+  setTimeout(()=>{if(t==="md"){goTo($("#medbox"));setTimeout(()=>$("#q").focus({preventScroll:true}),450)}else if(innerWidth<=900||again){goTo($(".where"));$(".where").classList.remove("flash");void $(".where").offsetWidth;$(".where").classList.add("flash")}},60)}
+
+$$(".choice").forEach(b=>b.onclick=()=>setTab(b.dataset.t));
+$$("[data-go=md]").forEach(a=>a.onclick=()=>setTab("md"));
+$$(".f").forEach(b=>b.onclick=()=>{filter=b.dataset.f;$$(".f").forEach(x=>x.classList.toggle("on",x===b));budget();render()});
+$$(".mobview button").forEach(b=>b.onclick=()=>{mob=b.dataset.v;$$(".mobview button").forEach(x=>x.classList.toggle("on",x===b));$("#mapcol").classList.toggle("show",mob==="map");$("#list").classList.toggle("hide",mob==="map");render()});
+const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+$("#q").oninput=e=>{const v=norm(e.target.value.trim()),S=$("#sugg");if(!v){S.classList.remove("show");return}
+  const r=MEDS.map((m,i)=>({m,i})).filter(x=>norm(x.m.n+" "+(x.m.k||"")).includes(v)&&!picked.includes(x.i)).slice(0,6);
+  S.innerHTML=r.length?r.map(x=>`<button data-m="${x.i}">${x.m.n}<small>${x.m.f}</small></button>`).join(""):'<button disabled>Pas encore dans la liste</button>';S.classList.add("show")};
+$("#q").onkeydown=e=>{if(e.key==="Enter"){const b=$("#sugg [data-m]");if(b)b.click()}};
+$("#sugg").onclick=e=>{const b=e.target.closest("[data-m]");if(!b)return;picked.push(+b.dataset.m);$("#q").value="";$("#sugg").classList.remove("show");chips();budget();render();toast("Ajouté. Vous pouvez en ajouter un autre.")};
+function chips(){$("#chips").innerHTML=picked.map(i=>`<span class="chip">${MEDS[i].n}<button data-x="${i}" aria-label="Retirer">×</button></span>`).join("")}
+$("#chips").onclick=e=>{const b=e.target.closest("[data-x]");if(!b)return;picked=picked.filter(i=>i!==+b.dataset.x);chips();budget();render()};
+$("#list").onclick=e=>{
+  const r=e.target.closest("[data-rep]");if(r){reported.add(+r.dataset.rep);toast("Merci ! Tout le monde est prévenu.");budget();render();return}
+  const s=e.target.closest("[data-share]");if(s){const p=PH[+s.dataset.share],txt=`${p.n} est ouverte. Itinéraire : ${route(p)}`;
+    if(navigator.share)navigator.share({title:"Gardéo",text:txt}).catch(()=>{});else window.open("https://wa.me/?text="+encodeURIComponent(txt),"_blank")}
+};
+$("#list").onmouseover=e=>{const c=e.target.closest(".card");$$(".mk.hl").forEach(m=>m.classList.remove("hl"));if(c){const m=document.getElementById("mk"+c.dataset.id);if(m)m.classList.add("hl")}};
+function geoHelp(code){
+  const steps=code===1?
+    (isIOS?"<li>Ouvrez <b>Réglages</b> &gt; <b>Confidentialité</b> &gt; <b>Service de localisation</b> : activez-le.</li><li>Dans la même page, choisissez <b>Safari</b> (ou votre navigateur) &gt; <b>Lorsque l'app est active</b>.</li><li>Revenez ici et appuyez de nouveau sur le bouton.</li>":
+     "<li>Touchez le <b>cadenas</b> (ou les réglages) à gauche de l'adresse du site, en haut.</li><li>Ouvrez <b>Autorisations</b> &gt; <b>Position</b> &gt; <b>Autoriser</b>.</li><li>Revenez ici et appuyez de nouveau sur le bouton.</li>"):
+    "<li>Activez la <b>localisation</b> de votre téléphone (dans le menu du haut de l'écran, l'icône <b>Position</b> ou <b>GPS</b>).</li><li>Si vous êtes à l'intérieur, approchez-vous d'une fenêtre.</li><li>Appuyez de nouveau sur le bouton.</li>";
+  $("#sheet h3").textContent=code===1?"Autorisez votre position":"Votre position n'a pas été trouvée";
+  $("#sheetSteps").innerHTML=steps;$("#sheet").classList.add("show");
+}
+function useReal(p,acc){
+  me=p;const far=dist(p.lat,p.lon,DEMO.lat,DEMO.lon);
+  $("#locT").textContent="Vous êtes ici";
+  $("#locS").textContent=far>15?`Votre vraie position, à ${Math.round(far)} km de Porto-Novo`:`Votre vraie position${acc?` (à ${Math.round(acc)} m près)`:""}`;
+  toast(far>15?"Position trouvée. Pour l'instant, Gardéo couvre Porto-Novo.":"C'est bon, on vous a trouvé.");
+  if(map)map.setView([me.lat,me.lon],far>15?11:14);
+  budget();render();setTimeout(()=>goTo($("#resultats")),500);
+}
+$("#gps").onclick=()=>{
+  const b=$("#gps"),done=()=>{b.textContent="Utiliser ma vraie position";b.disabled=false};
+  if(!navigator.geolocation||!window.isSecureContext){toast("Ce navigateur ne donne pas la position.");return}
+  b.textContent="Recherche de votre position…";b.disabled=true;
+  const ok=pos=>{done();useReal({lat:pos.coords.latitude,lon:pos.coords.longitude},pos.coords.accuracy)};
+  navigator.geolocation.getCurrentPosition(ok,err=>{
+    if(err.code===1){done();geoHelp(1);return}
+    /* Pas trouvée assez vite : deuxième essai, moins précis mais plus rapide */
+    b.textContent="On cherche encore…";
+    navigator.geolocation.getCurrentPosition(ok,e2=>{done();geoHelp(e2.code)},{enableHighAccuracy:false,timeout:20000,maximumAge:600000});
+  },{enableHighAccuracy:true,timeout:12000,maximumAge:60000});
+};
+
+/* Installer comme une appli */
+let deferred=null;
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferred=e});
+window.addEventListener("appinstalled",()=>toast("Gardéo est sur votre écran d'accueil."));
+const isIOS=/iphone|ipad|ipod/i.test(navigator.userAgent);
+$$("[data-install]").forEach(b=>b.onclick=async()=>{
+  if(deferred){deferred.prompt();await deferred.userChoice;deferred=null;return}
+  $("#sheet h3").textContent="Installer Gardéo";
+  $("#sheetSteps").innerHTML=isIOS?
+    "<li>Appuyez sur le bouton <b>Partager</b> (le carré avec une flèche), en bas de Safari.</li><li>Choisissez <b>Sur l'écran d'accueil</b>.</li><li>Appuyez sur <b>Ajouter</b>.</li>":
+    "<li>Ouvrez le <b>menu</b> du navigateur (les 3 points, en haut à droite).</li><li>Choisissez <b>Installer l'application</b> ou <b>Ajouter à l'écran d'accueil</b>.</li><li>Confirmez.</li>";
+  $("#sheet").classList.add("show");
+});
+$("#sheetOk").onclick=()=>$("#sheet").classList.remove("show");
+$("#sheet").onclick=e=>{if(e.target.id==="sheet")$("#sheet").classList.remove("show")};
+if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
+
+function tick(){const d=new Date(),j=d.toLocaleDateString("fr-FR",{weekday:"long"});$("#today").textContent=j.charAt(0).toUpperCase()+j.slice(1)+" · "+d.toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"})}
+/* Nombre de pharmacies ouvertes, qui monte */
+function countOpen(){const n=PH.filter(p=>state(p).open).length,el=$("#openCount"),from=+el.textContent||0,t0=performance.now();
+  (function f(t){const k=Math.min(1,(t-t0)/1400),e=1-Math.pow(1-k,3);el.textContent=Math.round(from+(n-from)*e);if(k<1)requestAnimationFrame(f)})(t0)}
+/* Titre : les mots montent un par un */
+(function(){const h=$("#h1");let i=0;h.innerHTML=h.innerHTML.split(/(<br>)/).map(part=>part==="<br>"?part:part.replace(/(<em>.*?<\/em>|[^\s<]+)/g,m=>`<span class="w"><span style="animation-delay:${.18+(i++)*.07}s">${m}</span></span>`)).join("")})();
+/* Ligne de battement de cœur */
+(function(){let d="M0 55",x=0;while(x<1200){d+=` L${x+70} 55 L${x+82} 48 L${x+94} 55 L${x+108} 55 L${x+116} 66 L${x+128} 10 L${x+140} 80 L${x+150} 55 L${x+172} 55 L${x+190} 42 L${x+210} 55`;x+=300}
+  ["ecgBase","ecgRun","ecgRun2"].forEach(id=>document.getElementById(id).setAttribute("d",d))})();
+/* Petites cartes : les vraies pharmacies ouvertes les plus proches, à tour de rôle */
+let flI=0;function floaties(){const open=PH.map(p=>({...p,d:dist(DEMO.lat,DEMO.lon,p.lat,p.lon),s:state(p)})).filter(p=>p.s.open).sort((a,b)=>a.d-b.d).slice(0,6);if(!open.length)return;
+  const card=(el,p,lab)=>{const html=`<div class="in"><small>${lab}</small><b>${p.n}</b><div class="ln"><span class="ok">Ouverte</span><span class="km">${km(p.d)}</span></div></div>`;
+    const cur=el.querySelector(".in");if(!cur){el.innerHTML=html;return}cur.classList.add("out");setTimeout(()=>{el.innerHTML=html;const n=el.querySelector(".in");n.classList.add("out");requestAnimationFrame(()=>requestAnimationFrame(()=>n.classList.remove("out")))},450)};
+  card($("#fl"),open[flI%open.length],"Ouverte près de vous");card($("#fr"),open[(flI+1)%open.length],open[(flI+1)%open.length].s.g?"De garde cette semaine":"Ouverte maintenant");flI+=2}
+floaties();setInterval(floaties,3800);
+/* Apparitions au défilement */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("seen");io.unobserve(e.target)}}),{threshold:.15});
+$$(".rv").forEach((el,i)=>{el.style.transitionDelay=(el.classList.contains("step")?(i%3)*.12:0)+"s";io.observe(el)});
+setTimeout(countOpen,500);
+tick();setInterval(()=>{tick();render();budget();countOpen()},60000);
+let lastW=innerWidth;addEventListener("resize",()=>{if((innerWidth>900)!==(lastW>900)){lastW=innerWidth;render()}});
+render();
+</script>
+</body>
+</html>
